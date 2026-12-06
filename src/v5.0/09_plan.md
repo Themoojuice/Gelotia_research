@@ -1,0 +1,125 @@
+## Plan to publication {#plan}
+
+<div class="plan">
+
+### Where the paper stands
+
+- **The natural history is nearly a paper now.** Sections 1–10 have a complete argument (a breeding life tied to one nest site) with two full seasons behind it. The 2026–27 season is adding exactly what the earlier drafts lacked: a timed developmental series with temperature, several clutches followed at once, and a second way clutches fail (abandonment, then ants).
+- **What it is waiting for** is the end of the 2026–27 clutches (emergence dates and brood counts), the identities of the nest X and Y females, and the species’ identity.
+- **The main risk** is the taxonomy holding the natural history hostage. My judgment: if the species proves new and a taxonomist cannot commit to a description within about two months of the data freeze, submit the natural history as *Gelotia* sp. with vouchers deposited, and let the description follow as a separate paper. That is common practice and costs the natural history nothing.
+- **Target journal:** *Peckhamia* first (salticid-specific, natural-history friendly, many figures acceptable); *Journal of Arachnology* as the alternative. <span class="todo">[Check both journals’ current author guidelines, figure limits and fees before formatting.]</span>
+
+### Timeline
+
+| When | What | Done when |
+|---|---|---|
+| Now – 20 Jan 2027 | **Collect.** Daily photographs of female M’s clutch (same framing each time); checks of the vial and of female C; Site 1 every 2–3 days at dusk; keep the logger running. Expected emergence: E1 (vial) 24–30 Dec; R1 28 Dec – 1 Jan; M1 30 Dec – 3 Jan; C1 1–5 Jan | Every 2026–27 clutch has an outcome or a last-seen date |
+| By 20 Jan 2027 | **Freeze the data.** Last day of records for this paper | S1, Table 4 and Fig. 23 final |
+| 20 Jan – 10 Feb | **Process.** Examine the remaining videos; score the full M1 series (S7b); count young and failed eggs; redraw Figs 21–24; build the Fig. 12 plate and S8 time-lapse; renumber figures in order of first citation | All MEDIA NEEDED boxes filled or dropped |
+| In parallel, from now | **Identity.** Palps in standard views (N2); a female specimen for the epigyne and vulva (N1); compare with *G. robusta* and the Kuranda “*Mintonia*” (AM specimen images); decide on a taxonomist co-author | Identity paragraph written, or the decision to submit as *Gelotia* sp. |
+| 10 Feb – 28 Feb | **Write.** Resolve every amber bracket; literature search and verification (L1–L6); permissions (T7); locality and permit statement (T8) | No amber brackets left |
+| Early Mar 2027 | **Friendly review.** One or two arachnologists who know Australian salticids <span class="todo">[who?]</span> | Comments addressed |
+| Mid–late Mar 2027 | **Submit.** Vouchers deposited (QM numbers in the text), media archived with a DOI | Submitted |
+
+### What is needed
+
+**Media (N).** Each code matches a grey box in the draft.
+
+| Code | What | Where it goes | Notes |
+|---|---|---|---|
+| N1 | Female epigyne (ventral) and cleared vulva (dorsal), with scale bars | Fig. 2 | Needs a female specimen |
+| N2 | Male palps in strictly standard views (ventral, retrolateral, dorsal), with scale bars; a second male | Fig. 3 | Ron or Steve, eventually |
+| N3 | Mating photographs of 25 Oct 2026; remains of male H, if kept | Fig. 7B–D | Not in the archive |
+| N4 | The green tree ant at female E’s nest, 2 Dec | Fig. 15D | Phone photos 1000291516–522: upload the originals with metadata |
+| N5 | The rescued eggs in the vial: on arrival, then at each change; outcome and count | Fig. 15G–H; Table 4 | Daily, if anything is visible |
+| N6 | M1 series to emergence: a day-9 phone photo with legs (1000292009–093), setae and colour (S), first moult (M), emergence (X) | Fig. 12I–L; S7b | Same framing every day |
+| N7 | Female C’s clutch: anything that shows the eggs or the young | Fig. 10; Table 4 | Without disturbing her |
+| N8 | Emergence of every clutch that gets there: date, time of day, photographs or video | Figs 12, 23; Table 4 | Settles the time-of-day question too |
+| N9 | Habitat photograph of Site 1 with every nest site marked, and nest heights | Methods; Fig. S1 | One clear wide shot of each tree |
+| N10 | A scale photograph (a ruler) at each lens and magnification used | Scale bars for all figures | Once per setup |
+| N11 | Video contact sheets: 20261129_132156 (spider prey), 20261202_152614 (nest Y), 20261203_172733 and MacroCut_1000292024 (hatching), IMG_1739–1741, IMG_1864–1876, MacroCut 1000278325 and 1000279022 (15 Nov), the “spood wave/sway” edits, MacroCut 879, V31–39 | Sections 3, 4, 8; Table 3 | Needs the files on a computer: over the connector’s size limit |
+| N12 | Any notebook pages after 20 November | S4 | Photograph them |
+
+**Data (D).**
+
+| Code | What | Where |
+|---|---|---|
+| D1 | Female M’s young: count on day ~12–15, failed eggs, brood at emergence | Table 4; S7b |
+| D2 | Egg diameter (from a photograph with a scale) | Section 6 |
+| D3 | Number of eggs rescued from female E’s nest | Section 9; Table 4 |
+| D4 | Nest heights and positions on trees 1 and 2; distances between nests | Sections 1, 5 |
+| D5 | Logger model and position; a second logger at Site 1 if possible | Methods; Fig. 14 |
+| D6 | Capture metadata of the videos in N11 (creation times) | S1; S3 |
+| D7 | Sac diameter (any clutch, from a scaled photograph) | Section 6 |
+
+**Text and decisions (T).**
+
+| Code | What | Where |
+|---|---|---|
+| T1 | Who are nest X and nest Y (G, D or J)? Which tree and height? | Table 1; sections 5, 7; Fig. 16 |
+| T2 | Ron: origin and date; is he Steve? Did he court or mate with female C after 29 Nov? | Table 1; section 4 |
+| T3 | Female E: was she checked on 27–28 Nov? Any sign of her later? | Section 9 |
+| T4 | Female C: is the 27 Nov sheet in the log where the eggs are? Was she adult when collected (sperm-storage test)? | Sections 6, Discussion |
+| T5 | The 14 Jul 2025 female: female A at her spot? gravid? What do the 11 videos show? | Sections 1, 10 |
+| T6 | Identity outcome (*G. robusta*, Kuranda “*Mintonia*”, or new) and co-author decision | Taxonomy; title |
+| T7 | Permission from the iNaturalist observers in S6; names for the acknowledgements (Monika, Ange) | S6; Acknowledgements |
+| T8 | Locality: publish coordinates for Site 1 or withhold; permit statement | Methods |
+| T9 | Older open items: male H’s death date (26 or 28 Oct); the 2024 emergence time; the flutter display; female A’s attempt count after 13 Jan 2026 | Various |
+
+**Literature (L).** Search before any “first record” claim goes in.
+
+| Code | What |
+|---|---|
+| L1 | Read Jackson (1990) in full and check every cell of Table 5 |
+| L2 | Jackson (1977, 1979): what they say about nests, courtship inside and outside nests |
+| L3 | Patoleta & Żabka (2020) full text; Davies & Żabka (1989) plate 5 |
+| L4 | Successive egg batches and sperm storage in spiders; males destroying clutches (Schneider & Lubin 1996: verify) |
+| L5 | *Oecophylla smaragdina* as a predator of arthropods and spider eggs in north Queensland |
+| L6 | Salticid embryonic development and postembryo duration (Abhijith & Hill 2025 and anything comparable); a staging scheme for S7 |
+
+### Questions for Brendan, most useful first
+
+1. Nest X and nest Y: which female is which (G, D or J)? A contact sheet with the photographs is in the repository at `review/nests_X_Y.jpg`.
+2. How many eggs went into the vial, and is anything happening in it?
+3. Where exactly is female C’s clutch: on the sheet in the log hollow she was sitting on at 08:43 on 27 November?
+4. Ron: where and when was he collected, and is he Steve? Did anything happen between him and female C after he tore the sac?
+5. The indoor logger: which room, and how close to female M’s enclosure?
+6. Can you upload the 2 December ant photographs (1000291516–522) and one or two of the 3 December hatching photographs (1000292009–093) to the Gelotia folder, as originals?
+
+</div>
+
+## Changes in v5.0 {#changes}
+
+<div class="plan">
+
+- **Female M’s clutch is followed from day 3 to day 12.** The young hatched from the egg membrane on day 9 (3 December), had segmented legs by day 11, and the mother was sitting on them on day 12 (new Fig. 12, 13; Table S7b). Rewritten: section 8, “Inside the egg”; Discussion, “Development and the timing of emergence”.
+- **Indoor temperature and humidity**, 27 November – 6 December (new Fig. 14; S9; data in the repository).
+- **Female E’s clutch:** guarded 24–26 November (new photographs of 26 Nov); female gone from 29 November; nest torn open by green tree ants on 2 December; eggs rescued to a vial in female M’s enclosure (new Fig. 15; section 9; Discussion).
+- **Nests X and Y**, two further occupied nests at Site 1 from late November (new Fig. 16; Table 1; Table 4).
+- **Correction:** 20261129_133508, called female C on white silk in the handover notes, carries a Site 1 position and shows the nest X female.
+- **Female C:** no sac at 20:08 on 10 November (photograph found); on a sheet in a log hollow at 08:43 on 27 November, the morning after laying (IMG_1867, iPhone XR); her torn, empty first sac on 29 November at 17:54 (new Fig. 10).
+- **Notebook:** a new page for 20 November (female C’s 95-minute fly meal; male Ron in captivity by then, eating a “small spood”) (S4; Table 2).
+- **Wild spider prey:** a female holding a spider, 29 November (Fig. 5C; Table 2).
+- **New older records:** an adult female on female A’s tree on 14 July 2025 (11 photographs, 11 videos), the only dry-season record from the tree; five photographs of 25 December 2025.
+- **Dating:** videos IMG_1739–1741 were probably recorded before 27 November, by the iPhone’s file numbering, so they are probably not of Ron at the sac.
+- **Corrected intervals:** with male H’s death on 26 October, female C rested in his corner ten days later (not five), walked the enclosure five days later (not three) and built her first sac 16 days later (not 13).
+- **Figures renumbered:** v4.13 Figs 10–19 are now 11, 17–22 and 24; Fig. 23 (the 2026–27 season) is redrawn to 6 December. A figure-by-figure source list is in S2.
+- **Media catalogue** for the 769 items added since 12 November (S3; CSV in the repository).
+
+</div>
+
+## Editor’s notes carried forward {#ednotes}
+
+<div class="plan">
+
+1. **Identity.** The palp images in Fig. 3 are usable as provisional figures but not as a description. Re-image the left palp in ventral, retrolateral and dorsal views, with scale bars (N2), and obtain a female (N1).
+2. **Naming.** If the species is new, the description needs a taxonomist co-author, a holotype deposited in a museum, a type locality, a diagnosis, an etymology and ZooBank registration (see Plan to publication).
+3. **Female A, 2025–26.** Confirm the attempt count and dates (Table 4, clutches 4–8, and Fig. 20), and what happened after 13 January 2026.
+4. **The November 2026 hollow photographs.** Are all the hollow photographs of 11–20 November (Fig. 8E–G) female E?
+5. **Emergence time, Christmas 2024:** about 2 pm (timeline) or 9–10 am (2025 notes)?
+6. **The flutter display:** which appendages, how long, and was it filmed?
+7. **Other identities to settle:** which female was filmed in a box indoors on 1 Jan 2025 (V16–18); whether S1b is a separate tree; whether the April–May 2026 silk-canopy females were *Gelotia*.
+8. **Figures.** Add scale bars (N10); renumber in order of first citation once the set is final; consider moving Figs 21–22 to the supplement if the journal limits figures.
+9. **Final pass.** Remove every amber bracket and these notes.
+
+</div>

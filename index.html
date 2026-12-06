@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gelotia paper drafts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d1f21;--ink2:#4a4f55;--muted:#6b7178;--rule:#d9dcdf;--paper:#fbfaf7;--card:#fff;--accent:#2f6b52;--link:#1f5f8b}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink)}
+body{font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.55}
+main{max-width:760px;margin:0 auto;padding:40px 16px 80px}
+h1{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:30px;line-height:1.2;margin:0 0 8px}
+.sub{color:var(--ink2);margin:0 0 28px}
+a{color:var(--link)}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:18px 18px 14px;margin:0 0 14px}
+.card.latest{border-color:var(--accent);box-shadow:0 1px 0 var(--accent)}
+.card h2{font-size:18px;margin:0 0 4px}
+.tag{display:inline-block;font-size:12px;font-weight:600;color:#fff;background:var(--accent);border-radius:3px;padding:1px 6px;margin-left:8px;vertical-align:2px}
+.meta{color:var(--muted);font-size:14px;margin:0 0 10px}
+.links{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:15px}
+h3{font-size:15px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:34px 0 10px}
+ul{padding-left:20px;margin:0}
+li{margin:0 0 6px}
+.note{font-size:14px;color:var(--ink2);border-top:1px solid var(--rule);margin-top:36px;padding-top:14px}
+</style>
+</head>
+<body>
+<main>
+<h1>Life at the nest: <i>Gelotia</i> sp. near Cairns</h1>
+<p class="sub">Working drafts of a natural-history paper on an Australian spider-eating jumping spider (Araneae: Salticidae: Spartaeinae). Brendan Watts.</p>
+
+<div class="card latest">
+<h2>Draft v5.0 <span class="tag">latest</span></h2>
+<p class="meta">6 December 2026 · data to 6 December 2026 · 24 figures, 59 pages as PDF</p>
+<p style="margin:0 0 10px">The first draft with female M’s clutch followed day by day (hatching from the egg membrane on day 9), the indoor temperature log, female E’s abandoned nest and the green-tree-ant attack, nests X and Y, and a full plan to publication.</p>
+<div class="links"><a href="drafts/v5.0/">Read online</a><a href="drafts/v5.0/Gelotia_draft_v5.0.pdf">PDF</a><a href="drafts/v5.0/#plan">Plan to publication</a><a href="drafts/v5.0/#changes">What changed</a><a href="review/nests_X_Y.jpg">Identify the Site 1 females</a></div>
+</div>
+
+<div class="card">
+<h2>Draft v4.13</h2>
+<p class="meta">1 December 2026 · data to 29 November 2026</p>
+<div class="links"><a href="drafts/v4.13/Gelotia_natural_history_working_draft_v4.13.pdf">PDF</a></div>
+</div>
+
+<h3>Data</h3>
+<ul>
+<li><a href="data/indoor_logger_2026-11-27_to_2026-12-06.csv">Indoor temperature and humidity, 15-min readings</a> · <a href="data/indoor_logger_daily_summary.csv">daily summary</a></li>
+<li><a href="data/media_catalogue_additions_2026-11-12_to_2026-12-06.csv">Media catalogue: the 769 photographs, stacks and videos added 12 Nov – 6 Dec 2026</a></li>
+</ul>
+
+<p class="note">Drafts are works in progress: amber brackets mark text still to come. Images published here have had their metadata removed, and no position at the author’s home is given anywhere in this repository. Each draft is built from Markdown in <code>src/</code> with <code>tools/build.py</code>.</p>
+</main>
+</body>
+</html>
