@@ -1,0 +1,2747 @@
+
+Gelotia draft v5.8
+Gelotia paper · draft v5.819 December 2026PDFPlanChangesAll drafts
+Contents
+Review draft v5.6 · 11 December 2026. Small amber superscripts (Q1, Q2 …) mark author queries, listed at the end under Author queries; they and the grey MEDIA NEEDED boxes are to be resolved before submission. Data run to 10 December 2026. Positions at the author’s home are withheld throughout. Nine short video clips are embedded in Supplementary S10 (web version). The plan to publication and the record of changes are in a separate notes file.
+Life at the nest: site fidelity, repeated clutches, maternal care and courtship in an Australian spider-eating jumping spider, Gelotia sp. (Araneae: Salticidae: Spartaeinae)
+Brendan Watts Cairns, Queensland, Australia · Correspondence:
+Abstract
+Gelotia Thorell, 1890 comprises twelve described species of spider-eating jumping spiders from tropical Asia and New Guinea, one of them formally recorded from Australia, but almost nothing is known of how any of them lives. From July 2024 to December 2026 I followed wild and captive Gelotia near Cairns, Queensland, most of them on two trees 3 m apart, using field notes, a captive-animal notebook, a temperature logger, about 1,290 dated photographs and focus stacks, and videos . Breeding was organised around one patch of bark. Females settled at a nest site, usually a shallow hollow in the bark and once beneath a projecting knob of it, and stayed there gravid for days to weeks before laying about 40–45 eggs in a flat sac under a sheet of their own silk. They sat on the sac and later beside it; in the one fully documented wild emergence the mother was on the nest as her spiderlings left, 38–40 days after laying (36 days in a clutch kept indoors). Indoors, at a mean of 28 °C, one clutch hatched from the egg membrane nine days after laying, and by days 13–14 the young were dark, setose and moving beneath their mother. Clutches were often lost. One female laid at least five clutches over two wet seasons, of which one is known to have produced spiderlings; a gecko probably ate another female’s clutch, and she laid again in the same hollow about four weeks later; green tree ants (Oecophylla smaragdina) tore open a third female’s nest after she had left it, though young later hatched from the few eggs left on the bark. Nest sites were reused across seasons, and in late November 2026 at least three clutches were held at once on the two trees. Females ate spiders as well as insects, among them Jacksonoides queenslandicus, the commonest jumping spider on the trunks. A captive male displayed by holding one or both pedipalps raised vertically above the carapace for many seconds, without the rhythmic movement of the palps seen in walking females (about half a cycle a second), and a wild male on a tree with a gravid female held the same posture and lifted a first leg vertically; another male mated with a female while she fed and was eaten by her the next day. Adult males were recorded in August, October, December–January and April–June. Records by other observers place the genus from near Mossman to the Innisfail–Babinda district, and museum specimens catalogued as Mintonia extend it from Cape Tribulation to Paluma. To my knowledge these are the first records of courtship, mating, egg care and development in the genus .
+Keywords Araneae; Salticidae; Spartaeinae; Gelotia; nest-site fidelity; clutch loss; re-nesting; maternal care; embryonic development; postembryo; Oecophylla smaragdina; courtship display; sexual cannibalism; araneophagy; phenology; citizen science; Wet Tropics; Queensland
+Introduction
+Portia, whose species invade the webs of other spiders, pluck the silk to imitate struggling prey, and approach their victims with a slow, stop–start gait that makes them look like drifting debris (Jackson 1995; Harland & Jackson 2001). Most other spartaeine genera are known from a handful of preserved specimens, and their behaviour has rarely been described.
+Gelotia Thorell, 1890 is one such genus. Its twelve described species range from India and Sri Lanka through southern China and South-East Asia to New Guinea, where the most recent, G. korowai, was described this year (Takács-Vágó et al. 2026; World Spider Catalog 2026). In Australia the genus has been collected in rainforest from Iron Range to Townsville, sometimes under bark (Richardson et al. 2024). Only one species is formally recorded here: G. robusta Wanless, 1984, described from a male from New Britain (Wanless 1984) and recorded from north-eastern Queensland, with the first description of the female, by Patoleta & Żabka (2020).
+Mintonia sp. Their drawings of the male palp were not of the Kuranda animal but were borrowed from Wanless’s (1984) account of M. tauricornis from Borneo, and the species appears under Mintonia in the national field guide (Whyte & Anderson 2017). Patoleta & Żabka (2020) distinguished G. robusta from this “Mintonia” sp. by the course of the female’s fertilisation ducts, and it is now treated as an undescribed Gelotia (Richardson et al. 2024). Other undescribed Australian Gelotia are known from unpublished collections (Richardson et al. 2024).
+G. syringopalpis, and which invaded other spiders’ webs, plucked their silk to lure the resident, and rested and laid its eggs on dead leaves suspended in other spiders’ webs. Gelotia lanka Wijesinghe, 1991 was described from Sri Lanka the following year, and Jackson’s group later tested “G. lanka” from Galle, the district that includes Kaneliya (Nelson et al. 2012), so the two are probably the same species. That later study found that males of G. lanka are drawn to the odour of a conspecific female (17 of 20 males) and prefer it to that of a female of another species (16 of 20), whereas females ignore the odour of males (Nelson et al. 2012). Nothing has been published on courtship, mating, egg care or development in any Gelotia.
+Gelotia on a single tree near Cairns, together with her neighbours on that tree and another 3 m away, a second female kept indoors through one clutch and, in 2026, two captive females, each through a clutch, and three males. This paper sets out everything recorded about the species so far: its habitat, movement, diet and courtship, and above all its breeding. That part of the account is organised around what turned out to be the centre of a female’s breeding life, her nest site: the weeks she spends at it before laying, the eggs she guards there, the clutches she loses and replaces, and the reuse of good sites from one season to the next. It also follows one clutch, indoors, day by day from laying , with the temperature logged. The paper documents the male pedipalp, to establish which of the Australian species these animals are, and gathers the records of other observers on iNaturalist.
+Materials and methods
+Study area
+MEDIA NEEDED (N9) · A habitat photograph of Site 1: trees 1 and 2 with the nest sites of females A, D, E and G and nests X and Y marked, and their heights above the ground. Candidate Fig. S1.
+Editor’s note. Decide whether to publish exact coordinates or withhold them and lodge them with the museum alongside the vouchers. Taxonomic papers normally give them; a short sentence can explain any withholding. The home location (site S2 in the media catalogue) is never published.
+Animals
+Table 1. Individuals in this study. Names are those used in the field notes and notebook.
+Code |
+Field name |
+Sex |
+Origin |
+Period of records |
+Notes |
+Female A |
+“Sally” |
+F |
+Wild; site S1 (tree 1 of Site 1) |
+18 Nov 2024 – 26 Apr 2026 |
+Resident at the same spot on the same tree; never taken into captivity. Three clutches Nov 2024 – Jan 2025; at least three, and by my count four, Dec 2025 – Jan 2026. Probably the female photographed on the tree on 14 Jul 2025 |
+Female B |
+“Individual 1” (“Minty” in a December 2024 note) |
+F |
+Wild; collected gravid 14 Nov 2024 and photographed that day at site S3 |
+14 Nov 2024 – 1 Jan 2025 |
+Kept indoors for one clutch; released with her brood on her original tree, 27 Dec 2024 |
+S1b female |
+— |
+F |
+Wild; site S1b, 55 m from S1 |
+7–26 Jan 2025 |
+Gravid 8–9 Jan; on an oval nest 25–26 Jan. Photographed at S1b minutes before female A was photographed at S1 on 8 Jan, so a different individual |
+Autumn 2026 females |
+— |
+F |
+Wild; site S1 |
+28 Apr – 13 May 2026 |
+One on a nest in a bark hollow, recorded on 28 Apr as probably female A and on 3 May as not her; its spiderlings were probably Jacksonoides (excluded). A second female under a silk canopy on nearby bark |
+Female D |
+“New wild female” |
+F |
+Wild; Site 1, tree 1, low on the trunk |
+30 Oct 2026 – present |
+In a silk-lined bark hollow at dusk, 30 Oct; the next day her nest had been bitten open, probably by a gecko , exposing the eggs, and within a few days nest and female were gone. Back in the same hollow, among the remnants of her silk and gravid again, by 11 Nov; there on most visits to 20 Nov (Fig. 10E–G) and on 24 Nov, still without eggs, when she gave a threat display at a male Jacksonoides. Laid again in the same hollow between 24 and 29 Nov (nest X), and on her new sheet on every visit to 3 Dec. A narrow white V in the eye region separates her from female E, though not from every female (Methods; Fig. S2) |
+Female E |
+— |
+F |
+Wild; Site 1, tree 1, high (about head height) |
+18 Nov – 26 Nov 2026 |
+Enormously gravid at her site on 18 Nov; laid about 18–20 Nov; guarding 24–26 Nov. Absent from her intact nest at every visit from 29 Nov; the nest was torn open by green tree ants on 2 Dec. Most of the eggs were moved indoors and had not hatched by 19 Dec; young were under the silk left on the bark on 12 Dec |
+Female G |
+— |
+F |
+Wild; Site 1, tree 2, high |
+24 Nov 2026 – present |
+Guarding eggs at a nest site among lobed bark flakes, high on tree 2; returned over them as the camera approached, without displaying. Photographed 24–25 Nov |
+Female J |
+— |
+F |
+Wild; Site 1, tree 2, low on the trunk |
+25 Nov 2026 – present |
+In a small bark hollow on the evening of 25 Nov (18:00–18:26 and stacks of 20:10–20:14); on silk in the same hollow by 26 Nov, and the female of nest Y thereafter. A dark mark beside one eye identifies her (Methods). Whether she was the female filmed feeding on a subadult male Jacksonoides on 2 Dec is unknown: no eye mark is visible in the clip (section 3). (There is no female I, to avoid confusion with the numeral 1) |
+Female K |
+— |
+F |
+Wild; Site 1 |
+8–10 Dec 2026 |
+Found at night on 8 Dec in a cavity beneath a moss-covered knob of bark, with her silk and, by 10 Dec, a dense white mass of silk on the underside of the knob above her (section 5; Fig. 9A, B). New to the study (observer) |
+Nest X |
+— |
+F |
+Wild; Site 1, tree 1, low |
+29 Nov – 3 Dec 2026 |
+Female D’s second clutch: the same hollow as her first, identified by a tuft of white silk with a dark particle beside it, photographed in the same place on 24 Nov (D, no eggs) and 29 Nov (on a sheet) |
+Nest Y |
+— |
+F |
+Wild; Site 1, tree 2, low: female J’s hollow |
+26 Nov – 5 Dec 2026 |
+A female on a silk sheet in a rough, mossy bark hollow, on 26 and 30 Nov and from 2 to 5 Dec: female J |
+Female R |
+— |
+F |
+Wild; site R1, about 5.6 km SW of S1 |
+22 Nov 2026 |
+On freshly laid eggs under a silk sheet |
+Female C |
+“Sally2” (“Sally” in the notebook) |
+F |
+Collected from female A’s tree on 18 Oct 2026 |
+18 Oct 2026 – present |
+Mated 25 Oct 2026. Made a small, malformed, empty sac in the early hours of 11 Nov and sat on it until 19 Nov; a male tore it open on 29 Nov. Laid her clutch on the night of 26 Nov; the next morning she was on a silk sheet in a hollow of the log in her enclosure |
+Female M |
+“Molly” |
+F |
+Wild; collected outside Cairns Hospital, central Cairns (site L6), on 4 Nov 2026 |
+4 Nov 2026 – present |
+Notably darker than female C. Laid a clutch of rounded eggs on the acrylic wall in the top corner of her enclosure on 24 Nov, 20 days after collection; still sitting over the hatched young on day 12 (6 Dec) |
+Male H |
+“Harry” |
+M |
+|
+– 26 Oct 2026 |
+Palp-raising display filmed (camera clips 875, 879 and 881, and close views 278325 and 279022; the “spood wave” edits are from clip 881); filmed holding a fly in clip 927 (Fig. 6F); mated with female C; killed and eaten by her the next day |
+Male S |
+“Steve” |
+M |
+|
+29 Oct 2026 – present |
+With female C 29–30 Oct, then housed alone |
+Male “Ron” |
+“Ron” |
+M |
+|
+By 20 Nov 2026 – present |
+In captivity by 20 Nov (notebook). Put in with female C on 29 Nov to film courtship; went straight to her abandoned sac and tore it open. Probably the male on wood in IMG_1739 (21 Nov by its metadata, when male H was already dead; the observer could not tell which) |
+Wild males |
+— |
+M |
+Site S1; Redlynch (24 Dec 2024) |
+19, 24, 27, 29 Dec 2024; 1, 6, 9 Jan 2025; 5 Apr 2025; 1 Jan 2026; late Apr, 26 Apr, 8 May (two at once), 21 Aug, 25 and 31 Oct 2026 |
+Not marked; carapace colour suggests at least two in Dec 2024 . Two had unusually pale (“blonde”) palps: 1 Jan 2025 (Fig. 18C) and 21 Aug 2026. Three seen in the week to 28 Apr 2026 |
+Observations
+Captive animals
+Following a clutch. Female M laid on the acrylic wall of her enclosure, so her eggs could be photographed from outside, through the wall, without disturbing her. From day 3 (27 November) they were photographed one or more times a day, mostly through a clip-on microscope lens held against the wall, with the whole clutch photographed at lower magnification on some days. Each photograph is scored for the most advanced of nine stages that can be seen in a photograph (Supplementary S7). Only female M’s clutch could be followed in this way; the others were on bark, wood or silk.
+Temperature and humidity. From 27 November 2026 a logger sitting on the roof of female M’s enclosure, about 5 mm from her clutch, which was attached just below the roof, recorded air temperature and relative humidity every 15 min.
+Records by other observers
+Gelotia in Australia (21, 18 of them mine), for Australian observations identified only to Spartaeinae or one of its tribes (32), for Portia fimbriata within 150 km of Cairns (83), and for observations identified only to Salticidae within 80 km of Cairns (348). Every photograph was screened; observations accepted as Gelotia are listed in Supplementary S6 . Records were also counted by month, as days with any record and days with an adult male, combining this study with S6 (Fig. 23).
+Imaging
+Definitions
+Microscopy
+G. robusta uses the dorsal cymbial outgrowth (Patoleta & Żabka 2020). Right palps are shown mirrored, to match the left, and this is stated in the legend. Measurements are in millimetres .
+Deposition, data and permits
+Taxonomy
+Family Salticidae Blackwall, 1841Subfamily Spartaeinae Wanless, 1984Genus Gelotia Thorell, 1890
+Gelotia sp. (Figures 1–3)
+Editor’s note. Replace “Gelotia sp.” throughout once identity is settled. There are three possible outcomes. (1) The animals are G. robusta: the paper becomes the first natural history of a named species. (2) They are the Kuranda “Mintonia” sp. of Davies & Żabka (1989): the species is undescribed, and this paper (or a companion paper) describes and names it. (3) They are neither: also a new species. Outcomes 2 and 3 need a formal description with a taxonomist as co-author (holotype, type locality, diagnosis, etymology, ZooBank registration). The published character separating G. robusta from the Kuranda species is in the female (fertilisation ducts), so the vulva matters as much as the male palps.
+A
+B
+C
+D
+Figure 1. Gelotia sp., sexual dimorphism in life, all on female A’s tree. A, female A, dorsal view, 25 December 2024, 16:21; B, adult male, dorsal view, 19 December 2024, 16:48; C, female A, frontal view, 25 December 2024, 16:12, showing the pale, setose pedipalps and white clypeal band; D, adult male, frontal view, 25 October 2026, 16:08 , showing the dark palpal bulbs set off by white setae.
+Material examined.
+Comparative material. Descriptions and figures of G. robusta in Wanless (1984: 174 ) and Patoleta & Żabka (2020: 281 ); “Mintonia” sp. from Kuranda in Davies & Żabka (1989: 194, plate 5, 265), probably Australian Museum KS.18233 (Kuranda, 14 March 1976, N. C. Coleman, determined by M. Żabka in 1987), the only Kuranda “Mintonia” in the museum’s data . Four further specimens of the same apparent species, all catalogued as Mintonia, are held in the Australian National Insect Collection, Canberra: 42-001334 (Paluma, 28 January 1999), 42-001342 and 42-001360 (Paluma, 29 December 1999) and 42-002150 (Cape Tribulation, female, 26 November 2015) (Atlas of Living Australia and GBIF, accessed November 2026) .
+Male pedipalp, provisional description (Fig. 3; to be checked on images in strictly standard views). Retrolateral tibial apophysis long, dark and finger-like, with a blunt tip, arising from the distal margin of the tibia and directed distally along the bulb ; a possible smaller ventral tibial apophysis . Tegulum large and rounded, filling most of the cymbial cavity; after clearing, the sperm duct is visible as a coiled loop near its retrolateral margin (Fig. 3C). Embolus . Cymbium oval, densely clothed dorsally in long pale setae (Fig. 3E) .
+Identification.
+Male.
+Female.
+Colour in life. Adult females are mottled grey-brown to cream, with pale, densely setose (“fluffy”) pedipalps, a white band across the clypeus below the anterior median eyes, and dark chelicerae with white-tipped setae (Fig. 1A, C). The abdomen tapers to a point and in some females bears white chevrons, small tufts and, in some lights, an iridescent sheen . Adult males have a dark carapace with pale marginal bands, enlarged dark palpal bulbs set off by white or cream setae on the patella and tibia, banded legs and a mottled abdomen (Fig. 1B, D); one male’s carapace showed a green metallic sheen in sunlight (Fig. 19F) . Spiderlings look quite unlike adults, with a dark brown abdomen bearing a broad white median band and translucent, banded legs (Fig. 19A), and an older juvenile was darker and more contrastingly mottled than adults (Fig. 19B). Postembryos, still inside the nest, are pale grey, smooth and translucent-legged (Fig. 14G). Apparent colour depends on the light: photographs of female A taken minutes apart show her orange-brown in some and grey in others, so colour cannot be used to recognise individuals. The anterior median eyes reflect green in video and in close photographs (Fig. 12C).
+Sexing in the field. Adult females have white, brush-like, fluffy pedipalps (Fig. 19D); adult males have solid, compact palps like boxing gloves, usually dark (Figs 1D, 19F). Colour alone can mislead: two males, filmed on 1 January 2025 (Fig. 18C) and photographed on 21 August 2026, had unusually pale, blonde palps, and an individual first recorded as a female proved, on 21 June 2026, to be a male. The texture of the palps, brush-like or solid, is the better guide.
+Distribution. In this study the species was found at seven localities up to about 13 km apart, two of them in central Cairns. Records by other observers on iNaturalist that I accept as Gelotia extend this north to Wonga, near Mossman (2019), west to Kuranda (2024) and south to Bartle Frere (2024) and the Innisfail–Babinda district (2024–2025), and include a female photographed about 110 m from female A’s tree in January 2021, more than three years before this study began (Supplementary S6). An adult male photographed on Daintree beach was posted to Reddit by another observer . Museum specimens catalogued as Mintonia extend the range further, north to Cape Tribulation (2015) and south to Paluma (1999), in the southern Wet Tropics . Whether all of these are one species is unknown.
+Remarks. The field notes for this study originally filed these spiders under Mintonia, following the field guide (Whyte & Anderson 2017). Kuranda, the locality of the “Mintonia” sp. of Davies & Żabka (1989), is about 25 km from Cairns , which makes that species the first candidate to test.
+A
+MEDIA NEEDED (N1)Epigyne, ventral view, with scale bar.
+B
+MEDIA NEEDED (N1)Vulva, cleared, dorsal view: ducts and spermathecae.
+Figure 2. Female genitalia of Gelotia sp. A female specimen is needed: a captive female that dies after the season, or a voucher collected with permission.
+A
+B
+C
+D
+E
+F
+MEDIA NEEDED (N2)Second male, same view as A, to show variation.
+Figure 3. Male pedipalps of Gelotia sp., distal end up, photographed through a microscope and focus-stacked, 2–6 November 2026. A, left palp, ventral view, showing the retrolateral tibial apophysis (lower right) beside the dark tegulum; B, right palp, ventral view, mirrored to match A; C, right palp after clearing, ventral view, mirrored: the tegulum is translucent and the coiled sperm duct visible; D, lateral view, with the tibial apophysis in profile ; the orange ring is a reflection on the patella, not a structure; E, dorsal view of the cymbium and its setae, with the tibial apophysis at the base ; F, placeholder. Images were rotated to the standard orientation, with corners filled in the background colour, and white balance and contrast were adjusted across each whole image. Provisional: replace with images in strictly standard views, with scale bars (N2); two further stacks of the bulb in ventral view, made on 3 November, are in the archive.
+Natural history
+1. Where they live
+A
+B
+C
+D
+Figure 4. Resting in cobwebs. A, an individual in a cobweb among dead leaf fragments in a bark crevice, female A’s tree, 1 January 2025, 14:48; B, an adult female, with white, brush-like pedipalps, in a sheet of cobweb in a bark crevice, same tree, two minutes earlier (perhaps the individual in A); C, an adult, probably female, in a tangle of cobweb in the corner of a plastic structure, site S3, 21 July 2024, 12:40; D, a female in a cobweb among moss, central Cairns (site L5), 22 July 2026, 13:38.
+2. Movement and jumping
+Figure 5. Females on the move. A–B, a female on foliose lichen on female A’s tree, 14 July 2025, 15:40, two frames 32 s apart from one video (20250714_154014): A, against darker lichen and moss; B, against pale lichen. C, six frames from 4.2 s of a female walking towards the camera on the mossy bark of Site 1, 17 November 2026, 17:38, stabilised on her carapace (times from 42.0 s into clip 20261117_173816; Video S1): each palp swings up and in to the level of the chelicerae or the anterior median eyes, then down and out. D, height of each palp through the same 4.2 s, measured in every frame (60 per second) as the mean height of its pale setae and smoothed over 7 frames; dotted lines mark the frames in C. Heights are in pixels of the half-resolution stabilised frame, up = raised.
+3. Prey
+Jacksonoides queenslandicus (Salticidae) in her chelicerae, its legs drawn in (Fig. 6C, D; Video S4). The clip shows feeding, not capture: she holds the prey throughout, turning with it on the bark. Examined frame by frame (keyframes about once a second from the 4K original), it also shows how the meal was held: the front of the prey was inside her chelicerae and its abdomen hung free below them, spinnerets at the tip; her white palps stayed lowered on either side of it, and for most of the last half-minute she held one first leg arched high over it. She turned on the bark with it three times, at about 15, 30 and 62 s, and never set it down. On 2 December at 15:26, three minutes after the female of nest Y (female J, tree 2, low) was photographed on her sheet, a female was filmed for 26 s feeding on a subadult male J. queenslandicus, already with long, dark chelicerae and long, orange-and-black first legs (Fig. 6E; Video S5). The prey hangs head-down below her chelicerae throughout the clip, its face to the camera; as far as can be seen she holds it by the back of the carapace . No eye mark is visible in the clip, so whether she was J cannot be said. Jacksonoides queenslandicus is the commonest jumping spider on these trunks, and the same species that female D faced down at her nest site on 24 November (section 5). The contrast with the only earlier study is striking: in the laboratory, Jackson’s (1990b) Sri Lankan Gelotia readily caught juvenile pisaurid and clubionid spiders but rarely caught J. queenslandicus, because these salticids saw Gelotia coming and moved away. These are the first photographs of spider prey in this study. My notes also record female A feeding on other spiders , my notes from September 2025 list orb-weavers among the prey, and they record web-plucking at other spiders’ webs without naming the individual . Insects are also taken: the same notes list freshly hatched small cicadas . On 7 January 2025 a female at S1b, probably the gravid S1b female, was photographed at 17:54 feeding on a large leafhopper (Cicadellidae) (Fig. 6A), and on 25 January 2026 a female on S1 was feeding on a large fly with banded wings, possibly a signal fly (Platystomatidae) (Fig. 6B) . Female B appeared to be feeding on a small pale insect in her container on 18 November 2024, the day before she laid. Two more wild records came to light in the video and photograph archive. On the morning of 20 December 2025, the day she came back to her site after losing her second clutch, female A was filmed twice in two minutes holding a small, dark prey in her chelicerae; a thin dark leg or antenna lay across them in the first clip, and by the second the prey was reduced to a crumpled mass at their tips (Fig. 6G) . Five days later she was guarding her third clutch (section 9). And at dusk on 11 December 2026 a female at Site 1 held an elongate, spindle-shaped brown prey about as long as her own body, hanging below her chelicerae, among long lines of cobweb silk (Fig. 6H) .
+Table 2. Prey records.
+Prey |
+Predator |
+Date |
+Setting |
+Source |
+Jumping spider, Jacksonoides queenslandicus (identified by the observer) |
+Adult female, roaming between nest sites; not J (observer’s judgement) |
+29 Nov 2026, 13:21 |
+Wild, Site 1, tree 2 |
+Photographs (Fig. 6C); video 20261129_132156, 93 s (Fig. 6D; Video S4) |
+Jumping spider, J. queenslandicus, subadult male (identified by the observer) |
+Adult female, identity unknown (no eye mark visible) |
+2 Dec 2026, 15:26 |
+Wild, Site 1, tree 2 |
+Video 20261202_152614, 26 s (Fig. 6E; Video S5) |
+Elongate brown prey, about one body length; perhaps a moth (Lepidoptera) |
+Adult female, identity unknown |
+11 Dec 2026, 18:35–18:36 |
+Wild, Site 1, among cobweb lines |
+Photographs 20261211_183515 to _183615 (Fig. 6H) |
+Spiders |
+Female A |
+|
+Wild |
+Field notes |
+Orb-weaving spiders (Araneidae) |
+Not recorded |
+By Sep 2025 |
+Wild |
+iNaturalist note |
+Freshly hatched cicadas (Cicadidae) |
+Not recorded |
+By Sep 2025 |
+Wild |
+iNaturalist note |
+Leafhoppers and sharpshooters (Cicadellidae: Cicadellinae) |
+Not recorded |
+|
+Wild |
+Field notes |
+Small pale insect |
+Female B |
+18 Nov 2024 |
+Captive, the day before laying |
+Photographs |
+Large leafhopper (Cicadellidae) |
+Probably the S1b female |
+7 Jan 2025, 17:54 |
+Wild |
+Photographs (Fig. 6A) |
+Large leafhopper or cicada |
+Female A |
+About 30 Nov – 1 Dec 2025, the day before laying |
+Wild |
+Recollection |
+Large prey |
+Female A |
+About 8–9 Dec 2025, a day or so before re-laying |
+Wild |
+Recollection |
+Small dark prey, unidentified |
+Female A |
+20 Dec 2025, 10:46–10:48 |
+Wild; the morning she returned to her site |
+Videos 20251220_104600 and _104738 (Fig. 6G) |
+Large fly with banded wings, possibly Platystomatidae |
+Female, unidentified |
+25 Jan 2026, 16:22 |
+Wild |
+Photographs (Fig. 6B) |
+Fly (Diptera) |
+Female C |
+25 Oct 2026 |
+Captive; eaten during mating |
+Photographs; notebook |
+Fly (Diptera), red-eyed |
+Male H |
+Oct 2026, by 26 Oct |
+Captive; held in the chelicerae for at least 51 s |
+Clip 927 (Fig. 6F) |
+Small spider |
+Female C |
+Late Oct 2026 |
+Captive |
+Notebook |
+Conspecific adult male (male H) |
+Female C |
+26 Oct 2026 |
+Captive; the day after mating |
+Notebook; observer |
+Small cricket (Gryllidae), offered |
+Male S |
+31 Oct 2026 |
+Captive; ignored |
+Notebook |
+Housefly (Muscidae) |
+Female C |
+By 9 Nov 2026 |
+Captive; about 2 h to eat |
+Notebook |
+Fruit fly (Drosophilidae) |
+Female C |
+9 Nov 2026, 16:30 |
+Captive; about 1½ to eat |
+Notebook |
+Small fly, offered |
+Female C |
+9 Nov 2026 |
+Captive; ignored, then probably eaten overnight |
+Notebook |
+Leafhopper (Cicadellidae) |
+Female M |
+10 Nov 2026, evening |
+Captive; eaten “whole” |
+Notebook |
+Housefly (Muscidae), offered |
+Female M |
+11 Nov 2026, 20:30 |
+Captive |
+Notebook |
+Fly (Diptera) |
+Female C |
+20 Nov 2026, 10:55–12:30 |
+Captive; 95 min; six days before laying |
+Notebook |
+“Small spood” (small jumping spider?) or small flying insect |
+Male “Ron” |
+20 Nov 2026, 13:00–14:40 |
+Captive |
+Notebook |
+A
+B
+C
+D
+E
+F
+G
+H
+Figure 6. Prey. A, a female, probably the gravid S1b female, feeding on a large leafhopper (Cicadellidae), site S1b, 7 January 2025, 17:54; B, a female feeding on a large fly with banded wings, possibly a signal fly (Platystomatidae), female A’s tree, 25 January 2026, 16:22; C, a female, not J, holding a Jacksonoides queenslandicus in her chelicerae, tree 2 of Site 1, 29 November 2026, 13:21; D, the same female feeding, frame from video 20261129_132156; E, a female of unknown identity feeding on a subadult male J. queenslandicus, tree 2 of Site 1, 2 December 2026, 15:26, frame from video 20261202_152614, showing the prey’s face, chelicerae and a long first leg; the female is just above the frame. F, male H holding a fly, its red compound eye visible, in his enclosure, October 2026 (frame from clip 927, video V42); the pale shape beneath him is his reflection in the floor of the enclosure (observer). G, female A holding a small dark prey, a thin leg or antenna across her chelicerae, the morning she returned to her site, 20 December 2025, 10:46 (frame from video 20251220_104600, enlarged). H, a female holding an elongate brown prey, perhaps a moth, among cobweb lines, Site 1, 11 December 2026, 18:35.
+4. Males, courtship and mating
+Male display. In October 2026 male H performed a display I had not seen before. He raised both pedipalps vertically above the front of the carapace, held them there, and kept one or both raised as he moved off; in one sequence he also held a first leg straight up (Fig. 7A–C, I; Table 3; Videos S2, S3). With palps and legs raised, a flat, bark-coloured spider becomes, for a moment, tall and angular. The original camera clips have now been examined frame by frame. In clip 875 (28 s) he held both palps up for 2 s, lowered one for 2 s, raised both again for 4.5 s, then kept one raised for the next 15 s while he walked away; in clip 881 one palp was raised and a first leg held vertical for about 2.5 s, and after a cut both palps were up for the remaining 5 s (Fig. 7I). In neither clip, sampled every 0.5 and 0.2 s, were the palps waved rhythmically: what changed, slowly, was which palp was up, and the only other movement was a single slow forward tilt of one raised palp (Fig. 7H). I had suspected that the raised palps open a dance in which they are then waved; on these clips the held posture is the display, although the clips are exports from an editing app and 881 contains a cut, so brief movements may have been edited out. The clips were filmed in his enclosure, on or before 26 October. Female C is not in frame in 875 or 881 , but she was near when a third clip, 879 (62 s), was filmed (observer). It gives a side view: both palps held up above the front of the carapace, femora near vertical and the dark palpal tips tilted forward over the eyes, while the first legs reach forward and down to the surface (Fig. 7G). Two edited clips titled “spood wave” contain the same 4.5 s from the start of clip 881, played twice (frames 1–134 repeat exactly as frames 135–268): one raised palp tilts forward, from vertical to nearly horizontal, and back again over about 1.7 s, while one first leg is held straight up behind the head (Fig. 7H). Two further close views of a male exported on 15 November (MacroCut 278325 and 279022) are also of male H (observer). In a fourth clip, 927, he stood holding a fly on the reflective floor of his enclosure and raised one palp for 19 s, lowered it for 11 s, then raised it again (Figs 6F, 7I), so the raised palp is not confined to moments when he was approaching a female. Salticids respond to their own mirror image, and he may have been displaying to his reflection .
+Gelotia in Sri Lanka. While walking and during pauses, his females moved their palps in a continuous circle, one to two times a second, up and in until the patellae were in front of the anterior median eyes, then down and out beside the chelicerae; bouts lasted 2–10 s, and the first legs waved up and down at a similar rate. Male H’s palps were held well above the top of the carapace and kept there, and changed position slowly; the one female measured here moved hers in Jackson’s pattern, if more slowly (section 2; Fig. 5). Because Gelotia waves its palps in ordinary locomotion, a palp display has to be shown to be aimed at a female, by comparing what a male does with a female in view and with none.
+Wild males. Video from female A’s tree shows males of the 2024–25 wet season using their first legs and pedipalps as signals (Fig. 7D–F). On 19 December 2024 a male walking over moss raised both first legs straight up in a V, held them there for about three seconds, and raised one or both again twice in the next 15 s (Fig. 7D). On 29 December a male with dark palpal bulbs faced the camera on the bark beside female A’s nest, lifting a first leg to show its white-fringed segments and swinging both palps down and out and back in, the cream setae on the palpal patella and tibia flashing as they moved (Fig. 7E; a CapCut edit, probably of clip V14). On 1 January 2025 at 14:55, three minutes after female A was filmed on the same tree, an adult male held both first legs arched forward over his head and his palps raised in front of the face, the dark bulbs lifted clear of the bark, for most of a 19-s clip (Fig. 7F). None of these males was filmed with a female in frame, so whether the signals were aimed at a female, a rival or the camera is unknown; salticid males do display at lenses. The view from above cannot show whether the 1 January male’s palps were as vertical as male H’s. A wild male filmed in 2026 can be compared directly. On 14 November at 18:00–18:05, a few minutes after a gravid female was photographed in the hollow of Fig. 10F on tree 1 of Site 1, an adult male with dark palpal bulbs was photographed and then filmed for 44 s (4K, 60 frames per second) on mossy bark beside a crevice under a dead twig, a different spot from the hollow . In the first 12 s, examined five frames a second, he held both palps raised in front of and beside his face, the dark cymbia forward and the cream patellae and tibiae outward, changing slowly which was higher, and at 10.4–11.6 s lifted one first leg until it stood vertical above the carapace (Fig. 7J); a photograph taken two minutes before the clip shows the palps up in the same way. This is male H’s posture, palps raised and a first leg held straight up, in a wild male on a tree where a gravid female was sitting, so it is not an artefact of captivity; whether it was aimed at her, at another spider or at the camera and torch cannot be told from the record. Males were also seen beside females at their nests: on 6 January 2025 an adult male was beside female A on her nest silk in the morning and again in the afternoon, and on 9 January a dark-palped male was at her new sac site. On 8 May 2026 two adult males were on female A’s tree at once; I watched to see whether either would approach a female while I had the camera ready, but neither did (iNaturalist note, observation 359574595).
+Female signals. On 26 April 2026 female A was seen waving her pale pedipalps towards a dark-palped male on her tree, apparently in courtship . Low-resolution photographs taken at 17:37–17:45 that day show a pale and a dark individual on the trunk, but not the behaviour. In a clip probably filmed on 30 October 2026, with male S in her enclosure, female C raised her first legs (Video S7; an edited clip of several scenes) . Females also raise the first legs with no male in view: on 25 December 2025 at 17:14, sitting on the silk of her nest, female A held both first legs up in a V for about 22 s while I filmed her (Video S6) .
+A
+B
+C
+D
+E
+F
+G
+H
+I
+J
+Figure 7. Signalling postures of males of Gelotia sp., all frames from video. A–C, captive male H in his enclosure, October 2026, on or before 26 October: A, both palps raised vertically; B, palps still raised as he moves, later in the same clip; C, palps and first legs raised. D–F, wild males on female A’s tree: D, an individual, probably the male photographed that afternoon, with both first legs raised in a V, filmed 19 December 2024 (CapCut edit V05); E, an adult male facing the camera with the left first leg lifted and both palps swung down and out, 29 December 2024 (CapCut edit V15, probably of clip V14); F, an adult male with both first legs arched forward over the head and the palps raised in front of the face, dorsal view, 1 January 2025, 14:55 (clip V28). G, male H in side view, both palps raised above the front of the carapace and the first legs reaching forward (clip 879, filmed in October 2026, exported 1 November); H, six frames from the 4.5-s “spood wave” loop of male H, times from the start of the loop: one palp tilts forward to near horizontal by 0.93 s and is upright again by 1.73 s, while a first leg is held straight up (the loop is the first 4.5 s of clip 881); I, timeline of palp and first-leg posture of male H in clips 875 and 881, scored every 0.5 s (875) and 0.2 s (881) from the original files, and in clip 927, scored every 1 s, in which he is holding a fly and the pale shape beneath him is his own reflection (Fig. 6F). Clip times are from the exported files, and 881 contains a cut. J, a wild adult male on mossy bark, tree 1 of Site 1, 14 November 2026, 18:05, six frames from the first 12 s of video 20261114_180517 (times from the start of the clip; tiles cropped from a 1920-pixel contact sheet, to be replaced by full-resolution frames): both palps raised in front of and beside the face throughout, and from 10.4 s one first leg lifted vertically above the carapace.
+Table 3. Provisional ethogram of courtship and threat elements.
+Element |
+Description |
+Seen in |
+Duration |
+Figure |
+Palps raised |
+Both pedipalps, or one, held vertically above the front of the carapace, kept raised as the male moves; no rhythmic waving |
+Male H; a wild male, 14 Nov 2026 |
+Both up for up to 4.5 s, one up for up to 15 s, in a 28-s clip |
+7A–B, I, J; Video S2 |
+Legs I arched, palps up |
+First legs arched forward over the head, palps held up in front of the face (dorsal view) |
+Wild male, 1 Jan 2025 |
+Most of 19 s |
+7F |
+Palp swinging |
+Palps swung down and out and back in, cream patellar and tibial setae flashing; one first leg lifted |
+Wild male, 29 Dec 2024 |
+? |
+7E |
+Raised palp tilted |
+With both palps raised, one palp tilted forward to near horizontal and back |
+Male H |
+About 1.7 s for one cycle (clip 881) |
+7H; Video S3 |
+Limb waving (threat) |
+Alternate single legs waved, with other “random” movements, when a threat approached |
+Female B (my note on her iNaturalist observation of 14 Nov 2024) |
+? |
+— |
+Legs I raised |
+First legs held straight up, together in a V or one at a time |
+Male H; wild males, 19 Dec 2024 and 14 Nov 2026 (one leg) |
+About 3 s |
+7C–D, I, J; Video S3 |
+Female palp waving |
+Female waves her pale palps towards a male |
+Female A (once) |
+? |
+— |
+Female legs I raised |
+Female raises her first legs, in a V; at her nest with no male in view (female A), and with a male in the enclosure (female C) |
+Female A, 25 Dec 2025; female C, about 30 Oct 2026 |
+About 22 s (female A) |
+Videos S6, S7 |
+Female flutter (threat) |
+Rapid fluttering display by a female at her nest site towards an approaching male of another species |
+Female D, 24 Nov 2026 |
+? |
+— |
+Approach and mounting |
+? |
+Male H |
+? |
+8 |
+Copulation |
+Male above the female while she fed (notebook) |
+Male H, female C |
+? |
+8 (to come) |
+Mating while the female fed. On 25 October 2026 female C was feeding on a relatively large fly. By my account, male H mounted her and mated while she fed, and she did not stop feeding (Fig. 8) . The clip once taken to show this (927) shows male H alone with a fly and his reflection (Fig. 6F); the mating itself has no photograph in the archive examined.
+Sexual cannibalism. The next day, 26 October , female C killed and ate male H . The notebook dates the fly meal and the killing to 27 and 28 October, two days late; the dates here follow the photographs and my account. Ten days later she was resting in the corner where he used to hang (Supplementary S4). She laid 32 days after mating, on the night of 26 November (section 6).
+A second male. Male S was put in with female C on 29 October. On 30 October at 10:33 the two were in opposite corners of the enclosure, he on a plastic ornament and she hanging under silk on the other side (video IMG_1267). No courtship or mating was seen, and he was moved to his own enclosure on 30 or 31 October.
+A male at an abandoned sac. Male “Ron” was in captivity by 20 November, when the notebook records him feeding (section 3). On the afternoon of 29 November he was put in with female C to film courtship. He went straight to the small sac she had abandoned on 19 November and tore it open; by 17:54 it was a loose tangle of silk on the log, with no eggs in it (Fig. 12D) . In some spiders males destroy clutches that are not their own, so that the female lays again and mates with them (Schneider & Lubin 1996 ); a single observation cannot say whether this male was after eggs to eat, a clutch to destroy, or neither.
+A
+MEDIA NEEDED (N3)Mating photograph: male H mounted on female C while she feeds on the fly, 25 Oct 2026.
+B
+MEDIA NEEDED (N3)Close view of palp insertion, if captured.
+C
+MEDIA NEEDED (N3)Remains of male H after cannibalism, if any were kept or photographed.
+Figure 8. Mating and sexual cannibalism, female C and male H, 25–26 October 2026. A–C are placeholders: no photograph or video of the mating is in the archive examined for this draft. Clip 927, once taken for the mating, shows male H alone, holding a fly, above his own reflection (Fig. 6F).
+5. The nest site
+A nest under an overhang. Not every nest is in a hollow. On the night of 8 December 2026 I found a female, here female K, in a shallow cavity in the trunk beneath a projecting, moss-covered knob of bark at Site 1 . Silk ran from the underside of the knob down to the trunk around her, forming a curtain across the front of the cavity, and she sat facing out through it (Fig. 9A). Two nights later she was in the same place, and the underside of the knob above her now carried a dense white mass of silk, the part of the nest that, by my reading, holds the eggs (Fig. 9B) . Her nest is the usual one turned on its side: instead of lying on the eggs on a sheet in a hollow, she stands on the bark below them, and the overhang roofs them. A shelter of this kind may be what the hollows provide, cover overhead and a wall of bark to stand against; where the bark offers it as a knob rather than a dip, a female can use that instead. On the same night, on lichen-covered bark nearby, another female sat on a thin sheet of silk about a body length below a separate tuft of dense white silk (Fig. 9C) .
+A
+B
+C
+Figure 9. A nest under an overhang, Site 1, December 2026, at night by torchlight. A, female K facing out through the silk curtain beneath the knob, 8 December, 19:10; B, the knob two nights later, 10 December, 19:09, with a dense white mass of silk on its underside and the female in the cavity below it; C, another female on a thin silk sheet on lichen-covered bark, below a separate tuft of dense white silk, 8 December, 19:02.
+Delonix regia) , on a silk sheet on the bark, once with prey, and later, in the observer’s words, having “gotten fat” (Supplementary S6) .
+Defending the site. On 24 November 2026 female D was moving about near her nest site when an adult male Jacksonoides came towards her ; he was photographed at 18:25. When he was about 60 cm away she turned to face him and held still, then performed a rapid fluttering display , and then ran straight to the centre of her bark hollow, where the remains of her eaten nest still lay. Female G, on the tree 3 m away, was about 15 cm from her eggs when I found her; as the camera came close she did not display but went straight back to her position over the eggs.
+Figure 10. Life at the nest site. A–D, female A at her spot on S1, December 2025: A, 1 December, 17:53, heavily gravid; B, 2 December, 17:53, on a sheet of fluffy white silk, her abdomen visibly smaller: she had laid within the previous 24 hours; C, 6 December, a remnant of silk at the site, the sac gone and the spider absent; D, 8 December, 21:36, back at the site and heavily gravid again, six to seven days after laying, photographed at night by torchlight. E–H, female D’s hollow, low on tree 1 of Site 1, 2026: E, 11 November, 18:29, female D back in the hollow at dusk and gravid again, less than two weeks after her first clutch was bitten open; F, 14 November, 17:59, in the hollow; G, 20 November, 17:54, beside the hollow; she laid nest X here between 24 and 29 November (Fig. 22A–C). H, her first clutch, 31 October, 12:06, the eggs exposed through the torn silk the day after she laid, the nest probably bitten open by a gecko (focus-stacked); within a few days the clutch was gone.
+6. Laying and the egg sac
+Figure 11. Nests and egg sacs of Gelotia sp. A, female B on her egg sac in a piece of bark, indoors, 1 December 2024, 18:03; B, female A’s nest 72 minutes after the first photograph of her emerging brood, 25 December 2024, 16:23: a sheet of fluffy silk over the empty, disc-shaped sac chamber (translucent, upper left); C, a female guarding an oval silk nest on bark, site S1b, 25 January 2025, 11:30; D, female D in a silk-lined bark hollow at dusk, female A’s tree, 30 October 2026, 18:30; E, female R on freshly laid eggs under a silk sheet, Redlynch, 22 November 2026, 13:49 (focus-stacked); F, female C on the small, malformed first sac she made in the early hours of 11 November, which proved to hold no eggs, indoors, 12 November 2026, 18:56 (focus-stacked).
+A
+B
+C
+D
+Figure 12. Female C’s two sacs, indoors, November 2026. A, 10 November, 20:08, on the log in her new enclosure a few hours after she was moved; no sac yet; B, on the small, malformed sac she built in the early hours of 11 November (Fig. 11F); C, 27 November, 08:43, the morning after she laid her clutch, on a fluffy white sheet in a hollow of the log (iPhone XR); D, 29 November, 17:54, the first sac after male “Ron” tore it open: a loose tangle of silk on the log, with no eggs .
+7. Guarding
+Figure 13. Reproductive events, November 2024 to January 2025. Bars show egg sacs from laying (hatched: estimated laying window) to emergence, loss (×) or last observation (dotted: fate unknown); the dashed line marks the shared emergence on 25 December. For female B, the darker bar is the period she sat on the sac. The second female, at site S1b 55 m from female A’s tree, was photographed gravid on 8–9 January and on a nest on 25–26 January. Males on female A’s tree: filled diamonds, photographed; open diamond, reported only.
+8. Development and emergence
+Duration. Female B’s eggs took 36 days from laying to emergence, indoors. Female A’s took an estimated 38–40 days on the tree, and at least 37 counting from the first sighting of the sac (Table 4; Fig. 13). These are the only clutches so far followed from laying, or near it, to emergence .
+Table 4. Clutches recorded in this study, oldest first. Female A’s clutches are numbered in sequence across both seasons; clutches 5 and 7 rest on my count in notes written at the time, not on photographs. A nest in a bark hollow on S1 in April–May 2026, once thought to be female A’s, is excluded (see text).
+Female, clutch |
+Laid |
+Guarding |
+Hatching from egg membrane |
+Emergence |
+Incubation (days) |
+Brood |
+Outcome |
+A, 1 (wild) |
+15–17 Nov 2024 (est.); fresh sac seen 18 Nov |
+Guarding when found; on the nest at emergence |
+— |
+25 Dec 2024, |
+38–40 (est.); ≥37 |
+~40 |
+Emerged |
+B, 1 (indoors) |
+19 Nov 2024 (seen) |
+On sac 19 Nov – 8 Dec (19 days), then off |
+— |
+25 Dec 2024, same hour as A |
+36 |
+~44 |
+Released with mother 27 Dec |
+A, 2 (wild) |
+By 2 Jan 2025 (sac found) |
+Guarding 2 Jan; still on the nest silk 6 Jan |
+— |
+— |
+— |
+— |
+Sac gone by 6 Jan |
+A, 3 (wild) |
+By 8 Jan 2025 (sac found) |
+Left 17 Jan (9 days after the sac was found) |
+— |
+Not seen |
+— |
+— |
+Unknown |
+S1b female (wild) |
+Between 9 and 25 Jan 2025 (gravid 8–9 Jan) |
+On an oval nest 25–26 Jan |
+— |
+Not seen |
+— |
+— |
+Unknown |
+A, 4 (wild) |
+1–2 Dec 2025 (between photographs 24 h apart) |
+On the sac 2 Dec |
+— |
+— |
+— |
+“Huge” |
+Sac taken 3–6 Dec; female escaped |
+A, 5 (wild) |
+About 9–10 Dec 2025, a day or so after a large meal |
+? |
+— |
+— |
+— |
+— |
+Lost |
+A, 6 (wild) |
+By 25 Dec 2025 (“third attempt”); slim on silk 29 Dec |
+On the sac at Christmas |
+— |
+Not seen |
+— |
+— |
+Lost |
+A, 7 (wild) |
+|
+? |
+— |
+— |
+— |
+— |
+? |
+A, 8? (wild) |
+Gravid 13 Jan 2026 (“attempt #5”) |
+? |
+— |
+— |
+— |
+— |
+Not recorded |
+D, 1 (wild, tree 1) |
+30–31 Oct 2026 (in the nest at dusk 30 Oct; eggs seen 12:04, 31 Oct) |
+In the nest 30 Oct |
+— |
+— |
+— |
+— |
+Nest bitten open by 31 Oct, probably by a gecko; gone within a few days. Female survived; not laid again by 25 Nov |
+E, 1 (wild, tree 1) |
+About 18–20 Nov 2026, after at least a week gravid at the site |
+24–26 Nov; absent from 29 Nov |
+|
+? |
+? |
+>30 eggs visible under the sheet, 29 Nov |
+Abandoned about day 9–11; nest torn open by green tree ants, 2 Dec; eggs moved to a glass vial in female M’s enclosure |
+R (wild, Redlynch) |
+Freshly laid, 22 Nov 2026 |
+On guard 22 Nov |
+? |
+? |
+? |
+? |
+|
+G (wild, tree 2) |
+Before 24 Nov 2026 |
+24–25 Nov |
+? |
+? |
+? |
+? |
+Being followed |
+D, 2 (wild, tree 1; nest X) |
+24–29 Nov 2026, in the same hollow as D1 |
+29 Nov – 3 Dec, day and night |
+? |
+? |
+? |
+? |
+Being followed |
+Nest Y = female J (wild, tree 2, low) |
+By 2 Dec 2026 |
+On silk 26 Nov; on the sheet 2–5 Dec |
+? |
+? |
+? |
+? |
+Being followed |
+M, 1 (indoors) |
+24 Nov 2026, on the acrylic wall (top corner) |
+Throughout, to day 14 at least; on the moving young on day 14 |
+First seen day 9 (3 Dec, evening); legs clear day 11; young dark, setose, legs banded, moving, day 14 |
+|
+? |
+; a few eggs not hatched by day 11 |
+Being followed |
+K, 1 (wild, under a bark knob) |
+By 10 Dec 2026 (dense white silk on the underside of the knob; not seen 8 Dec) |
+Beneath the nest 8 and 10 Dec, at night |
+? |
+? |
+? |
+? |
+Being followed |
+C, 1 (indoors) |
+Night of 26 Nov 2026 |
+On a sheet in a hollow of the log, 27 Nov 08:43 |
+? |
+|
+? |
+? |
+32 days from mating to laying. Her first, empty sac (11 Nov) was torn open by a male on 29 Nov |
+J (wild, tree 2) |
+Not yet laid (in a hollow 25 Nov 2026) |
+— |
+— |
+— |
+— |
+— |
+? |
+Inside the egg. Because female M laid on the acrylic wall of her enclosure, her clutch could be photographed through the wall from day 3 without disturbing her (Fig. 14; Supplementary S7). On day 3 (27 November) the eggs were round, yellowish and uniform, in loose silk (Fig. 14A); on day 5 they were nearly spherical, pale and translucent (Fig. 14B); and by day 7 (1 December) many showed internal structure when backlit (Fig. 14C). On day 8 a few eggs were creased or folded (Fig. 14D) . On the evening of day 9 (3 December) the clutch was a mixture of intact eggs and smooth, rounded, olive-grey young lying among them (Fig. 14E–F): the first young had hatched from their egg membranes. Photographs taken by phone through a microscope that evening show pale young with legs, no setae and no pigment, among intact eggs and a few collapsed shells . By day 11 (5 December) most of the young were grey, with clearly segmented, translucent legs folded against the body, and a few eggs remained bright yellow and creased, apparently not developing (Fig. 14G); on day 12 the mother was sitting on them (Figs 14H, 15). By the night of day 13 (7 December, 23:49–23:51) the young had changed again, already dark, with setose abdomens and banded legs in photographs through the wall; a little after midnight, on day 14, they were filmed: filmed through the wall, they were dark grey and densely setose, with prosoma and opisthosoma distinct, and long, translucent legs banded dark at the joints, and they were moving their legs in the silk while their mother sat on top of them (Fig. 14K; Video S9). That is stage S of Table S7, and probably M, the first moult, though no shed skins could be picked out in the clip . In five days the clutch went from the first hatching to young that look like small spiders.
+Epeus alboguttatus, embryos developed for at least eight days before hatching from the egg, and the young then stayed in the nest through two moults before leaving (Abhijith & Hill 2025) . If incubation still takes 36–40 days, as in 2024, female M’s young will spend about four weeks in the nest after hatching; whether Gelotia also moults twice before leaving is the next thing the series should show.
+Aday 3
+Bday 5
+Cday 7
+Dday 8
+Eday 9
+Fday 9
+Gday 11
+Hday 12
+I
+MEDIA NEEDED (N6)Day 9 phone photograph through the microscope: legged, unpigmented postembryos among intact eggs (from 1000292009–093).
+J
+MEDIA NEEDED (N6)First moult in the clutch: shed skins among the young (stage M).
+Kday 14
+L
+MEDIA NEEDED (N6, N8)Emergence: spiderlings leaving the nest, with date and time.
+Figure 14. Development of female M’s clutch (M1), indoors, photographed through the acrylic wall of her enclosure; days from laying on 24 November 2026. A, day 3, 27 November, 00:58: round, yellowish, uniform eggs in loose silk (microscope); B, day 5, 29 November, 14:28: nearly spherical, pale, translucent eggs; C, day 7, 1 December, 07:07: backlit, many eggs with internal structure; D, day 8, 2 December, 11:21: a few eggs creased; E, day 9, 3 December, 17:26: the whole clutch, a silk sheet bonded to the wall, the enclosure edge at left; F, day 9, 17:34: rounded olive-grey young among intact eggs; G, day 11, 5 December, 12:09: grey postembryos with segmented, translucent legs, and a few bright yellow, creased eggs; H, day 12, 6 December, 15:49: the female sitting on the clutch, seen from behind through the wall, her banded legs at the edges and the young as dark masses beneath her; K, day 14, 8 December, 00:12, frame from video: two of the young, now dark and densely setose, prosoma and opisthosoma distinct (Video S9). I, J and L, to come. Scratches on the acrylic show as fine diagonal lines.
+A
+B
+Figure 15. Female M on her clutch, day 12, three days after the first young hatched, 6 December 2026, focus-stacked. A, 15:40, the grey postembryos visible beneath her and to her left; B, 15:55, frontal view in the corner of the enclosure.
+Figure 16. Air temperature (above) and relative humidity (below) recorded every 15 min by a logger on the roof of female M’s enclosure, about 5 mm from her clutch, 27 November – 6 December 2026 (830 readings). Dashed lines mark days 5, 9 and 12 of female M’s clutch and the afternoon when female E’s eggs were brought indoors. The abrupt steps on some mornings are probably the room being opened or air-conditioned .
+The Christmas emergence. On 25 December 2024 I found female A’s brood emerging and telephoned Monika at home. She checked female B’s sac and found that brood emerging too. The two broods therefore emerged within the same hour, one on the tree and one indoors, although female A had laid an estimated two to four days earlier (Fig. 13). The first photographs of female A’s brood, at 15:11, show spiderlings already out, in groups of three to six on the bark beside the nest; by 16:23 the sac chamber was empty (Figs 11B, 17A–C). Video at 15:28–15:30 shows female A on the nest silk with spiderlings beside her (Fig. 18A), and photographs at 15:44–15:53 show her standing on the sac while spiderlings dispersed around it (Fig. 17B). From 16:14 she was photographed on the bark nearby, and at 16:53 she was still near the nest.
+Figure 17. The emergence of female A’s brood, Christmas 2024. A, 15:11, spiderlings already out, in small groups beside the nest; B, 15:44, female A on the nest; C, 16:10, spiderlings on the bark near the nest; D, 27 December, 09:36, spiderlings still at the nest.
+Spiderlings. Newly emerged spiderlings have a dark brown abdomen with a broad white median band and translucent, banded legs (Figs 17A, 19A). Spiderlings of both 2024 broods performed the adults’ stop–start stalking walk before they had eaten anything . They did not leave at once. At 15:11 on 25 December 2024 they sat in groups beside the nest; from 15:46 many were moving away from it, often in file along silk lines (Fig. 17C); and two days later a cluster was still at the nest (Fig. 17D). Video from those days shows spiderlings walking along single silk threads on the bark around the nest, the white band of each abdomen showing as a pale centre in a dark ring (Fig. 18B). Female B and her brood were released together on her original tree on 27 December 2024; she was seen there, apparently well fed, on 1 January 2025.
+A
+B
+C
+D
+Figure 18. Frames from video on female A’s tree. A, female A on the fluffy silk of her nest during the Christmas emergence, 25 December 2024, 15:28, with a spiderling (dark ring) at upper right (clip V09); B, spiderlings walking on single silk threads on the bark beside the nest: one with its dark cephalothorax and abdomen in line (centre), another seen from above, its white abdominal band showing as a pale centre in a dark ring (below), filmed 25–28 December 2024 (CapCut edit V13); C, an adult male with unusually pale, blonde palps on a bark ledge, 1 January 2025, 14:23 (clip V19); D, an adult female, gravid, frontal, possibly female A a week after her brood emerged, 1 January 2025, 14:53 (clip V27).
+Later stages. Older stages were photographed on S1 and nearby (Fig. 19): an older juvenile, dark and mottled, of uncertain sex, in December 2025 (Fig. 19B); young females close to maturity in January and April 2025 and January 2026; and, on 17 January 2025, about 0.6–0.8 km from S1, an individual standing over its freshly shed exuvia among moss (Fig. 19C). The young female of April 2025, four months after the Christmas emergence, could belong to that brood, but nothing links her to it.
+Figure 19. Life stages of Gelotia sp., all photographed on or near female A’s tree. A, spiderlings, 25 December 2024, 15:17, with a dark abdomen and white median band; B, older juvenile, sex uncertain, beside a silk patch at female A’s old spot, 9 December 2025; C, an individual standing over its freshly shed exuvia, 0.6–0.8 km from female A’s tree, 17 January 2025; D, adult female, with the white, brush-like pedipalps of her sex, 1 January 2025; E, female A, gravid, 1 January 2025, a week after her brood emerged; F, adult male, 8 May 2026. The arrows show the order of stages; the panels show different individuals.
+An excluded record. A nest in a bark hollow on female A’s tree in April–May 2026 had a female on it from 28 April, and on 3 May spiderlings were strung along four or five silk threads hanging beneath it; ten days later it was empty. On 28 April I recorded the nest female as probably female A. On 3 May I recorded that she was not, and that the spiderlings were not Gelotia; they were probably Jacksonoides : they had round, dark abdomens and pale legs, quite unlike the banded Gelotia spiderlings of 2024. The record is excluded from this paper, and from Table 4 and Fig. 24. A fluffy silk nest on this tree is not necessarily a Gelotia’s.
+9. Loss and starting again
+Female A, 2024–25. Female A was swollen again on 1 January 2025, a week after her brood emerged (Figs 18D, 19E), and by 2 January was guarding a new sac in the same spot. The tree was busy that afternoon. Between 14:23 and 14:57 eleven clips were filmed there: gravid females , a pale female with a black-and-white abdomen walking on the bark and moving in and out of a cobweb, an adult male with unusually pale, blonde palps (Fig. 18C), and an adult male signalling (Fig. 7F) . On 6 January that sac was gone; whether a predator took it or female A ate it herself is unknown. Photographs that morning and afternoon show her still sitting on the nest silk, with an adult male beside her both times. On 8 January she had a new sac, her third clutch in about eight weeks, and on 9 January a dark-palped male was at the sac site. She left this clutch on 17 January; its fate is unknown because observations stopped.
+Female A, 2025–26. The next season shows the cycle of loss and return most fully (Figs 10A–D, 20). Female A laid at her old spot on 1–2 December 2025. A note I wrote that week records the nest destroyed and female A gone, with the eggs “only recently deposited”; the photograph of 6 December shows only a remnant of silk (Fig. 10C). My next note reads: “something may have nabbed the egg sac whilst Sally got away”. She was back two days later, gravid, and on 8 December was photographed heavily gravid on the bark at night (Fig. 10D): six to seven days after laying the clutch I had described as “a huge brood”. As I recall it, she had eaten a large the day before she laid on 1–2 December, and after the loss I saw her take another large meal and lay a full clutch again a day or so later . She then went missing again, “I fear a predator has figured her out”; she was back on 20 December, filmed that morning holding a small, dark prey in her chelicerae (section 3; Fig. 6G), and at Christmas I recorded her “watching over her third attempt at a successful brood this year”, with a note that I was considering a mesh cover; a female was photographed on the bark among silk lines there at 17:12 on Christmas Day . Video from the morning of 28 December shows her slim and pale, moving over silk lines at the site and then sitting on and beside a fluffy sheet of crimped white silk , and on 29 December she sat on a silk sheet with a slim abdomen. After another absence she was back on 9 January 2026, and on 13 January I noted her “lookin thiccc, hopefully can make attempt #5” . By my count, then, she made four attempts between 1 December and mid-January and was preparing a fifth; none is known to have produced spiderlings.
+Figure 20. Female A’s 2025–26 season, reconstructed from photographs (filled symbols) and from the notes I posted on iNaturalist at the time (open symbols). Bars show clutches from laying to loss (×) or last observation; hatched, estimated. Dotted lines mark periods when she was missing from her site. Attempt numbers follow my notes; attempts 2 and 4 were not photographed. Lower row: her nest site, with the silk remnant left after the first loss and the older juvenile that settled in her old spot.
+Female D. On 31 October 2026, the day after she laid, female D’s nest was bitten open, probably by a gecko , and within a few days the clutch was gone: the first predator identified at a nest in this study. Like female A, who was gravid again within a week of losing a clutch, she was soon gravid again: by 11 November she was back in the same hollow with a swollen abdomen (Fig. 10E). Unlike A, she did not then lay. For at least two weeks she stayed at the hollow without eggs, and on 24 November she was still threatening intruders from it (section 5). Between then and 29 November she laid again, in the same hollow, 25–30 days after the loss, and she sat on the new sheet on every visit to 3 December (nest X; Fig. 22A–C).
+Female E: abandonment and ants. Female E’s clutch was lost in a different way (Fig. 21). She laid about 18–20 November and guarded the eggs under a fluffy sheet from 24 to 26 November (Fig. 21A). At 12:48 on 29 November she was gone, and the nest was intact: a flat sheet over a single layer of pale eggs (Fig. 21B). She was absent again at 13:32 the same day, at 18:06 on 30 November, at 17:39 on 1 December and at 15:33 on 2 December, and the sheet was still whole (Fig. 21C); by my recollection she disappeared around 30 November . On the afternoon of 2 December green tree ants (Oecophylla smaragdina) were at the nest (Fig. 21D), and by 16:13 the sheet had been pulled open and eggs were exposed, some hanging loose in the silk below it (Fig. 21E) . I lifted the remaining eggs out on a leaf, put them in a glass vial and placed the vial in female M’s enclosure; a small pad of silk and a few eggs stayed on the bark beside the fallen leaf (Fig. 21F) . The two parts of the clutch then went different ways. The eggs taken indoors had not hatched by 19 December, a month after laying, and are probably dead (my judgement). The few left on the bark did better: on 12 December young were lying together under the remaining silk at the nest site (Fig. 21H; section 10) . Whether the ants found the nest because the female had gone, or the female left because something had found her, cannot be told from these records, but the sequence is clear: the nest stood unguarded for at least three days and possibly six before it was opened.
+A
+B
+C
+D
+MEDIA NEEDED (N4)A green tree ant at the nest, 2 Dec 2026, about 16:00 (phone photographs 1000291516–522: upload the originals).
+E
+F
+G
+MEDIA NEEDED (N5)The rescued eggs in the glass vial: on arrival, and at each change (hatching, moult, emergence).
+H
+Figure 21. Female E’s clutch (E1), high on tree 1 of Site 1, 2026. A, 26 November, 18:21, female E on her fluffy white sheet over the eggs, on smooth, lichen-covered bark, a dead leaf beside; B, 29 November, 12:48, the female gone, the sheet intact over a single layer of pale eggs; C, 1 December, 17:39, still unguarded; D, a green tree ant (Oecophylla smaragdina) at the nest, 2 December (to come); E, 2 December, 16:13, the sheet torn open and eggs exposed, some hanging loose in the silk; F, 2 December, 16:17, after the eggs were lifted out on a leaf: a small pad of silk with a few eggs beside the fallen leaf; G, the rescued eggs in their vial indoors (to come); they had not hatched by 19 December; H, 12 December, 14:05, at the nest site: young with pale-banded legs lying together under the silk left on the bark, seen through a gap in it. Note the dark cracks in the bark at left in B, C and E, which identify the spot.
+A
+B
+C
+D
+E
+F
+Figure 22. Two more nests at Site 1, late November – early December 2026, occupied at the same time as female E’s. A–C, nest X, female D’s second clutch, in the smooth, moss-edged hollow where her first clutch was eaten: A, 29 November, about 13:30, the female head-down over her sheet (focus-stacked; the stack carries no metadata and is dated by matching it to camera photographs taken at 13:32–13:35); B, 30 November, 18:08; C, 2 December, 15:06 (the same hollow as Fig. 10E–G). D–F, nest Y, female J’s rough, mossy hollow low on tree 2: D, 26 November, 18:41 (focus-stacked; a hand-drawn numeral cropped out); E, 2 December, 15:23, with guy-lines of silk over the hollow; F, 5 December, 14:29 (focus-stacked).
+10. The year
+Figure 23. Days with records of Gelotia sp. in each month of the year, all years combined (June 2019 to November 2026; this study and the records of other observers in Supplementary S6). Grey bars, days with any record (number above); orange, days with an adult male; hatched, days with a possible adult male. Effort was uneven across months and years, so the bars measure observation as much as the spiders.
+Figure 24. Seasonal distribution of records in this study, July 2024 to November 2026. A dot marks a month with at least one record of the stage or behaviour, from photographs, video or notes; filled, wild; open, captive. Grey blocks show the months in which photographs or video were taken, a rough measure of effort; months without them carry no information. Shading marks the wet season (approximately November to April). The April–May 2026 nest is excluded (section 8).
+The 2026–27 season so far. Between 24 November and 6 December 2026 the two trees of Site 1 held at least four wild females at nest sites: on tree 1 (female A’s), female D, waiting to lay again after losing her clutch, and female E, guarding eggs until she disappeared; on tree 2, female G guarding eggs high up and female J, low down, on a silk sheet in her hollow from 26 November (nest Y); and from 29 November female D again, on her second clutch (nest X) (Fig. 25). Female R was guarding fresh eggs at Redlynch, and both captive females had laid. Four clutches, two wild and both indoors, were laid within nine days, 18–26 November . This was at a time when I was seeing few other jumping spiders (an impression; not counted). If incubation takes 36–40 days, as in 2024, female E’s young, from the eggs left on the bark, should emerge on about 24–30 December (those in the vial had not hatched by 19 December), female R’s on about 28 December – 1 January, female D’s second clutch on about 30 December – 7 January, female M’s on 30 December – 3 January and female C’s on 1–5 January .
+After 6 December. Photographs taken at Site 1 on 8–15 December, mostly at dusk, extend the record. Female K was still beneath her overhang on 11 December, three days after she was found (section 5). On 12 December at 14:05, at female E’s nest site high on tree 1, several young lay together under the silk, seen through a gap in it: dark-bodied, with pale-banded legs, the setose stage that female M’s young had reached by day 13 (section 8; Fig. 21H). They are most likely from the few eggs left on the bark when the nest was scraped up on 2 December, which would make them 22–24 days from laying, and they had been without a mother for nearly two weeks. The eggs taken indoors from the same clutch had not hatched a week later. Whether the difference lies in the eggs (those lifted out were the ones the ants had already exposed) or in where they were kept cannot be told from one clutch. At 14:11–14:14 an adult female was photographed from above at Site 1; the white pattern of her eye region is a V like female D’s rather than E’s patch, which, since the V is shared (Methods), does not identify her (Fig. S2) . On 11 December, the twelfth day of nest X, a female was still on its fluffy sheet, a small white tuft of fluff in front of her as on 30 November and 2 December, and on 15 December a female sat on a fluffy sheet with the same tuft above her head; she has the same white V in the eye region as female D (Fig. S2C) ; and on 11 December another female sat on her own fresh sheet beside a patch of white, fuzzy animals with long white filaments, which on enlargement look more like planthopper nymphs (Hemiptera: Fulgoroidea) on a waxy secretion than spiderlings .
+Figure 25. The 2026–27 season at Site 1, Redlynch and indoors, to 6 December 2026. Bars run from laying (hatched: laying window) to loss (×), to the female leaving her sac (|), or to the last check; pale bars, nests guarded whose laying date is unknown; dotted, not checked since or fate open. Pale blue blocks are the expected emergence windows, 36–40 days after laying. Circles: filled, female on the nest; open, female absent from an intact nest. Triangle, first postembryos seen. Diamonds, adult males on female A’s tree.
+Figure 26. The breeding cycle of a female Gelotia sp., as far as it is known. Solid arrows, documented more than once; dashed, documented once. Durations are from Table 4; the 30 cm figure is my estimate.
+Discussion
+Gelotia sp. organises her breeding around a single nest site. She settles there gravid, lays there, guards there, loses clutches there, and lays again there; the site can outlast her tenancy. Much of the rest follows from that one fact: how often clutches are lost and replaced, how males might find females, and why, in this paper as in the field, females are so much easier to find than males. These are also the first observations of courtship, mating, egg care and development in the genus, and they add Australian data to the single earlier study of its behaviour (Jackson 1990b). Table 5 sets the two studies side by side.
+Table 5. What is known of Gelotia biology.
+Trait |
+Gelotia sp. indet., Sri Lanka (Jackson 1990b) |
+Gelotia sp., Queensland (this study) |
+Gait |
+Steady stepping, more or less forward, for several seconds and 500–800 mm before stopping; occasional accurate leaps over gaps of up to 100 mm, but usually walks around obstacles; palps circled and first legs waved up and down, 1–2 times a second, while walking and pausing |
+Slow, drifting stop–start gait with sudden freezes; palps swung up and in and down and out while walking, about once every 1.5–2 s in the one female measured; males jump more readily than females (captive) |
+Prey and capture |
+Lunges from about half a body length, occasionally leaping up to 50 mm at flies; more successful with moths; stalks wandering spiders but rarely catches Jacksonoides queenslandicus; invades every web type tested, plucks with the palps (three modes) or first legs, and lunges at the lured resident |
+Jumping spiders (Jacksonoides queenslandicus, twice in four days, wild); web-plucking (notes); orb-weavers, cicadas, leafhoppers, flies, a conspecific male |
+Resting sites |
+A dead leaf hung by three or four guylines in a vacant, non-sticky dome web of another spider, used as a home base; forays away by dragline or guyline |
+On bark; several individuals resting in cobwebs, one among dead leaf fragments |
+Egg site |
+On the concave side of the hung leaf: a thick silk sheet, eggs in its centre, covered by a flimsier layer with many white tufts of dense silk, and three or four heavy lines across the leaf over the sac |
+Flat sac under a sheet of the spider’s own silk, on bark or in a shallow bark hollow, at a nest site held for days to weeks and reused across seasons |
+Courtship and mating |
+Not described (only females studied); males of G. lanka are drawn to the odour of conspecific females (Nelson et al. 2012) |
+First legs raised and arched by wild males, palps held up or swung out; palps raised vertically by a captive male and held, one or both, for up to 15 s, without rhythmic waving; palp waving by one female; mating while the female fed, followed by cannibalism |
+Maternal care and development |
+Not studied; each female was found standing on her leaf with an egg sac, and each made one more sac in the laboratory |
+Female on the sac, then near it; one wild female abandoned her clutch after about ten days; indoors, young hatched from the egg membrane at about day 9 (28 °C) with the mother sitting over them; laying to emergence 36–40 days; spiderlings dark with a white band |
+Clutch loss and relaying |
+Not described |
+Frequent losses (a gecko; green tree ants after abandonment; unknown predators); one female gravid again six to seven days after laying the clutch she lost, and at least five clutches in two seasons |
+Breeding season |
+Not described |
+Nests late October to February on present records; adult males in August, October, December–January and April–June; adults active in July |
+G. lanka entry is from Nelson et al. (2012).
+A life tied to a patch of bark
+Gelotia sp. pluck the silk of other spiders’ webs, both take insects, and both rest in other spiders’ silk: Jackson’s species on dead leaves hung in webs, individuals here in cobwebs, one among dead leaf fragments (Fig. 4). The clearest difference lies in where eggs are laid. Jackson’s species laid on dead leaves in webs, whereas every nest found here, on at least four trees over three seasons, was on bark, on the open surface or in a shallow hollow, under a sheet of the spider’s own silk (Figs 10, 11, 21, 22). The gaits may differ more in wording than in fact: Jackson’s females stepped steadily for several seconds before stopping and then stood motionless, which is close to the stop–start walk described here, although he does not mention the sudden freezes.
+A neighbour that is both rival and prey
+Jacksonoides queenslandicus, turns up on both sides of Gelotia’s life. A female near her nest site turned to face an approaching adult male, performed a rapid fluttering display and ran to the centre of her hollow (section 5), and within the following eight days two females were found eating Jacksonoides, one of them a subadult male (section 3; Videos S4, S5). Jackson’s (1990b) Sri Lankan Gelotia rarely caught this species in the laboratory, because it saw them coming. On a lichen-covered trunk, where a slow, flat, bark-coloured spider is hard to see, the balance may be different; how the two were caught, by stalking, ambush at the nest or as a reply to a display, is the obvious next question.
+Losing clutches and starting again
+How males find sedentary females
+G. lanka chose the odour of a conspecific female over a control 17 times in 20, and preferred it to the odour of a female of another species, whereas females showed no interest in the odour of males (Nelson et al. 2012). Olfactory mate-searching of this kind is widespread in spartaeines, which, like Gelotia, are unusually sedentary for salticids (Nelson et al. 2012), and in Cyrba the odour of a female or of her draglines alone is enough to set a male displaying (Cerveira & Jackson 2013). A nest site wrapped in a female’s silk, used for weeks, would be an obvious scent source. That would explain why male “Ron”, put in with female C, went straight to the small sac she had abandoned ten days earlier, and why males were found beside female A on her nest silk; both are worth testing, for example by offering males a female’s old nest silk with the female absent.
+Jacksonoides about 60 cm away (Natural history, section 5), so signalling over that range is plausible. The idea predicts that males start displaying while still far from the female, and that the raised posture is aimed along the line of sight to her; both can be tested by noting the distance at which displays begin. In Phidippus johnsoni, males court a female outside her nest with visual displays and a female inside her nest with vibratory signals on the silk (Jackson 1977 ); Gelotia females sit on rather than inside their nests, and which kind of courtship they receive is unknown.
+Neobrettus tibialis, courting males spread their pedipalps with the tarsi held perpendicular to the substrate, occasionally drum them, and wave, open and tap their first legs; palps lifted until they touch, hiding the face, were recorded only between females (Hou et al. 2026). In Portia labiata and P. schultzi, one of several palp positions used during courtship is a raised one, with the femur nearly vertical and the distal segments angled down, but the display is led by the raised first legs (Jackson & Hallas 1986a). Cyrba’s distinctive display is “quiver swim waving” of the first legs (Jackson 1990a), and the courtship described for Cyrba has no palp elements (Cerveira & Jackson 2013); a courting male Brettus cingulatus moved quickly from side to side while the female watched, then poked her with his long first legs before mounting (Pai & Hill 2020). Palps raised above the carapace and held there, with no rhythmic waving, as male H held them, therefore have a near-equivalent in Portia but have not been described as the main element of a display in any spartaeine I have read about . Wild males used the same body parts: first legs raised in a V or arched over the head, and palps held up or swung out to flash their pale setae. None of the wild males had a female in frame, and one faced the camera, so some of these postures may have been threats, or reactions to the lens. Female A was once seen waving her pale palps at a male, and females raised their first legs in a V, once with a male in the enclosure and once alone on the nest (Videos S6, S7), so signals may pass in both directions. One contrast stands out from the video. A walking female swings her palps continuously (Fig. 5); male H, displaying, held his still. If palp movement is the ordinary state of a walking Gelotia, a palp held motionless and high may be what makes the male conspicuous, rather than any movement of it. Testing this needs males filmed walking without displaying, and a display filmed with a female in view.
+Gelotia sp., the female that accepted a male while she fed killed and ate him the next day, which fits a tactic that protects the male during mating but not afterwards. Why she killed him is less clear. My interpretation is that she was making the place where she would lay safe, since in my view a female will not lay with an adult male in her space. Five days afterwards the notebook has her walking all round the enclosure “to find a spot to lay … or she was making sure she was alone”, and she made her first sac 16 days after the killing (section 6). A month later another male went straight to her abandoned sac and tore it open (Natural history, section 4), which shows what a male near a clutch can do. Two things argue for caution. Hunger before laying would produce the same act, and a male is a large meal that, in an enclosure, cannot escape. And three days later she shared the enclosure with a second male, male S, without attacking him, although he was moved out after a day or two. In the wild, males have been seen beside a female on her nest without harm (section 4). Clearing the laying site, feeding before laying, or both, remain open . In N. tibialis, the most recent detailed study of mating in a spartaeine, no female ate a male, although the sample was small (Hou et al. 2026).
+Development and the timing of emergence
+Epeus alboguttatus, embryos developed for at least eight days before hatching from the egg, and the young then stayed in the nest through two moults before leaving (Abhijith & Hill 2025); Gelotia matches the first part; female M’s young reached the setose stage five days after hatching, so if the 2024 durations hold they have more than three weeks in the nest still to go, room for a second moult there, and the series will show whether it comes . A few of female M’s eggs stayed yellow and creased after the rest had hatched; whether they were infertile or died early, a count of them gives the clutch’s hatching success.
+The breeding season
+Jacksonoides (Natural history, section 8), and without it there is no evidence of breeding outside the wet season and its first weeks. Adults are active in the dry season, though: an adult female was out on female A’s tree in mid-July 2025. Within the wet season, a female does not breed once: female A laid three clutches in about eight weeks in 2024–25 and, by my count, four in six weeks in 2025–26. A season is a series of attempts from one site, and its length, more than the number of eggs in any one clutch, may set what a female achieves in a year.
+What other observers add
+Gelotia extend its known occurrence in the Wet Tropics from Wonga, near Mossman, to the Innisfail–Babinda district, and inland to Kuranda and Bartle Frere (Supplementary S6). The earliest is from June 2019, and one, from January 2021, is of a female about 110 m from female A’s tree: the population was there long before this study began. Most of these records had been identified only to family or subfamily, so the genus is probably under-recorded rather than rare. One observer independently documented a female living on one tree for at least a month, on a silk sheet, feeding and growing gravid, which is the pattern described here. Photographs alone cannot separate species in this genus, so these are records of the genus, not necessarily of this species. Five museum specimens catalogued as Mintonia, from Kuranda (1976), Paluma (1999) and Cape Tribulation (2015), are the obvious material for settling that question (Taxonomy).
+Limitations
+Future work
+Conclusions
+Gelotia sp., breeding is a tenancy. She takes up a hollow in the bark, waits there until she is heavy with eggs, lays about forty under a sheet of her own silk, and guards them. Inside, the young hatch from their eggs within about nine days, and stay in the nest, under her, for weeks more. When, as often happens, the clutch is lost, she can be gravid again within a week and lay again from the same spot; when she is lost, the clutch does not last. One female did this at least five times in two seasons and brought one brood to emergence, five to six weeks after laying. Good sites outlast their tenants, and on good trees they are crowded. Males, whose raised palps and legs turn a flat, bark-coloured spider into a tall, angular one, must find these sedentary females; one was eaten by the female he had mated. Most of what is known about this spider is known because she stays put.
+Acknowledgements
+References
+Epeus alboguttatus in South India (Araneae: Salticidae: Plexippini: Plexippina). Peckhamia 337.1: 1–18.
+Mintonia, Gelotia and Cyrba in Australia. Online at https://www.ala.org.au .
+Cyrba males (Araneae: Salticidae). Journal of Arachnology 41(3): 374–380. doi:10.1636/Hi12-42.1
+Memoirs of the Queensland Museum 27(2): 189–266.
+Mintonia and Gelotia, Australian National Insect Collection and Australian Museum. Online at https://www.gbif.org .
+Portia fimbriata, a salticid spider that specializes at preying on other salticids: species that elicit cryptic stalking. Journal of Zoology 255(4): 445–460. doi:10.1017/S0952836901001534
+Neobrettus tibialis, a spartaeine jumping spider from Malaysia. Raffles Bulletin of Zoology 74: 444–456. doi:10.26107/RBZ-2026-0028
+Gelotia, Spartaeinae and Salticidae in north-eastern Queensland. Online at https://www.inaturalist.org .
+Phidippus johnsoni (Araneae: Salticidae). Animal Behaviour 25: 953–957.
+Phidippus johnsoni (Araneae, Salticidae): characteristics, pattern of occupation, and function. Journal of Arachnology 7(1): 47–58.
+Cyrba algerina and Cyrba ocellata, web-invading spartaeine jumping spiders (Araneae: Salticidae). New Zealand Journal of Zoology 17: 157–168. doi:10.1080/03014223.1990.10422593
+Gelotia sp. indet. (Araneae: Salticidae: Spartaeinae), a web-invading aggressive mimic from Sri Lanka. New Zealand Journal of Zoology 17(4): 475–482. doi:10.1080/03014223.1990.10422946
+Portia (Araneae, Salticidae). Journal of Zoology 236(1): 131–149. doi:10.1111/j.1469-7998.1995.tb01789.x
+Portia africana, P. albimana, P. fimbriata, P. labiata, and P. shultzi, araneophagic, web-building jumping spiders (Araneae: Salticidae): utilisation of webs, predatory versatility, and intraspecific interactions. New Zealand Journal of Zoology 13: 423–489. doi:10.1080/03014223.1986.10422978
+Current Zoology 68(1): 113–119. doi:10.1093/cz/zoab090
+Biological Journal of the Linnean Society 107: 664–677.
+Brettus cingulatus (Araneae: Salticidae: Spartaeini) in Karnataka. Peckhamia 210.1: 1–5.
+Gelotia Thorell, 1890 and a new species of Parahelpis Gardzińska & Żabka, 2010 (Araneae: Salticidae) from Australia. Zootaxa 4899(1): 280–286. doi:10.11646/zootaxa.4899.1.15
+Nature 381: 655–656. doi:10.1038/381655a0
+ZooKeys 1286: 355–372. doi:10.3897/zookeys.1286.172848
+Bulletin of the British Museum (Natural History), Zoology 46(2): 135–205.
+A Field Guide to Spiders of Australia. CSIRO Publishing, Clayton South .
+Supplementary material
+S1. Complete dated record
+Table S1. Dated observations, July 2024 to December 2026.
+Date |
+Individual |
+Observation |
+Evidence |
+21 Jul 2024 |
+Unidentified adult, site S3 |
+Resting in a tangle of cobweb in the corner of a plastic structure; the earliest photograph of the species in this study (Fig. 4C) |
+P001–007 |
+11 Aug 2024 |
+Unidentified |
+In a clear container indoors |
+P008–012 |
+27 Aug 2024, 19:21 |
+Adult male |
+Walking over my fingers, at a site about 4.3 km ESE of S1 ; the earliest record of a male in this study |
+V01–02 |
+29 Aug 2024, 08:21 |
+Unidentified female-type |
+Orange-brown, pale-palped individual on a dark surface, site L6, central Cairns; the footage of the first public video (V04) |
+V03 |
+29 Sep 2024 |
+Female or juvenile |
+Two observations about 0.8 km from S1 |
+iNat 244880297, 245270574 |
+12 Oct 2024 |
+Female |
+At Manunda, Cairns; described in my note as walking “like an Egyptian” |
+iNat 246911050 |
+19 Oct 2024 |
+Unidentified female-type |
+On a wooden surface with cobweb strands |
+P013–022 |
+3 Nov 2024 |
+— |
+CapCut edit of the 29 Aug footage exported, the earliest public video of the species, posted under the name Mintonia |
+V04 |
+14 Nov 2024 |
+Female B |
+Collected gravid at site S3 and housed indoors. My iNaturalist note: when she sees a threat she waves single legs alternately and makes other odd, seemingly random movements |
+Notes; P023–025; iNat note (251617003) |
+15–17 Nov 2024 |
+Female A |
+Probable laying window (estimated from the sac’s fresh appearance on 18 Nov) |
+Notes |
+18 Nov 2024 |
+Female A |
+Guarding a fresh egg sac at her spot on S1 |
+Notes |
+18 Nov 2024 |
+Female B |
+Gravid in her container; apparently feeding on a small pale insect |
+P026–033 |
+19 Nov 2024 |
+Female B |
+Lays her clutch indoors, five days after collection |
+Notes |
+1 Dec 2024 |
+Female B |
+Sitting on her egg sac in a piece of bark (Fig. 11A) |
+Notes; P034–036 |
+8 Dec 2024 |
+Female B |
+Moves off the sac after 19 days |
+Notes |
+19 Dec 2024, 16:40–16:48 |
+Wild male |
+Adult male on female A’s tree (Fig. 1B); in video edited that evening an individual, probably this male, raises both first legs in a V while walking over moss (Fig. 7D) |
+Notes; P037–052; V05–06; a second edit of the same session, lv_0_20241219203614 (38 s: an individual beside moss, then walking over lichen) |
+22 Dec 2024, 11:25–11:30 |
+Female A |
+Moves about on the fluffy silk of her nest and settles on it (video); a second, possibly younger individual nearby |
+P053–068; V07–08 |
+23 Dec 2024 |
+Female B |
+In a silk-lined corner of her container |
+P069–074 |
+24 Dec 2024 |
+Adult male |
+At Redlynch, about 3.8 km from S1; black-and-white first legs |
+iNat 256086143 |
+25 Dec 2024, |
+Females A and B |
+Both broods emerge within the same hour: ~40 on the tree, ~44 indoors (confirmed by phone). Spiderlings use the stalking walk before their first meal. |
+Notes |
+25 Dec 2024, 15:11–16:56 |
+Female A and brood |
+Spiderlings in groups beside the nest at 15:11 and dispersing in file from 15:46; female A on the nest silk with spiderlings beside her 15:28–15:30 (video; Fig. 15A) and on the nest 15:44–15:53, on the bark nearby from 16:14; sac chamber empty by 16:23 (Figs 1A, C, 11B, 14A–C) |
+P075–146; V09–10 |
+25 Dec 2024 |
+Other species |
+Orange theridiid-like spider with a rolled-leaf retreat on the same trunk |
+P138–139 |
+27 Dec 2024, 09:35–09:42 |
+Female A’s brood; wild male |
+Spiderlings still clustered at the nest (Fig. 14D); an adult male, with an orange-brown carapace, near it, filmed walking on the bark |
+P147–168; V11–12 |
+25–28 Dec 2024 |
+Female A and brood |
+Spiderlings walk along single silk threads on the bark around the nest; female A on the nest sheet (CapCut edit exported 28 Dec; Fig. 15B) |
+V13 |
+27 Dec 2024 |
+Female B |
+Released with her brood on her original tree |
+Notes |
+28 Dec 2024, by 15:10 |
+? |
+CapCut edit (27 s): pale bark with small dark objects, then a larger orange-brown salticid in sunlight |
+lv_0_20241228151007 |
+29 Dec 2024, 11:00–11:06 |
+Wild male |
+Adult male on the bark near female A, walking beside a row of round purple-brown objects ; in a close-up edit he faces the camera, lifts a first leg and swings both palps down and out (Fig. 7E) |
+P169–176; V14; V15 |
+1 Jan 2025 |
+Female B |
+Seen in the wild, apparently well fed; her record ends |
+Notes |
+1 Jan 2025, 11:57– 12:32 |
+Captive female |
+Indoors: an adult female on the inside of a clear acrylic box, with fine silk strands around her (three clips); an orange theridiid in another box (photograph) |
+P177–178; V16–18 |
+1 Jan 2025, 14:11– 14:15 |
+Female A |
+Abdomen swollen: gravid again a week after her brood emerged (Fig. 16E) |
+Notes; P179–186 |
+1 Jan 2025, 14:17– 14:47 |
+Adult female |
+White, brush-like pedipalps; in a sheet of cobweb in a bark crevice (Figs 4B, 16D) |
+P187–208 |
+1 Jan 2025, 14:48 |
+Adult female (perhaps the same) |
+Resting in a cobweb among dead leaf fragments in a bark crevice (Fig. 4A) |
+P209–210 |
+1 Jan 2025, 14:23– 14:57 |
+Adult females; adult males |
+Eleven clips: an adult male with unusually pale, blonde palps (14:23; Fig. 15C); a gravid female, possibly female A, walking and frontal (14:38–14:53; Fig. 15D); a pale female with a black-and-white abdomen on bark and in a cobweb (14:44–14:50); an adult male holding his first legs arched over his head and palps raised, three minutes after female A was filmed (14:55; Fig. 7F), then walking (14:56) |
+V19–29 |
+2 Jan 2025 |
+Female A |
+Guarding a new sac in the same spot |
+Notes |
+6 Jan 2025 |
+Female A; wild male |
+Second sac gone (notes); female A still sitting on the nest silk at 10:17 and 16:38, an adult male beside her both times; the male filmed walking over moss and lichen at 16:53 |
+Notes; P211–219; V30 |
+7 Jan 2025, 17:54 |
+Probably the S1b female |
+Feeding on a large leafhopper, site S1b (Fig. 6A) |
+P220–223 |
+8 Jan 2025, 09:00– 09:53 |
+Female A; S1b female |
+Female A on a new sac at S1 (third clutch); a gravid female at S1b minutes earlier; a pale adult female at S1 at 09:00 |
+Notes; P224–233 |
+9 Jan 2025 |
+Wild male; S1b female |
+Dark-palped male at female A’s sac site (notes); gravid female at S1b (photographs) |
+Notes; P234–237 |
+11 Jan 2025 |
+Unidentified |
+Grey-white individuals at S1 and S1b; apparent colour changes with the light |
+P238–243 |
+17 Jan 2025 |
+Female A |
+Leaves the developing clutch; not followed further |
+Notes |
+17 Jan 2025, 12:18–12:32 |
+Others, 0.3–0.8 km from S1 |
+A female on a silk nest (0.3 km); an empty, torn nest (0.6 km); an individual standing over its fresh exuvia (0.6–0.8 km) (Fig. 16C) |
+P244–257 |
+25–26 Jan 2025 |
+S1b female |
+Guarding an oval silk nest at S1b (Fig. 11C) |
+P258–264 |
+26 Jan 2025 |
+Young females |
+Young females, close to maturity, in bark crevices, one about 0.4 km north of S1 |
+P265–270 |
+1 Feb 2025 |
+Unidentified female-type |
+In a hollow in the bark |
+P271–274 |
+3 Feb 2025 |
+— |
+Empty silk nest on female A’s tree |
+P275 |
+5 Feb 2025 |
+Unidentified female, site L4 |
+Beside a cluster of pale oval objects , 6.3 km NNW of S1 |
+P276 |
+5 Apr 2025 |
+Adult male |
+On S1 |
+iNat 268839311 |
+27 Apr 2025 |
+Young female |
+Mottled young female, close to maturity, on female A’s tree |
+P277–294 |
+14 Jul 2025, 15:35–15:49 |
+Adult female |
+On foliose lichen on female A’s tree in mid-afternoon; the only dry-season record from the tree . The videos show her walking over the lichen with the stop–start gait, almost invisible on its pale surface (Fig. 5A, B) |
+20250714_153535 to _154914 (11 photographs); 11 videos 20250714_153930 to _154756 (8–48 s) |
+Sep 2025 |
+— |
+My note: “gelotia are back in town”; prey listed as freshly hatched small cicadas and orb-weavers |
+iNat note (on 313032682) |
+13 Nov 2025 |
+Unidentified |
+Strongly patterned individual on mossy bark |
+P295–301; CapCut edit lv_0_20251113175931 (11 s) |
+1 Dec 2025, 17:53 |
+Female A |
+At her usual spot, heavily gravid (Fig. 10A) |
+P302–306 |
+2 Dec 2025, 17:53 |
+Female A |
+On a sheet of fluffy white silk, abdomen visibly smaller: laid within the previous 24 h (Fig. 10B). My note: back at her usual nesting spot, with “a huge brood” beneath her |
+P307–313; iNat 329190292 |
+3–6 Dec 2025 |
+Female A |
+My note: nest destroyed, female A gone, eggs only recently deposited |
+iNat 329755235 |
+6 Dec 2025, 15:32 |
+— |
+Silk remnant at the site; spider absent (Fig. 10C) |
+P314–317 |
+8 Dec 2025, 21:33–21:50 |
+Female A |
+Back at the site, heavily gravid, walking on the bark at night by torchlight (Fig. 10D). My note: the sac probably taken while she escaped; she has moved from the left to the right side of the hollow |
+P318–384; iNat 330116695 |
+9 Dec 2025 |
+Older juvenile |
+Sex uncertain; beside a silk patch at female A’s old spot (Fig. 16B). My note: one of last season’s brood has settled in her old spot |
+P385–391; iNat note |
+10–19 Dec 2025 |
+Female A |
+My note: missing again (“I fear a predator has figured her out”); a second attempt by my later count |
+iNat note (on 330116695) |
+20 Dec 2025, 10:46–10:48 |
+Female A |
+My note: “Sally’s back”. Filmed at her spot in the morning holding a small dark prey in her chelicerae, in both clips (Fig. 6G) |
+iNat 331387597; V31; videos 20251220_104600 and _104738 (23 and 30 s) |
+25 Dec 2025, 17:12 |
+Female A |
+My note: “watching over her third attempt at a successful brood this year”; considering a mesh cover. A female photographed on pale bark among silk lines at the site |
+iNat 332010482; 20251225_171231 to _171238 (5 photographs, added to the archive Dec 2026); videos 20251225_171340 (8 s) and _171449 (22 s), in which she holds both first legs up in a V (Video S6) |
+28 Dec 2025, 10:38–10:42 |
+Female A |
+A slim, pale female moving over silk lines on the pale bark at the nest site in the morning; in the last three clips she sits on and beside a fluffy sheet of crimped white silk; a small black winged ant or wasp (Hymenoptera) on the bark beside her in the longest clip |
+V32; videos 20251228_103857 to _104230 (5; 7–56 s) |
+30 Dec 2025 |
+Female A |
+CapCut edits exported 18:05–18:39 show a female on the bark at dusk; one exported at 23:36 shows a female Gelotia at night standing over her egg sac on lichen, tree 1 (observer; Video S8). In that light her legs look orange and the white band across her face is prominent |
+lv_0_20251230180501, _182829, _183059, _183912, _233642 |
+29 Dec 2025 |
+Female A |
+On a silk sheet with a slim abdomen |
+P392–396 |
+9 Jan 2026, 18:18 |
+Female A |
+My note: “Sally’s back!!” after another absence. An 8-s video shows a female with white chevrons on pale bark among silk lines |
+iNat 334214096; video 20260109_181824 |
+13 Jan 2026 |
+Female A |
+My note: “lookin thiccc, hopefully can make attempt #5” |
+iNat 334596563 |
+13 Jan 2026 |
+Young female |
+Close to maturity; on bark about 190 m from S1; my note: not female A |
+P397–401; iNat 334588041 |
+25 Jan 2026, 16:22 |
+Unidentified female |
+Feeding on a large fly with banded wings (Fig. 6B) |
+P402–411 |
+26 Apr 2026 |
+Female A; wild male |
+Female A waves her pale palps at a dark-palped male (notes); low- resolution photographs of a pale and a dark individual |
+Notes; P412–419 |
+28 Apr – 13 May 2026 |
+Excluded |
+A female on a nest in a bark hollow on S1 from 28 Apr, recorded as probably female A; on 3 May spiderlings on threads below the nest, and my note that the female was not female A and the spiderlings not Gelotia (probably Jacksonoides); nest empty 13 May. Excluded from analysis (Natural history, section 8) |
+P424–455; P482– 483 |
+28 Apr 2026 |
+Female; wild males |
+A female under a silk canopy on bark near the hollow ; three males seen in the week to 28 Apr |
+P424–444; notes |
+6 May 2026 |
+Female |
+Under a silk canopy with debris |
+P456–457 |
+8 May 2026, 14:10–14:14 |
+Female; wild males |
+A female at 14:10; an adult male on the same trunk 2–3 min later (Fig. 16F); my iNaturalist note records two adult males on the tree that day, neither of which approached the female while I watched |
+Notes; P458–475; iNat note (359574595) |
+9 May 2026 |
+Female |
+On a fluffy silk nest on lichen bark |
+P476–481 |
+6 Jun 2026 |
+— |
+Six videos |
+V33–38 |
+21 Jun 2026 |
+Male |
+Individual first recorded as a female proves to be a male; one male has pale palps |
+Notes |
+Jun–Jul 2026 (CapCut edits exported 22 Jun, 6, 7 and 12 Jul) |
+Female; adult males |
+All on tree 1 of Site 1 (observer). A female at a mossy bark hollow (edits of 22 Jun and 7 Jul, apparently the same hollow); an adult male with dark palpal bulbs on pale lichen-covered bark (6 Jul) and another male (12 Jul). Filming dates are on or before the export dates |
+lv_0_20260622045621, lv_0_20260706213159, lv_0_20260707203813, lv_0_20260712122354 |
+22 Jul 2026 |
+Female, site L5 |
+In a cobweb among moss, central Cairns (Fig. 4D) |
+P484–487 |
+21 Aug 2026 |
+Adult male |
+On S1; frontal view, with unusually pale (blonde) palps |
+iNat 393423691 |
+4 Oct 2026 |
+Female or juvenile |
+On female A’s tree |
+P488 |
+18 Oct 2026, 13:24 |
+Female C |
+Photographed on female A’s tree and collected |
+P489 |
+Oct 2026, by 26 Oct |
+Male H |
+Palp-raising display filmed in his enclosure: palps held up, one or both, for many seconds, with no rhythmic waving; a first leg held vertical (Fig. 7A–C, G–I; Videos S2, S3). Female C near during clip 879 (observer) |
+V40–41 (clips 881, 875); V39; clip 879; close views 278325, 279022 (exported 15 Nov) |
+Late Oct 2026 |
+Female C |
+Small spider offered as prey and eaten the next day (notebook: 25– 26 Oct, possibly displaced) |
+Notebook |
+25 Oct 2026 |
+Female C, male H |
+Eats a fly; male H mates with her while she feeds (date from the photographs’ capture times) |
+Photographs ; V42 (clip 927: male H alone, holding a fly, above his reflection; Fig. 6F) |
+25 Oct 2026, 16:08 |
+Wild male |
+Adult male on female A’s tree (Fig. 1D) |
+P490–494 |
+26 Oct 2026 |
+Female C |
+Kills and eats male H (notebook: 28 Oct) |
+Notebook |
+29 Oct 2026 |
+Male S |
+Put in with female C |
+Notebook |
+30 Oct 2026, 10:33 |
+Female C, male S |
+In opposite corners of the enclosure |
+Video IMG_1267; notebook |
+~30 Oct 2026 |
+Female C, male S |
+Female C raises her first legs with the male in the enclosure; context unknown (Video S7) |
+V43 (clip 949) |
+30 Oct 2026, 18:29 |
+Female D |
+In a silk-lined bark hollow at dusk, curled over the nest contents (Fig. 11D) |
+P495–505 |
+31 Oct 2026, 12:04–12:06 |
+Female D |
+Nest bitten open, probably by a gecko ; eggs exposed through the torn silk (Fig. 10H) |
+Four stacks, spood- stack-20261031-* |
+Early Nov 2026 |
+Female D |
+Nest, eggs and female gone; back at the same spot, with only remnants of silk, by 18 Nov |
+Observer |
+31 Oct 2026 |
+Male S |
+In his own enclosure; ignores a small cricket |
+Notebook |
+31 Oct 2026 |
+Female C |
+Walks all around the enclosure without settling |
+Notebook |
+31 Oct 2026, 11:59 |
+Wild male |
+Adult male on female A’s tree |
+P506–513 |
+1 Nov 2026 |
+Male S |
+Jumps at the enclosure roof until a piece of wood is added |
+Notebook |
+1 Nov 2026 |
+Female C |
+Favours one corner; cardboard added; keepers think the light is deterring her from laying |
+Notebook |
+2–6 Nov 2026 |
+Male palps |
+Left and right palps photographed under the microscope, with two further stacks on 3 Nov; right palp cleared (Fig. 3) |
+P514–530; P543– 544; spood-stack- 20261103-* |
+4 Nov 2026, 13:04–13:06 |
+Female M |
+A dark female with white palps, photographed on lichen bark outside Cairns Hospital (site L6) and collected |
+P531–542 |
+5 Nov 2026 |
+Female C |
+In the corner where male H used to hang; enclosure in an air- conditioned room; ornaments removed and a log added |
+Notebook |
+9 Nov 2026 |
+Female C |
+Feeding notes: a fly “sucked out”, a small spider “chewed and swallowed”; a housefly took 2 h; a fruit fly at 16:30 took 1½ |
+Notebook |
+9 Nov 2026 , 7.30 |
+Females C and M |
+Both moving their abdomens about in corners, as if trying to lay; female C ignores a small fly |
+Notebook |
+10 Nov 2026 |
+Female M |
+Eats a leafhopper “whole” |
+Notebook |
+10 Nov 2026 |
+Female C |
+Moved to a new enclosure; ate the fly overnight; two hours near the base of the plant, by the water; jumps once, about her body length, and declines a longer jump; at 17:45, after 30 min under the log, backing her abdomen into the paper towel |
+Notebook |
+11 Nov 2026, 07:30 |
+Female C |
+A small, malformed sac, finished (recorded at the time as a base layer with no eggs). Nothing there at 20:08 on 10 Nov, not even a base (Fig. 12A); built in the early hours of 11 Nov, probably around 04:00 (observer) |
+Notebook; observer; 20261110_200807 |
+11 Nov 2026, 18:29–18:33 |
+Female D (judgement; Methods) |
+Back in her hollow, low on female A’s tree, at dusk, gravid again (Fig. 10E). P545, a stack from 18:33, shows this wild female; earlier drafts attributed it to female C indoors, and later ones to female E |
+20261111_1829– 1833; P545 |
+12 Nov 2026, 18:56 |
+Female C |
+On her small first sac (Fig. 11F) |
+spood-stack- 20261112-191035 |
+14 Nov 2026, 17:59 |
+Female D (judgement) |
+In her hollow; in frontal view the white V of the eye region (Figs 10F, S2B) |
+20261114_175941 |
+14 Nov 2026, 18:00–18:05 |
+Adult male |
+Photographed at 18:00–18:04 and filmed for 44 s at 18:05 (4K, 60 fps) on mossy bark beside a crevice under a dead twig, cobweb strands about; not in the hollow of Fig. 10F. Palps held raised before the face throughout the first 12 s, one first leg lifted vertically at 10.4–11.6 s (Fig. 7J) |
+20261114_180014 to _180448 (6); video 20261114_180517 (4K) |
+16–17 Nov 2026, 17:36–17:47 |
+Female D (16 Nov; judgement); a female (17 Nov), identity unknown |
+A female on silk at the edge of the hollow (16 Nov 17:44–17:47, photograph and stack); a female on mossy bark nearby (17 Nov 17:36–17:37, photograph and stack; seen obliquely, her eye-region pattern cannot be read) ; at 17:38 she was filmed walking towards the camera, palps swinging (Fig. 5C, D; Video S1) |
+20261116_174422; 20261117_173652; spood-stack- 20261117-*; video 20261117_173816 (53 s; 4K, 60 fps) |
+18 Nov 2026, 17:51–18:12 |
+Females E and D |
+Female E, enormously gravid, at her site high on tree 1 (17:57– 17:59); the trunk (18:01); female D at her low site beside a dead leaf, with the remains of her nest (18:11–18:12) |
+20261118_175149 to _181212 |
+18–? Nov 2026 |
+Not Gelotia |
+Elongate eggs on the glass of female M’s enclosure, laid on 18 Nov, six days before her own clutch, by a planthopper given as prey, photographed daily from 18 Nov and taken at first for hers; they hatched . Excluded |
+20261118_224420; stacks of 19, 23, 24 and 25 Nov |
+About 18–20 Nov 2026 |
+Female E |
+Lays at her nest site, high on tree 1 |
+Observer |
+19 Nov 2026 |
+Female C |
+Leaves the small sac, eight days after making it |
+Observer |
+20 Nov 2026, 10:55–14:40 |
+Female C; male “Ron” |
+Female C catches a fly at 10:55 and finishes it at 12:30 (“She looks so full now”). A small flying insect put in with Ron at 13:00 (“he seems interested”); at 14:40 “Ron is eating the small spood” . First record of Ron |
+Notebook (new page, photographed 29 Nov) |
+20 Nov 2026, 17:54 |
+Female D (judgement) |
+Beside her hollow (Fig. 10G) |
+20261120_175407 |
+22 Nov 2026, 13:49 |
+Female R |
+On guard over freshly laid eggs under a silk sheet, Redlynch (site R1) (Fig. 11E) |
+spood-stack- 20261122-172929; iNat 416280271 |
+24 Nov 2026 |
+Female M |
+Lays a clutch of rounded eggs on the glass in the top corner of her enclosure, six days after the planthopper eggs; passed over at first as a second batch of them |
+Observer; |
+24 Nov 2026, 18:15–18:46 |
+Female E |
+Guarding her eggs, high on tree 1 |
+20261124_182551, _182556; stacks made 24 Nov 20:10, 20:13 |
+24 Nov 2026 |
+Female D |
+Within about 30 cm of her nest site . An adult male Jacksonoides approaches; at about 60 cm she faces him, performs a fluttering display , then runs to the centre of her bark hollow, where the remains of the eaten nest lie. Photographed off her nest site at 18:25:10, 41 s before female E was photographed on her eggs at the high site (so the two are different females); the male Jacksonoides that set off her display, photographed at 18:25 |
+20261124_182510, _182523; stacks made 24 Nov 20:14, 20:16 |
+24 Nov 2026 |
+Female G |
+Guarding eggs in a nest high on tree 2, 3 m from tree 1; about 15 cm from the eggs when found, she returns over them as the camera approaches, without displaying |
+Observer |
+25 Nov 2026 |
+Female E |
+Guarding her eggs, high on tree 1 |
+Stacks made 25 Nov 19:46, 19:47, 19:49 |
+25 Nov 2026, 17:58 |
+Female D’s hollow, low on tree 1 |
+Between the loss of her first clutch and nest X |
+Stacks made 25 Nov 19:50 and 20:07 (source frames captured 17:58:31 and 17:58:39) |
+25 Nov 2026, 18:00 |
+Female G |
+Guarding her eggs among lobed bark flakes, high on tree 2 |
+Stacks made 25 Nov 20:16 (captured 18:00:31) and 20:21 (no metadata) |
+25 Nov 2026, 18:03 |
+Female J |
+In a small bark hollow low on tree 2, without eggs; dark mark beside one eye |
+Stacks made 25 Nov 20:10 (captured 18:03:50), 20:12, 20:14 |
+25 Nov 2026, 18:00–18:26 |
+Female J (18:00–18:08 and 18:25–18:26, in her hollow) |
+Camera photographs of females on silk in bark hollows, added to the archive later; two further stacks: a female dorsal on a sheet (captured 18:00:45) and a female in a reddish hollow under silk (18:26:33) |
+20261125_180036 to _182632 (18 photographs); stacks 20261126-202028, 20261125-203703 (and -203804, not examined) |
+26 Nov 2026, 18:21–18:26 |
+Female E |
+On her fluffy white sheet over the eggs, smooth lichen bark, a dead leaf beside (Fig. 21A) |
+20261126_182106 to _1826xx (21 photographs) |
+26 Nov 2026, 18:41 |
+Female J (nest Y) |
+On silk in a rough, mossy bark hollow (Fig. 22D) |
+20261126_184102 to _1841xx (8 photographs); stacks 20261126-212623, -213000 (hand-drawn numerals) and -212735 |
+26 Nov 2026, night |
+Female C |
+Lays her clutch, 32 days after mating |
+Notepad; observer |
+27 Nov 2026, 00:55–01:00; 17:33 |
+Female M |
+Clutch, day 3: round, yellowish, uniform eggs in loose silk, through the acrylic wall (Fig. 14A) |
+20261127_005545 to _0100xx (34); 20261127_173300 to _1733xx (13) |
+27 Nov 2026, 08:43 |
+Female C |
+The morning after laying, on a fluffy white sheet in a hollow of the log (Fig. 12C) |
+IMG_1867 (iPhone XR) |
+|
+|
+iPhone XR videos, numbered around IMG_1867 |
+IMG_1864, IMG_1866-1, IMG_1874, IMG_1876 |
+29 Nov 2026, 11:44–11:45 |
+— |
+Notebook pages photographed: 25 Oct – 11 Nov (as P546–551) and a new page for 20 Nov (Supplementary S4) |
+20261129_114435 to _114519 (7) |
+29 Nov 2026, 12:45–12:52 |
+Female E |
+Absent from her nest high on tree 1; nest intact: a flat sheet over a single layer of more than 30 pale eggs (Fig. 21B) |
+20261129_124516 to _1249xx (11); phone photographs 1000288101 to 1000288133 |
+29 Nov 2026, 12:58 |
+Adult female |
+Roaming on tree 2, about halfway between its high and low nest sites, facing the camera; perhaps the female photographed with prey 23 min later |
+20261129_125824 to _1258xx (8) |
+29 Nov 2026, 13:21–13:25 |
+Adult female, roaming between the high and low sites of tree 2; not J (observer) |
+Holding a Jacksonoides queenslandicus as prey in her chelicerae on the bark; the 93-s video shows feeding, not capture (Fig. 6C, D; Video S4) |
+20261129_132108 to _132538 (12); video 20261129_132156 (1.7 GB; 4K, 60 fps) |
+29 Nov 2026, 13:32 |
+Female E’s nest |
+Absent; nest intact. A wide view, taken just before the photographs of nest X and filed with them: the white pad with the same dark, fluffy case above it and dead leaf below as in Fig. 21A and E |
+20261129_133225 |
+29 Nov 2026, 13:33–13:35 |
+Female D (nest X) |
+Head-down over her silk sheet in a smooth, moss-edged depression (Fig. 22A); in the view from above the white V of the eye region (Fig. S2D). Its position is Site 1: earlier drafts took 20261129_133508 for female C indoors |
+20261129_133303 to _133508 (6); stack 20261130-011810 (no metadata) |
+29 Nov 2026, 14:26–14:44 |
+Female M |
+Her clutch, day 5: nearly spherical, pale eggs under a loose cover of silk in the top corner of the enclosure (Fig. 14B) |
+20261129_142636 to _144425 (40) |
+29 Nov 2026, afternoon – 17:54 |
+Male “Ron”, female C |
+Ron put in to film courtship; he goes straight to her abandoned first sac and tears it open: by 17:54 a loose tangle of silk on the log, no eggs inside (Fig. 12D) |
+20261129_175407 to _1754xx (5); phone photographs 1000288945, 1000288946 |
+30 Nov 2026, 18:06 |
+Female E’s nest |
+Absent; nest intact (wide views, the same landmarks as on 29 Nov) |
+20261130_180654, _180659 |
+30 Nov 2026, 18:08 |
+Female D (nest X) |
+On her fluffy sheet (Fig. 22B) |
+20261130_180857, _180858 |
+30 Nov 2026, 18:15 |
+Female J (nest Y) |
+On a white sheet in rough, dark bark (flash) |
+20261130_181524 to _1815xx (8) |
+About 30 Nov 2026 |
+Female E |
+By my recollection she disappears from her nest about now; the photographs show her absent from 29 Nov (12:45–12:52 and 13:32), and on 30 Nov at 18:06, 1 Dec and 2 Dec |
+Observer |
+1 Dec 2026, 07:04–07:12 |
+Female M |
+Clutch, day 7: backlit, many eggs with internal structure (Fig. 14C) |
+20261201_070401 to _0712xx (22) |
+1 Dec 2026, 17:24–17:26 |
+Female D (nest X) |
+On her sheet |
+20261201_172405 to _1726xx (14) |
+1 Dec 2026, 17:35–17:41 |
+Female E |
+Absent; nest intact (Fig. 21C) |
+20261201_173550 to _1741xx (22) |
+2 Dec 2026, 09:31–09:37 |
+Female M |
+Clutch, day 8, through a clear wall, strong backlight |
+20261202_093137 to _0937xx (67) |
+2 Dec 2026, 11:14 |
+Female M |
+Seen from below, through the acrylic, beside her clutch |
+20261202_111421 |
+2 Dec 2026, 11:21 |
+Female M |
+Clutch, day 8: a few eggs creased or folded (Fig. 14D) |
+20261202_112117 to _1121xx (15) |
+2 Dec 2026, 15:06 |
+Female D (nest X) |
+On her sheet, dorsal (Fig. 22C) |
+20261202_150616, _150619 |
+2 Dec 2026, 15:22–15:26 |
+Female J (nest Y) |
+On her sheet in the rough, mossy hollow, guy-lines over it (Fig. 22E) |
+20261202_152259 to _152311 |
+2 Dec 2026, 15:26 |
+Adult female, identity unknown (no eye mark visible) |
+Feeding on a subadult male J. queenslandicus, with long dark chelicerae and long first legs (Fig. 6E; Video S5) |
+Video 20261202_152614 (26 s; 4K, 60 fps) |
+2 Dec 2026, 15:33 |
+Female E |
+Absent; sheet intact over the eggs |
+20261202_153314, _153315 |
+2 Dec 2026, about 16:00 |
+Female E’s nest |
+Green tree ants (Oecophylla smaragdina) at the nest, attacking it (Fig. 21D, to come) |
+Phone photographs 1000291516, _517, _520, _522 (sent 16:11) |
+2 Dec 2026, 16:09–16:19 |
+Female E’s nest |
+Sheet torn open, eggs exposed and hanging loose in silk (Fig. 21E); the remaining eggs lifted out on a leaf, put in a glass vial and placed in female M’s enclosure; a small pad of silk and a few eggs left beside the fallen leaf (Fig. 21F) |
+20261202_160928 to _161919 (15); observer |
+3 Dec 2026, 06:37–06:48 |
+Female M |
+Clutch, day 9, morning: eggs with folds |
+20261203_063741 to _0648xx (57) |
+3 Dec 2026, 17:25–17:38 |
+Female M |
+Clutch, day 9: first young hatched from the egg membrane, smooth olive-grey postembryos among intact eggs (Fig. 14E–F). Phone photographs through the microscope show pale young with legs, no setae, among intact eggs and a few collapsed shells; about 35 eggs visible in one |
+20261203_172541 to _173838 (44); video 20261203_172733; MacroCut_1000292024_20261203-1730 ; phone photographs 1000292009 to 1000292093 (sent 18:26) |
+3 Dec 2026, 22:23 |
+Female D (nest X) |
+On her sheet at night |
+20261203_222313 to _222339 (4) |
+3 Dec 2026, 22:33 |
+Female J (nest Y); the eye mark visible |
+On her sheet at night; a separate silk patch with a loose egg nearby |
+20261203_223351 |
+3 Dec 2026, 22:43–22:44 |
+Adult female |
+Out on mossy bark at night on tree 1, between its low and high nest sites, off any nest |
+20261203_224343 to _224402 (3) |
+4 Dec 2026, 05:43–05:49 |
+Female M |
+Clutch, day 10: cream eggs and grey postembryos |
+20261204_054343 to _054855 (7) |
+5 Dec 2026, 12:07–12:13 |
+Female M |
+Clutch, day 11: grey postembryos with segmented, translucent legs; a few bright yellow, creased eggs (Fig. 14G) |
+20261205_120746 to _1213xx (70) |
+5 Dec 2026, 14:18–14:29 |
+Female J (nest Y) |
+On her sheet in a rough bark hollow (Fig. 22F) |
+20261205_141832 to _141859 (3) ; stacks 20261205-204147 (captured 14:29), -204321 |
+6 Dec 2026, 10:48 |
+Female M |
+Clutch, day 12: many legged postembryos |
+20261206_104806 to _104826 (3) |
+6 Dec 2026, 15:40–15:55 |
+Female M |
+Sitting on her clutch, three days after the first young hatched; seen from behind through the acrylic and from the front (Figs 14H, 15) |
+20261206_154840 to _1551xx (20); 10 stacks made 16:01–17:31 (captured 15:40–15:55) |
+6 Dec 2026, 22:13–22:20 |
+Female M |
+Clutch, day 12, evening: dark-bodied postembryos with legs; translucent tubular structures among them |
+20261206_221310 to _222053 (50) |
+7 Dec 2026, 23:49–23:51 |
+Female M |
+Clutch, day 13: young already dark and setose, legs banded (19 photographs through the wall) |
+20261207_234940 to _235142 (19) |
+8 Dec 2026, 00:12 |
+Female M |
+Clutch, day 14: young dark and densely setose, legs banded, moving in the silk while she sits on them, filmed through the acrylic (Fig. 14K; Video S9) |
+Video MacroCut_1000296227 (29 s; 4K, 60 fps) |
+8 Dec 2026, 18:54–19:31 |
+Female K; another female |
+Site 1 at night. 19:02: a female on a thin sheet on lichen-covered bark below a separate tuft of dense white silk (Fig. 9C). 19:06–19:11: female K in a cavity beneath a moss-covered knob of bark, behind a silk curtain (Fig. 9A). A 4K video at 19:15 not yet examined (over the 10-MB limit for transfer here) |
+20261208_185418 to _193104 (14); video 20261208_191537 |
+10 Dec 2026, 19:08–19:09 |
+Female K |
+Same place; a dense white mass of silk now on the underside of the knob above her (Fig. 9B) |
+20261210_190854 to _190904 (4) |
+10 Dec 2026, 19:14–19:19 |
+Female |
+Site 1, at night: a female on a fluffy white sheet under long cobweb lines |
+20261210_191435, _191444; stacks 20261210-214409 to -220316 and 20261211-000448 to -030329 (source frames 19:14–19:19) |
+11 Dec 2026, 18:29–18:47 |
+Female (nest X); female K; others |
+Site 1 at dusk. 18:29 and 18:47: a female on the fluffy sheet of nest X, day 12, a white tuft in front of her. 18:32: another female on her own fresh sheet beside a patch of white, fuzzy animals with long white filaments, probably planthopper nymphs (Fulgoroidea). 18:33: a loose cluster of about 15–20 large, pale eggs under thin silk, a slender long-legged spider beside it . 18:34: female K still beneath her knob (day 3). 18:35–18:36: a female holding an elongate prey among cobweb lines (Fig. 6H). 18:40: frontal portrait of a female in a cobwebby crevice beside a white silk mass, perhaps female K; her eye region carries a white V like female D’s, although a female was on nest X at 18:29 and 18:47 (Methods) |
+20261211_182952 to _184758 (37 files, including videos 20261211_183856 and _184059, not examined) |
+12 Dec 2026, 14:03–14:14 |
+Female E’s nest site (young); a female |
+Site 1, by day. 14:03: wide view, a small tuft of silk below fresh-looking bare bark. 14:05: through a gap in the silk left on the bark at female E’s nest site, high on tree 1 (observer, 19 Dec), several dark young with pale-banded legs lying together (setose stage) (Fig. 21H). 14:11–14:14: dorsal portraits of a female, abdomen grey-brown with a pale posterior patch and small white tufts; a white V in the eye region; where she was relative to the young is not recorded |
+20261212_140317 to _141413 (14) |
+14 Dec 2026, 19:12 |
+Female |
+A female head-down over a dark opening in a fluffy white sheet (focus-stacks; source frames 19:12; no position in the stack files) |
+Stacks 20261214-200630 to -203800 (6) |
+15 Dec 2026, 18:59–19:07 |
+Female |
+Site 1 at dusk: frontal and dorsal portraits of a female on a fluffy sheet, a white tuft of fluff above her head; the white V of the eye region (Fig. S2C) |
+20261215_185915 to _190727 (11); stack 20261215-200922 (source frames 19:05) |
+19 Dec 2026 |
+Female E’s rescued eggs |
+Not hatched, 17 days after they were taken indoors and about a month after laying; probably not viable (observer) |
+Observer |
+10–15 Dec 2026 |
+— |
+Videos not examined: too large for the Drive connector (over 10 MB) and not in the local folders: 20261208_191537 (female K), 20261210_192807, 20261210_223320, 20261211_183856 and _184059, 20261214_163751 to _175533 (7), 20261215_070412 to _070743 (5), and MacroCut exports of 11–15 December |
+— |
+|
+Females C, E (vial), M, R, G, D, J; nests X and Y |
+|
+|
+S2. Sources of figure panels
+Table S2. Figure sources.
+Panel |
+Source |
+Captured |
+Site |
+Processing |
+1A |
+P122; 20241225_162106.jpg |
+25 Dec 2024, 16:21 |
+S1 |
+Cropped; sharpened |
+1B |
+P051; 20241219_164816(1).jpg |
+19 Dec 2024, 16:48 |
+S1 |
+Cropped; sharpened |
+1C |
+P107; 20241225_161220.jpg |
+25 Dec 2024, 16:12 |
+S1 |
+Cropped; sharpened |
+1D |
+P492; 20261025_160820.jpg |
+25 Oct 2026, 16:08 |
+S1 |
+Cropped; sharpened |
+3A |
+P521; spood-stack-20261102-023554.jpg |
+2 Nov 2026, 01:15 |
+Indoors |
+Rotated 150°; cropped; white balance and contrast |
+3B |
+P515; spood-stack-20261102-130806.jpg |
+2 Nov 2026, 01:11 |
+Indoors |
+Mirrored (right palp); cropped; white balance and contrast |
+3C |
+P544; spood-stack-20261107-014029.jpg |
+6 Nov 2026, 07:28 |
+Indoors |
+Rotated 90°; mirrored (right palp); cropped; white balance and contrast |
+3D |
+P527; spood-stack-20261102-134008.jpg |
+2 Nov 2026, 13:14 |
+Indoors |
+Rotated 45°; cropped; white balance and contrast |
+3E |
+P516; spood-stack-20261102-013142.jpg |
+2 Nov 2026, 01:13 |
+Indoors |
+Rotated 30°; cropped; white balance and contrast |
+4A |
+P209; 20250101_144819.jpg |
+1 Jan 2025, 14:48 |
+S1 |
+Cropped; sharpened |
+4B |
+P203; 20250101_144620.jpg |
+1 Jan 2025, 14:46 |
+S1 |
+Cropped; sharpened |
+4C |
+P004; 20240721_124019.jpg |
+21 Jul 2024, 12:40 |
+S3 |
+Cropped; sharpened |
+4D |
+P486; 20260722_133842.jpg |
+22 Jul 2026, 13:38 |
+L5 |
+Cropped; sharpened |
+6A |
+P223; 20250107_175445.jpg |
+7 Jan 2025, 17:54 |
+S1b |
+Cropped; sharpened |
+6B |
+P404; 20260125_162235.jpg |
+25 Jan 2026, 16:22 |
+S1 |
+Cropped; sharpened |
+6G |
+Video 20251220_104600, frame at 6.5 s |
+20 Dec 2025, 10:46 |
+S1 |
+Single video frame; cropped; enlarged |
+6H |
+20261211_183515.jpg |
+11 Dec 2026, 18:35 |
+S1 |
+Cropped |
+7A–B |
+MacroCut 875 (video V41), two frames |
+Oct 2026, on or before 26 Oct |
+Indoors |
+Single video frames |
+7C |
+MacroCut 881 (video V40), one frame |
+Oct 2026, on or before 26 Oct |
+Indoors |
+Single video frame |
+7D |
+lv_0_20241219203446 (video V05, CapCut edit), frame at 2.0 s |
+Filmed 19 Dec 2024; exported 20:34 |
+S1 |
+Single video frame; cropped; contrast |
+7E |
+lv_0_20250101051620 (video V15, CapCut edit), frame at 6.0 s |
+Probably 29 Dec 2024; exported 1 Jan 2025 05:16 |
+S1 |
+Single video frame; cropped; contrast |
+7F |
+20250101_145538 (video V28), frame at 6.0 s |
+1 Jan 2025, 14:55:44 |
+S1 |
+Single video frame; cropped; contrast |
+7G |
+MacroCut_1000272879 (clip 879), frame at 1.0 s |
+Oct 2026, on or before 26 Oct; exported 1 Nov |
+Indoors |
+Single video frame; cropped |
+7H |
+spood_wave_loop_natural (edit of the first 4.5 s of clip 881), frames 1, 13, 21, 29, 41 and 53 |
+Oct 2026 |
+Indoors |
+Six frames from a 30-fps edit; cropped |
+7I |
+Clips 875, 881 and 927, scored by eye from strips sampled every 0.5, 0.2 and 1 s |
+Oct 2026 |
+Indoors |
+Chart |
+7J |
+Video 20261114_180517, frames at 3.0, 7.0, 9.6, 10.6, 11.0 and 11.4 s |
+14 Nov 2026, 18:05 |
+S1 |
+Frames from a 1920-pixel contact sheet, cropped; to be replaced by full-resolution frames |
+9A |
+20261208_191044 |
+8 Dec 2026, 19:10 |
+S1 |
+Cropped |
+9B |
+20261210_190904 |
+10 Dec 2026, 19:09 |
+S1 |
+Cropped |
+9C |
+20261208_190218 |
+8 Dec 2026, 19:02 |
+S1 |
+Cropped |
+6F |
+MacroCut 927 (video V42), one frame |
+Oct 2026, by 26 Oct |
+Indoors |
+Single video frame, cropped |
+14K |
+MacroCut_1000296227, frame at 22.7 s |
+8 Dec 2026, 00:12 |
+Indoors |
+Single video frame, cropped; not adjusted |
+5A–B |
+20250714_154014, frames at 9.4 and 41.4 s |
+14 Jul 2025, 15:40 |
+S1 |
+Single video frames, scaled |
+5C–D |
+20261117_173816, 42.0–46.2 s, stabilised on the carapace (half resolution); frames at 0.0, 0.5, 0.9, 1.4, 1.8 and 2.3 s; palp positions from every frame (60 per second), smoothed over 7 frames |
+17 Nov 2026, 17:38 |
+S1 |
+Cropped frames; chart. Data: data/palp_trace_20261117.csv |
+10A |
+P302; 20251201_175315.jpg |
+1 Dec 2025, 17:53 |
+S1 |
+Cropped |
+10B |
+P311; 20251202_175321.jpg |
+2 Dec 2025, 17:53 |
+S1 |
+Cropped; sharpened |
+10C |
+One of P314–317 (20251206_1532–1533) |
+6 Dec 2025, 15:32 |
+S1 |
+Cropped |
+10D |
+P345; 20251208_213652.jpg |
+8 Dec 2025, 21:36 |
+S1 |
+Cropped |
+10E |
+20261111_182946.jpg |
+11 Nov 2026, 18:29 |
+S1 |
+Cropped; sharpened |
+10F |
+20261114_175941.jpg |
+14 Nov 2026, 17:59 |
+S1 |
+Cropped; sharpened |
+10G |
+20261120_175407.jpg |
+20 Nov 2026, 17:54 |
+S1 |
+Cropped; sharpened |
+10H |
+spood-stack-20261031-230852.jpg |
+31 Oct 2026, 12:06 |
+S1 |
+Focus-stacked; cropped; sharpened |
+11A |
+P036; 20241201_180339.jpg |
+1 Dec 2024, 18:03 |
+Indoors |
+Cropped; sharpened |
+11B |
+P135; 20241225_162327.jpg |
+25 Dec 2024, 16:23 |
+S1 |
+Cropped; sharpened |
+11C |
+P258; 20250125_113042.jpg |
+25 Jan 2025, 11:30 |
+S1b |
+Cropped; sharpened |
+11D |
+P499; 20261030_183021.jpg |
+30 Oct 2026, 18:30 |
+S1 |
+Cropped; sharpened |
+11E |
+spood-stack-20261122-172929.jpg |
+22 Nov 2026, 13:49 |
+R1 |
+Focus-stacked; cropped; sharpened |
+11F |
+spood-stack-20261112-191035.jpg |
+12 Nov 2026, 18:56 |
+Indoors |
+Focus-stacked; cropped; sharpened |
+11, 20–22, 24 |
+Charts drawn from the records in Supplementary S1 and S6 (v4.13 Figs 12, 21–17, 19) |
+— |
+— |
+Charts and diagram |
+17A |
+P075; 20241225_151132.jpg |
+25 Dec 2024, 15:11 |
+S1 |
+Cropped; sharpened |
+17B |
+P087; 20241225_154423.jpg |
+25 Dec 2024, 15:44 |
+S1 |
+Cropped; sharpened |
+17C |
+P101; 20241225_161011.jpg |
+25 Dec 2024, 16:10 |
+S1 |
+Cropped; sharpened |
+17D |
+P149; 20241227_093613.jpg |
+27 Dec 2024, 09:36 |
+S1 |
+Cropped; sharpened |
+18A |
+20241225_152817 (video V09), frame at 4.0 s |
+25 Dec 2024, 15:28:56 |
+S1 |
+Single video frame; cropped; contrast |
+18B |
+lv_0_20241228151007 (video V13, CapCut edit), frame at 7.0 s |
+Filmed 25–28 Dec 2024; exported 28 Dec 15:10 |
+S1 |
+Single video frame; cropped; contrast |
+18C |
+20250101_142305 (video V19), frame at 21.0 s |
+1 Jan 2025, 14:23:26 |
+S1 |
+Single video frame; cropped; contrast |
+18D |
+20250101_145253 (video V27), frame at 12.3 s |
+1 Jan 2025, 14:53:05 |
+S1 |
+Single video frame; cropped; contrast |
+19A |
+P083; 20241225_151735(1).jpg |
+25 Dec 2024, 15:17 |
+S1 |
+Cropped; sharpened |
+19B |
+P387; 20251209_180811.jpg |
+9 Dec 2025, 18:08 |
+S1 |
+Cropped; sharpened |
+19C |
+P256; 20250117_123158.jpg |
+17 Jan 2025, 12:31 |
+0.8 km from S1 |
+Cropped; sharpened |
+19D |
+P198; 20250101_144329.jpg |
+1 Jan 2025, 14:43 |
+S1 |
+Cropped; sharpened |
+19E |
+P183; 20250101_141349.jpg |
+1 Jan 2025, 14:13 |
+S1 |
+Cropped; sharpened |
+19F |
+P463; 20260508_141318(1).jpg |
+8 May 2026, 14:13 |
+S1 |
+Cropped; sharpened |
+6C |
+20261129_132131.jpg |
+29 Nov 2026, 13:21 |
+Site 1 |
+Cropped; resized |
+6D |
+Video 20261129_132156, frame at 70.8 s |
+29 Nov 2026, 13:22 |
+Site 1 |
+Single video frame (4K); cropped |
+6E |
+Video 20261202_152614, frame at 5.0 s |
+2 Dec 2026, 15:26 |
+Site 1 |
+Single video frame (4K); cropped |
+12A |
+20261110_200807.jpg |
+10 Nov 2026, 20:08 |
+Indoors |
+Resized |
+12C |
+IMG_1867.jpg (iPhone XR) |
+27 Nov 2026, 08:43 |
+Indoors |
+Resized |
+12D |
+20261129_175437.jpg |
+29 Nov 2026, 17:54 |
+Indoors |
+Resized |
+14A |
+20261127_005824.jpg |
+27 Nov 2026, 00:58 |
+Indoors |
+Resized |
+14B |
+v4.13 Fig. 13B; 20261129_1428xx |
+29 Nov 2026, 14:28 |
+Indoors |
+As in v4.13 |
+14C |
+20261201_070720.jpg |
+1 Dec 2026, 07:07 |
+Indoors |
+Resized |
+14D |
+20261202_112122(0).jpg |
+2 Dec 2026, 11:21 |
+Indoors |
+Resized |
+14E |
+20261203_172615.jpg |
+3 Dec 2026, 17:26 |
+Indoors |
+Resized |
+14F |
+20261203_173458.jpg |
+3 Dec 2026, 17:34 |
+Indoors |
+Resized |
+14G |
+20261205_120948.jpg |
+5 Dec 2026, 12:09 |
+Indoors |
+Resized |
+14H |
+20261206_154905.jpg |
+6 Dec 2026, 15:49 |
+Indoors |
+Resized |
+15A |
+spood-stack-20261206-173138.jpg |
+6 Dec 2026, 15:40:58 (source frames) |
+Indoors |
+Focus-stacked; resized |
+15B |
+spood-stack-20261206-160151.jpg |
+6 Dec 2026, 15:55:28 (source frames) |
+Indoors |
+Focus-stacked; resized |
+16 |
+Indoor logger export, 202612061236 |
+27 Nov – 6 Dec 2026 |
+Indoors |
+Plotted from the raw 15-min readings |
+21A |
+20261126_182106.jpg |
+26 Nov 2026, 18:21 |
+Site 1 |
+Resized |
+21B |
+20261129_124804.jpg |
+29 Nov 2026, 12:48 |
+Site 1 |
+Resized |
+21C |
+20261201_173951.jpg |
+1 Dec 2026, 17:39 |
+Site 1 |
+Resized |
+21E |
+20261202_161310.jpg |
+2 Dec 2026, 16:13 |
+Site 1 |
+Resized |
+21F |
+20261202_161742.jpg |
+2 Dec 2026, 16:17 |
+Site 1 |
+Resized |
+21H |
+20261212_140523.jpg |
+12 Dec 2026, 14:05 |
+Site 1 |
+Cropped; resized |
+22A |
+spood-stack-20261130-011810.jpg |
+No metadata; 29 Nov 2026, ~13:32–13:35 by content |
+Site 1 |
+Focus-stacked; resized |
+22B |
+20261130_180857.jpg |
+30 Nov 2026, 18:08 |
+Site 1 |
+Resized |
+22C |
+20261202_150619.jpg |
+2 Dec 2026, 15:06 |
+Site 1 |
+Resized |
+22D |
+spood-stack-20261126-212623.jpg |
+26 Nov 2026, 18:41:02 (source frames) |
+Site 1 |
+Focus-stacked; right edge cropped to remove a hand-drawn numeral; resized |
+22E |
+20261202_152302.jpg |
+2 Dec 2026, 15:23 |
+Site 1 |
+Resized |
+22F |
+spood-stack-20261205-204147.jpg |
+5 Dec 2026, 14:29:19 (source frames) |
+Site 1 |
+Focus-stacked; resized |
+S2A |
+20261030_183021.jpg |
+30 Oct 2026, 18:30 |
+Site 1 |
+Cropped to the eye region; rotated 180° |
+S2B |
+20261114_175941.jpg |
+14 Nov 2026, 17:59 |
+Site 1 |
+Cropped to the eye region; rotated 180° |
+S2C |
+20261215_185915.jpg |
+15 Dec 2026, 18:59 |
+Site 1 |
+Cropped to the eye region |
+S2D |
+20261129_133508.jpg |
+29 Nov 2026, 13:35 |
+Site 1 |
+Cropped to the eye region |
+S2E |
+20261118_175905.jpg |
+18 Nov 2026, 17:59 |
+Site 1 |
+Cropped to the eye region |
+S2F |
+20261124_182551.jpg |
+24 Nov 2026, 18:25 |
+Site 1 |
+Cropped to the eye region |
+25 |
+Drawn from Table 4 and S1 |
+— |
+— |
+New chart (replaces v4.13 Fig. 18) |
+S3. Media catalogue
+data/P-number_index_P001-P551.csv: P-number, file, capture time and event. Eleven groups of photographs taken in the same second may be swapped within the group. The 769 items added to the Gelotia folder between 12 November and 6 December 2026 (738 images and 31 videos) are catalogued in data/media_catalogue_additions_2026-11-12_to_2026-12-06.csv: file, capture time, session, place class, content and use. Photographs of the 26 November – 6 December batch fall into 43 sessions, at least one photograph of every session was examined at full resolution with its metadata, and every session is described; most of the 31 new videos, and eight images over the connector’s 3 MB limit, have not been examined. Twelve further videos copied to the local research folder on 7 December 2026 were examined from sampled frames: the two prey videos (Fig. 6D, E), male H’s clip 879 and the “spood wave” loops (Fig. 7G, H), two close views of male H (MacroCut 278325 and 279022, exported 15 November; identified by the observer), a ventral close view of a male through glass (MacroCut 290904, 2 December), female C on her new sheet the morning after laying (IMG_1866, 27 November, 08:41 by its metadata), a male on wood indoors (IMG_1739, 21 November by its metadata; male H or Ron by the observer’s eye, and Ron by the date, male H having died on 26 October), and female M’s clutch on the evening of day 9 (20261203_172733, handheld and soft). Focus-stacked images keep the capture time of their source frames but not their position, and one (spood-stack-20261130-011810, like P530 before it) has no metadata at all. Positions at my home are withheld, and the catalogue in this repository gives place only as “Site 1”, “Indoors” or a site code.
+S4. Captive-animal notebook, 25 October – 20 November 2026
+Table S4. Notebook entries in standard form.
+Date |
+Time |
+Animal |
+Observation |
+Notebook text |
+25 Oct* |
+— |
+Female C |
+Small spider added to her enclosure as prey |
+“Small spood added.” |
+26 Oct* |
+— |
+Female C |
+Ate the small spider |
+“Sally ate small spood” |
+27 Oct* |
+— |
+Female C |
+Ate a fly; mating took place during this meal (photographs: 25 Oct) |
+“Sally ate fly” |
+28 Oct* |
+— |
+Female C, male H |
+Female C ate male H (observer: the day after mating) |
+“Sally ate Harry” |
+29 Oct* |
+— |
+Male S |
+Put in with female C |
+“Steve added” |
+30 Oct* |
+— |
+Female C, male S |
+In opposite corners of the enclosure (video IMG_1267, 10:33) |
+“Sally & Steve opposite corners” |
+31 Oct |
+— |
+Male S |
+Moved to his own enclosure; a small cricket put in, not attacked |
+“Steve in his own place. Small cricket also put in / Steve doesn’t seem interested” |
+31 Oct |
+— |
+Female C |
+Walked all round the enclosure without settling, then returned to the glass: searching for a laying site, or checking that she was alone |
+“Sally has walked all around to find a spot to lay but couldn’t find a place so she is back on the glass, or she was making sure she was alone.” |
+1 Nov |
+— |
+Male S |
+Jumped at the enclosure roof; stopped once a piece of wood was put in |
+“Steve has his own place now, was jumping at the roof but once we put the wood in he stopped.” |
+1 Nov |
+— |
+Female C |
+Favoured one corner; cardboard put there. Keepers’ view: not laying because of the light |
+“Sally - we put some carboard in the corner, she likes that corner. We think she isn’t laying because of the light.” |
+5 Nov |
+— |
+Female C |
+Resting in the bottom corner where male H used to hang; enclosure in an air- conditioned room. Ornaments removed; a large log added for laying |
+“Sally sitting at bottom corner where Harry used to hang. (in aircon) Decorations removed, large log for laying added.” |
+5 Nov |
+— |
+All |
+Keepers’ generalisation: males jump, females do not |
+“Males jump, females don’t.” |
+9 Nov |
+— |
+Female C |
+Feeding: a fly was sucked out; a small spider was chewed and swallowed; a housefly took two hours to eat |
+“Feeding – Sucked out fly – Chewed & swallowed spood. – 2hrs to eat housefly” |
+9 Nov |
+16:30 |
+Female C |
+Ate a fruit fly, taking 1½ |
+“Sally ate fruit fly 4.30pm – 1 1/2 to eat it” |
+9 Nov |
+7.30 |
+Females C and M |
+Both active. Female M moving her abdomen about in a corner, apparently trying to lay; female C the same in her corner, ignoring a small fly left with her |
+“7.30 9/10 Both girls are active. Molly looks like she is trying to lay. She is moving her butt around alot in the corner. Sally is also in her corner and moving her butt around. She still has a small fly in with her but she isn’t interested.” |
+10 Nov |
+— |
+Female M |
+Ate a leafhopper, apparently entirely |
+“Molly ate the leaf hopper whole.” |
+10 Nov |
+— |
+Female C |
+Moved to a new enclosure; had eaten the fly overnight; went straight to the plant and spent two hours near its base, by the water |
+“Moved Sally into new place, she ate the fly overnight. She went straight to the plant. She spent 2 hours on the plant close to the base where the water is.” |
+10 Nov |
+17:45 |
+Female C |
+Under the log for 30 min, backing her abdomen into the paper towel, apparently seeking a laying site |
+“5.45 Sally has been under the log for 30 mins and it looks like she is looking for a place to lay / she is backing her backside into the paper towel under the log.” |
+10 Nov |
+— |
+Female C |
+Jumped about one body length; appeared to assess a longer jump, did not take it, and climbed down the glass |
+“Sally jumped but it was only her body length, she was looking like she was going to make a bigger jump after that, but she assest the jump and didn’t jump, she made her way down on the glass.” |
+11 Nov |
+07:30 |
+Female C |
+A small, malformed sac found finished (recorded at the time as a base layer without eggs); nothing there at 20:08 the evening before (photograph 20261110_200807); it held no eggs when torn open on 29 Nov |
+“Sally is starting to lay her eggs, noticed it at 7.30 am. Photo taken. (Base layer complete, eggs not present)” |
+11 Nov |
+20:30 |
+Female M |
+Fed a housefly |
+“fed Molly a house fly 8.30pm” |
+20 Nov |
+10:55–12:30 |
+Female C |
+Caught a fly at 10:55 and finished it at 12:30; looked very full afterwards |
+“Sally ate the fly. She looks so full now. Caught the fly 10.55am finished it at 12.30pm” |
+20 Nov |
+13:00 |
+Male “Ron” |
+A small flying insect put in with him; he appeared interested |
+“Caught a small flying insect put it in with Ron, he seems interested 1.00pm” |
+20 Nov |
+14:40 |
+Male “Ron” |
+Eating a small jumping spider |
+“2.40pm Ron is eating the small spood.” |
+Table S5. A format for future entries: one line per event, with the date in full and the time on the 24-hour clock; where the animal was and what it did; any prey offered, and when it was taken and finished; the enclosure temperature and humidity (now available from the logger); and the name of any photograph or video. Visits on which nothing happened are worth a line too, because they measure effort.
+Date |
+Time |
+Animal |
+Where |
+Temp. / RH |
+Event |
+Prey |
+Media |
+9 Nov 2026 |
+16:30–18:00 |
+Female C |
+Enclosure 1, corner |
+? |
+Feeding |
+Fruit fly: taken 16:30, finished ~18:00 |
+— |
+10 Nov 2026 |
+17:15–17:45 |
+Female C |
+Enclosure 2, under log, on paper towel |
+? |
+Backing abdomen into paper towel (pre-laying) |
+None |
+— |
+20 Nov 2026 |
+10:55–12:30 |
+Female C |
+Enclosure 2 |
+|
+Feeding |
+Fly: caught 10:55, finished 12:30 |
+— |
+S6. Records by other observers
+Cytaea), 262902050 (not Gelotia) and 337161609 (Helpis). Also screened, and not judged to be Gelotia: 32 Australian observations identified only to Spartaeinae or a tribe, 83 of Portia fimbriata within 150 km of Cairns and 348 identified only to Salticidae within 80 km of Cairns (other than those listed).
+Table S6. Gelotia in other observers’ iNaturalist records.
+Date |
+Observer |
+Locality |
+What the photographs show |
+iNaturalist no. |
+27 Jun 2019 |
+davidgwhite |
+Wonga, near Mossman |
+Female on bark |
+61653659 |
+29 Jan 2021 |
+tjeales |
+Brinsmead, about 110 m from S1 |
+Female with pale, fluffy palps on lichen bark |
+68754946 |
+25 Jan 2024 |
+rattyexplores |
+Innisfail–Babinda district |
+Female on tree bark; noted by the observer as the same spider on this tree |
+197532804 |
+29 Jan 2024 |
+rattyexplores |
+Same |
+Female on silk, with prey |
+197902539 |
+17 Feb 2024 |
+rattyexplores |
+Same |
+Female on a silk sheet on bark |
+199623419 |
+21 Feb 2024 |
+rattyexplores |
+Same |
+Female, gravid (“gotten fat”) |
+199976620 |
+24 Feb 2024 |
+sssuzie |
+Bartle Frere |
+Female on lichen bark |
+200249121 |
+22 Mar 2024 |
+rattyexplores |
+Innisfail |
+Likened by the observer to the spider on their poinciana tree |
+203445621 |
+7 Oct 2024 |
+caiussaurus |
+Kuranda |
+Pale individual with banded legs, female or juvenile |
+250150472 |
+9 Dec 2024 |
+holocene_matt |
+Kuranda |
+Female feeding on bark |
+254604515 |
+24 Feb 2025 |
+rattyexplores |
+Innisfail–Babinda district |
+Grey female in a bark crevice |
+262902073 |
+11 Sep 2025 |
+rattyexplores |
+|
+Small, pale young adult female |
+313032682 |
+4 Feb 2026 |
+rattyexplores |
+Cairns |
+Pale individual on moss |
+337392392 |
+S7. Development of female M’s clutch
+Table S7. Stages scored in the photographs.
+Code |
+Stage |
+What to look for |
+Y |
+Yolk only |
+Eggs uniform, pale cream to yellow, with no internal structure |
+B |
+Germ band; segments |
+A paler band or cap; faint stripes running across the egg |
+L |
+Limb buds |
+Paired bumps along the band, later short limbs |
+P |
+Eye pigment |
+A red, later dark, spot at one pole of the egg |
+D |
+Embryo fills the egg |
+The outline of a spider inside the membrane, legs folded beneath the body |
+H |
+Hatched from the egg membrane |
+Membrane split and slack; a smooth, pale young spider without setae, unable to walk |
+S |
+Setae and colour |
+The young darken; setae and leg bands appear |
+M |
+First moult in the clutch |
+Shed skins among the young, which are now active, with a dark abdomen and white band |
+X |
+Emerged |
+Spiderlings leave the clutch |
+Table S7b. Female M’s clutch, day by day (provisional scores, from one or two photographs per session; to be checked against the full series).
+Day |
+Date |
+Sessions (photographs) |
+Most advanced stage seen |
+Notes |
+0 |
+24 Nov |
+— |
+— |
+Laid; not photographed (taken for planthopper eggs) |
+3 |
+27 Nov |
+00:55–01:00 (34); 17:33 (13) |
+Y |
+Round, yellowish, uniform |
+5 |
+29 Nov |
+14:26–14:44 (40) |
+Y |
+Nearly spherical, pale, translucent |
+7 |
+1 Dec |
+07:04–07:12 (22) |
+|
+Internal structure in many eggs when backlit |
+8 |
+2 Dec |
+09:31–09:37 (67); 11:14 (1); 11:21 (15) |
+|
+A few eggs creased; female beside the clutch |
+9 |
+3 Dec |
+06:37–06:48 (57); 17:25–17:38 (44) |
+H |
+First postembryos in the evening; phone photographs show legs, no setae |
+10 |
+4 Dec |
+05:43–05:49 (7) |
+H |
+Cream eggs and grey postembryos |
+11 |
+5 Dec |
+12:07–12:13 (70) |
+H |
+Legs clearly segmented; a few yellow, creased eggs |
+12 |
+6 Dec |
+10:48 (3); 15:48–15:51 (20); 22:13–22:20 (50) |
+H |
+Female sitting on the young; in the evening, translucent structures among the young |
+13 |
+7 Dec |
+23:49–23:51 (19) |
+S |
+Young dark, abdomens setose, legs translucent and banded; seen through the wall with the microscope lens |
+14 |
+8 Dec |
+00:12 (video, 29 s) |
+S |
+Young dark and densely setose, legs long, translucent and banded at the joints, moving under the sitting female; no shed skins identified (Fig. 14K; Video S9) |
+? |
+? |
+? |
+|
+|
+S8. Time-lapse video
+S9. Indoor temperature and humidity
+data/indoor_logger_2026-11-27_to_2026-12-06.csv.
+Table S9. Indoor logger, daily summary.
+Date |
+Readings |
+T min (°C) |
+T mean (°C) |
+T max (°C) |
+RH min (%) |
+RH mean (%) |
+RH max (%) |
+2026-11-27 |
+11 |
+27.1 |
+27.8 |
+29.1 |
+70 |
+76 |
+80 |
+2026-11-28 |
+96 |
+25.4 |
+27.6 |
+30.6 |
+68 |
+80 |
+91 |
+2026-11-29 |
+96 |
+24.1 |
+27.8 |
+32.5 |
+60 |
+78 |
+89 |
+2026-11-30 |
+96 |
+24.0 |
+27.6 |
+33.0 |
+53 |
+77 |
+91 |
+2026-12-01 |
+96 |
+25.3 |
+29.0 |
+33.2 |
+57 |
+73 |
+84 |
+2026-12-02 |
+96 |
+25.4 |
+27.7 |
+31.7 |
+60 |
+78 |
+89 |
+2026-12-03 |
+96 |
+25.6 |
+28.2 |
+32.2 |
+57 |
+73 |
+85 |
+2026-12-04 |
+96 |
+24.7 |
+28.8 |
+33.2 |
+54 |
+70 |
+88 |
+2026-12-05 |
+96 |
+25.2 |
+27.9 |
+32.5 |
+60 |
+79 |
+89 |
+2026-12-06 |
+51 |
+25.2 |
+27.7 |
+31.8 |
+62 |
+80 |
+89 |
+S10. Supplementary videos
+Video S1. Palp movement of a walking female, Site 1, 17 November 2026, 17:38. 4.2 s of a 4K, 60-fps clip, stabilised on the carapace and slowed to half speed (Fig. 5C, D).
+Video S2. Male H with palps raised, then walking off with one palp still up, his enclosure, October 2026 (clip 875, first 14 s; Fig. 7A–B, I).
+Video S3. Male H holding a first leg vertical, then both palps raised after a cut (clip 881; Fig. 7C, H, I).
+Video S4. A female, not J, feeding on a Jacksonoides queenslandicus, tree 2 of Site 1, 29 November 2026, 13:22 (12 s from 20 s into the clip; Fig. 6C, D).
+Video S5. A female feeding on a subadult male J. queenslandicus, tree 2 of Site 1, 2 December 2026, 15:26 (first 12 s; Fig. 6E).
+Video S6. Female A at her nest site raising both first legs in a V, 25 December 2025, 17:14 (first 14 s of 22 s).
+Video S7. Female C raising her first legs, probably 30 October 2026, with male S in her enclosure; an edited clip of several scenes (clip 949).
+Video S8. A female standing over her egg sac at night on lichen, tree 1 of Site 1, 30 December 2025 (CapCut edit exported 23:36).
+Video S9. Female M’s young on day 14, 8 December 2026, 00:12, filmed through the acrylic wall while she sits on them: dark, setose and moving (12 s from 14 s into the clip; Fig. 14K).
+S11. Telling females D and E apart
+Figure S2. The eye region of the female in female D’s hollow (A–D) and of female E (E–F), Site 1, tree 1, 2026. A, female D on her first nest, 30 October, 18:30, front view; B, the female in the hollow, 14 November, 17:59, front view (Fig. 10F); C, the female on the sheet of nest X, 15 December, 18:59, front view; D, the female on nest X from above, 29 November, 13:35; E, female E at her site, 18 November, 17:59, enormously gravid, front view from above; F, female E guarding her eggs, 24 November, 18:25, front view. Cropped from camera photographs and rotated so that the anterior median eyes are at the bottom; not to the same scale.
+Author queries
+To be resolved and removed before submission. Each query is numbered as it appears in the text (superscript Q-numbers); the context is the text just before the marker.
+Front matter
+Q1 Front matter …Brendan Watts1and co-author(s), if a taxonomist joins
+Q2 Front matter …1 Cairns, Queensland, Australiaaffiliation, if any
+Q3 Front matter …1 Cairns, Queensland, Australia (affiliation, if any) · Correspondence:email address
+Q4 Abstract …s, a captive-animal notebook, a temperature logger, about 1,290 dated photographs and focus stacks, and videosnumber of videos, recounted
+Q5 Abstract …ail–Babinda district, and museum specimens catalogued as Mintonia extend it from Cape Tribulation to Paluma.One sentence on the palp and epigyne results and the species’ identity.
+Q6 Abstract …tity.) To my knowledge these are the first records of courtship, mating, egg care and development in the genusconfirm after a full literature search
+Introduction and methods
+Q7 Introduction …piders build no prey-catching webs, but most build silk nests, in which they shelter, moult and lay their eggscite a general source on salticid nests
+Q8 Introduction …he eggs, what she does when a clutch is taken, and whether good sites are used again are known for few speciescite
+Q9 Introduction …e reuse of good sites from one season to the next. It also follows one clutch, indoors, day by day from layingto emergence
+Q10 Study area …Most observations were made on a single tree, site S1, on which female A livedtree species, trunk diameter, height of nests above the ground, shade and exposure
+Q11 Study area … which female A lived (tree species, trunk diameter, height of nests above the ground, shade and exposure), inhabitat: lowland rainforest, rainforest edge or suburban remnant
+Q12 Study area …st, rainforest edge or suburban remnant) near Cairns, in the Wet Tropics bioregion of north-eastern Queenslandlocality; coordinates to 0.01°, or withheld
+Q13 Study area …years, and two other trees nearby, each with two or three sites; the one 3 m from tree 1 is called tree 2 herename and distance of the third tree; is it the S1b tree?
+Q14 Study area …s taken on is judged from its content and from the notes. A further nest site, S1b, lay about 55 m to the easta separate tree?
+Q15 Study area …ix other localities: S3, about 3.8 km east of S1, where female B was photographed on the day she was collectedconfirm the collection site and substrate
+Q16 Study area …rth-west; R1, at Redlynch, about 5.6 km south-west, where a female was guarding fresh eggs on 22 November 2026confirm the position: taken from the iNaturalist record
+Q17 Study area … 6.7 km east-south-east; and a site about 4.3 km east-south-east of S1, where a male was filmed in August 2024substrate and habitat at each
+Q18 Animals …ult females do not moult again, such a mark should last for life unless it is a smudge that can be groomed offcheck the 25–26 Nov stacks at full size: bare cuticle or debris?
+Q19 Animals …angle and flash differ between the photographs; the identifications that rest on it are judgements, not proofsMy judgement: about 80% that the gravid female in D’s hollow on 11–20 November was not female E (the main doubt is whether the pale centre of E’s eye region in her photographs is hair or flash glare), and about 75% that she was D (the main doubt is that a V is shared by other females, so a third female could have used the hollow). Do you accept the identification?
+Q20 Animals …Female A … Jan 2026. Probably the female photographed on the tree on 14 Jul 2025same spot?
+Q21 Animals …Female B … ild; collected gravid 14 Nov 2024 and photographed that day at site S3collection site
+Q22 Animals …Autumn 2026 females … noides* (excluded). A second female under a silk canopy on nearby barkGelotia?
+Q23 Animals …Female D … 0 Oct; the next day her nest had been bitten open, probably by a geckoseen?
+Q24 Animals …Female G … m as the camera approached, without displaying. Photographed 24–25 Novlater visits?
+Q25 Animals …Female K … / Female K / — / F / Wild; Site 1which tree, and height
+Q26 Animals …Nest Y … / Nest Y / — / F / Wild; Site 1, tree 2, low: female J’s hollowheight
+Q27 Animals …Female R … / Female R / — / F / Wild; site R1, about 5.6 km SW of S1confirm
+Q28 Animals …Female C … orning she was on a silk sheet in a hollow of the log in her enclosureconfirm that this is where the eggs are
+Q29 Animals …Male H … / Male H / “Harry” / M /origin and date
+Q30 Animals …Male H … / Male H / “Harry” / M / (origin and date) /date
+Q31 Animals …Male S … / Male S / “Steve” / M /origin and date
+Q32 Animals …Male “Ron” … / Male “Ron” / “Ron” / M /origin and date; the same as male S?
+Q33 Animals …Wild males … t 2026 / Not marked; carapace colour suggests at least two in Dec 2024or lighting
+Q34 Animals …A further male was recorded on 21 June 2026where
+Q35 Observations …Female A’s tree was visited opportunistically from November 2024first visit
+Q36 Observations …m November 2024 (first visit), with photographs taken on 44 days between 19 December 2024 and 24 November 2026update the count to the data freeze; typical frequency of visits without photographs
+Q37 Observations …ntact sheets of 24 evenly spaced frames, then, where behaviour was seen, as sequences of frames 0.2–1 s apart.Videos added to Drive after 7 December 2026 and larger than 10 MB (listed in Supplementary S3) are not yet examined.
+Q38 Captive animals …Female B was kept indoors incontainer type and size
+Q39 Captive animals …; temperature was not recorded. In 2026, female C, female M and the males were kept in clear-walled enclosuresmaterial of each — female M’s is acrylic; dimensions, ventilation, light, misting
+Q40 Captive animals …dimensions, ventilation, light, misting) furnished with bark and plastic ornaments, and were offered live preytypes and schedule
+Q41 Captive animals … offered live prey (types and schedule). From 5 November female C’s enclosure stood in an air-conditioned roomset temperature
+Q42 Captive animals …temperature); on 10 November she was moved to a new enclosure containing a potted plant, a log and paper toweldimensions
+Q43 Captive animals …ting of male H on 28 October; by my account male H was killed the day after mating, so 26 October is used hereconfirm
+Q44 Captive animals …m day 3 (27 November) they were photographed one or more times a day, mostly through a clip-on microscope lensmodel and magnification
+Q45 Captive animals …Temperature and humidity. From 27 November 2026 a loggermodel
+Q46 Captive animals …r clutch, which was attached just below the roof, recorded air temperature and relative humidity every 15 min.A second logger at Site 1, from DATE, if one is deployed.
+Q47 Records by other observers …Cairns (348). Every photograph was screened; observations accepted as Gelotia are listed in Supplementary S6ask each observer’s permission to cite their records
+Q48 Imaging …en on an iPhone XR. Microscope and macro images were focus-stacked with my own stacking software (spood-stack)confirm; describe the method in a sentence
+Q49 Imaging …, which were cropped out. Frames taken from video are identified as such in the legends; they are uncalibratedadd scale bars
+Q50 Definitions …(see Taxonomy); palp colour alone proved unreliable. The sex of every specimen is confirmed from its genitaliafor vouchers
+Q51 Microscopy …A left and a right male pedipalp, probably the pair from one malewhich male: male H’s remains?
+Q52 Microscopy …pedipalp, probably the pair from one male (which male: male H’s remains?), were removed and photographed undermicroscope, objective, camera
+Q53 Microscopy …ale (which male: male H’s remains?), were removed and photographed under (microscope, objective, camera) inmedium
+Q54 Microscopy …tive, camera) in (medium), first uncleared (2–3 November 2026) and then, for the right palp, after clearing inagent, concentration, time
+Q55 Microscopy … (Patoleta & Żabka 2020). Right palps are shown mirrored, to match the left, and this is stated in the legend.Female genitalia: method, if and when a female specimen becomes available.
+Q56 Microscopy …. (Female genitalia: method, if and when a female specimen becomes available.) Measurements are in millimetresmethod
+Q57 Deposition, data and permits …Voucher specimens will be deposited in the Queensland Museum, Brisbaneregistration numbers
+Q58 Deposition, data and permits … in the Queensland Museum, Brisbane (registration numbers). Original photographs and video will be archived atrepository and DOI
+Q59 Deposition, data and permits …d at (repository and DOI), with the media catalogue (Supplementary S3) and the logger data (Supplementary S9).Permit statement: whether any animal came from a protected area, and permit numbers if so.
+Taxonomy
+Q60 Taxonomy …showing the pale, setose pedipalps and white clypeal band; D, adult male, frontal view, 25 October 2026, 16:08identity: male H before capture, male S, or another?
+Q61 Taxonomy … (identity: male H before capture, male S, or another?), showing the dark palpal bulbs set off by white setae.Scale bars.
+Q62 Taxonomy …Material examined.Each specimen: sex, locality, date, collector, repository and registration number. Include the two prepared male palps.
+Q63 Taxonomy …Comparative material. Descriptions and figures of G. robusta in Wanless (1984: 174figures
+Q64 Taxonomy …l.** Descriptions and figures of G. robusta in Wanless (1984: 174 (figures)) and Patoleta & Żabka (2020: 281figures
+Q65 Taxonomy …March 1976, N. C. Coleman, determined by M. Żabka in 1987), the only Kuranda “Mintonia” in the museum’s dataconfirm with the museum; request a loan or images
+Q66 Taxonomy …2150 (Cape Tribulation, female, 26 November 2015) (Atlas of Living Australia and GBIF, accessed November 2026)examine or request images; sex of the Paluma specimens
+Q67 Taxonomy …inger-like, with a blunt tip, arising from the distal margin of the tibia and directed distally along the bulbbent laterally at the tip? A retrolateral view settles this
+Q68 Taxonomy …ulb (bent laterally at the tip? A retrolateral view settles this); a possible smaller ventral tibial apophysisconfirm
+Q69 Taxonomy …ty; after clearing, the sperm duct is visible as a coiled loop near its retrolateral margin (Fig. 3C). Embolusposition, origin and shape
+Q70 Taxonomy …3C). Embolus (position, origin and shape). Cymbium oval, densely clothed dorsally in long pale setae (Fig. 3E)dorsal cymbial outgrowth present?
+Q71 Taxonomy …Identification.Compare the palp with G. robusta (Wanless 1984; Patoleta &amp; Żabka 2020). In G. robusta the retrolateral tibial apophysis is laterally bent rather than pointed, forked or hooked; the ventral tibial apophysis and the dorsal cymbial outgrowth are small; and the tegulum is rather round (Patoleta &amp; Żabka 2020). The rounded tegulum seen here fits; the shape of the apophysis tip and the dorsal outgrowth need a retrolateral and a clean dorsal view. Compare the epigyne and the course of the fertilisation ducts with G. robusta (lateral) and the Kuranda “Mintonia” sp. (posterior) (Patoleta &amp; Żabka 2020). State which the Cairns animals match.
+Q72 Taxonomy …Male.Body length; carapace; eyes; chelicerae; pedipalps (Fig. 3); legs; abdomen.
+Q73 Taxonomy …Female.As for the male; epigyne and vulva (Fig. 2).
+Q74 Taxonomy …pers to a point and in some females bears white chevrons, small tufts and, in some lights, an iridescent sheenthe 4 Nov 2026 female from central Cairns; add a figure?
+Q75 Taxonomy …s and a mottled abdomen (Fig. 1B, D); one male’s carapace showed a green metallic sheen in sunlight (Fig. 19F)confirm
+Q76 Taxonomy …egan (Supplementary S6). An adult male photographed on Daintree beach was posted to Reddit by another observerdate; permission
+Q77 Taxonomy …nd the range further, north to Cape Tribulation (2015) and south to Paluma (1999), in the southern Wet Tropicsand Iron Range, from the Lucid key to Australian salticid genera: verify
+Q78 Taxonomy …rson 2017). Kuranda, the locality of the “Mintonia” sp. of Davies & Żabka (1989), is about 25 km from Cairnsdistance from female A’s tree
+Q79 Taxonomy …about 25 km from Cairns (distance from female A’s tree), which makes that species the first candidate to test.Identity decision and its basis.
+Q80 Taxonomy …Figure 2. Female genitalia of Gelotia sp.Specimen, scale bars, abbreviations.
+Q81 Taxonomy …egulum is translucent and the coiled sperm duct visible; D, lateral view, with the tibial apophysis in profilewhich palp; retrolateral?
+Q82 Taxonomy …e patella, not a structure; E, dorsal view of the cymbium and its setae, with the tibial apophysis at the basewhich palp
+Q83 Taxonomy … with scale bars (N2); two further stacks of the bulb in ventral view, made on 3 November, are in the archive.Specimens; abbreviations for labelled structures.
+Natural history 1–4
+Q84 1. Where they live …lt female on lichen on the trunk in mid-afternoon on 14 July 2025, is the only dry-season record from the treewas this female A, at her spot?
+Q85 1. Where they live …1 km of S1, and at six other localities up to 7.7 km from it, two of them in central Cairns (Supplementary S1)habitat at each
+Q86 1. Where they live …ents; and in July 2026 a female in a cobweb among moss at L5. The photographs do not show who built these webswere the builders present? did the Gelotia add silk of its own?
+Q87 1. Where they live …unk, among them an orange theridiid-like spider with a rolled-leaf retreat, photographed on Christmas Day 2024identify
+Q88 2. Movement and jumping …ht: female A was photographed walking on the bark between 21:33 and 21:50 on 8 December 2025, under torchlightwas she moving before the light came on?
+Q89 3. Prey …ae throughout the clip, its face to the camera; as far as can be seen she holds it by the back of the carapacecan you confirm where she is gripping it? the frames are soft at that point
+Q90 3. Prey …are the first photographs of spider prey in this study. My notes also record female A feeding on other spidersprey identities; were they web-builders?
+Q91 3. Prey … orb-weavers among the prey, and they record web-plucking at other spiders’ webs without naming the individualdescribe the approach, the plucking, the resident’s response and the outcome, if any video exists
+Q92 3. Prey …d the outcome, if any video exists). Insects are also taken: the same notes list freshly hatched small cicadasphotographs?
+Q93 3. Prey …a female on S1 was feeding on a large fly with banded wings, possibly a signal fly (Platystomatidae) (Fig. 6B)identify the prey from the photographs
+Q94 3. Prey …ross them in the first clip, and by the second the prey was reduced to a crumpled mass at their tips (Fig. 6G)any idea what she was eating that morning?
+Q95 3. Prey …wn prey about as long as her own body, hanging below her chelicerae, among long lines of cobweb silk (Fig. 6H)what was the prey? it looks like a moth with its wings folded; which female, and which tree?
+Q96 3. Prey …ection 4); female M ate a leafhopper whole on the evening of 10 November and was fed a housefly on 11 Novemberand a large fly before that?
+Q97 3. Prey …k distinguishes two ways of feeding: a fly was “sucked out”, whereas a small spider was “chewed and swallowed”what remained of each?
+Q98 3. Prey …housefly took about two hours; a fruit fly that female C took at 16:30 on 9 November took about one and a halfhours?
+Q99 3. Prey …sect was put in with male “Ron”, who “seems interested” at 13:00, and at 14:40 “Ron is eating the small spood”was the prey the insect or a small jumping spider?
+Q100 3. Prey …/ Spidersspecies; web-building?
+Q101 3. Prey …Spiders (species; web-building?) … / Spiders (species; web-building?) / Female A /dates
+Q102 3. Prey …/ Freshly hatched cicadas (Cicadidae)identity
+Q103 3. Prey …Leafhoppers and sharpshooters (Cicadellidae: Cicadellinae) … oppers and sharpshooters (Cicadellidae: Cicadellinae) / Not recorded /dates
+Q104 3. Prey …/ Small pale insectidentity
+Q105 3. Prey …/ Large leafhopper or cicadawhich?
+Q106 3. Prey …/ Large preyidentity
+Q107 3. Prey …/ Fly (Diptera)identity
+Q108 3. Prey …/ Fly (Diptera), red-eyedidentity; the same fly as female C’s?
+Q109 3. Prey …/ Small spideridentity
+Q110 3. Prey …Small spider (identity) … / Small spider (identity) / Female C / Late Oct 2026date uncertain; notebook 26 Oct
+Q111 3. Prey …Conspecific adult male (male H) … / Conspecific adult male (male H) / Female C / 26 Oct 2026confirm
+Q112 3. Prey …Housefly (Muscidae) … / Housefly (Muscidae) / Female Cor M?
+Q113 3. Prey …Fruit fly (Drosophilidae) … fly (Drosophilidae) / Female C / 9 Nov 2026, 16:30 / Captive; about 1½h
+Q114 3. Prey …Housefly (Muscidae), offered … Housefly (Muscidae), offered / Female M / 11 Nov 2026, 20:30 / Captiveeaten?
+Q115 3. Prey …/ “Small spood” (small jumping spider?) or small flying insectwhich?
+Q116 4. Males, courtship and mating …d out. The clips were filmed in his enclosure, on or before 26 October. Female C is not in frame in 875 or 881was she in the enclosure?
+Q117 4. Males, courtship and mating …ching a female. Salticids respond to their own mirror image, and he may have been displaying to his reflectionwas female C in view?
+Q118 4. Males, courtship and mating …the 2024–25 wet season using their first legs and pedipalps as signals (Fig. 7D–F). On 19 December 2024 a malesex not visible in the clip; probably the male photographed that afternoon
+Q119 4. Males, courtship and mating … (4K, 60 frames per second) on mossy bark beside a crevice under a dead twig, a different spot from the hollowhow far was he from the hollow, and could she have seen him?
+Q120 4. Males, courtship and mating …26 female A was seen waving her pale pedipalps towards a dark-palped male on her tree, apparently in courtshipduration; the male’s response; video
+Q121 4. Males, courtship and mating …026, with male S in her enclosure, female C raised her first legs (Video S7; an edited clip of several scenes)context and the male’s position; clip 949
+Q122 4. Males, courtship and mating … on the silk of her nest, female A held both first legs up in a V for about 22 s while I filmed her (Video S6)was anything approaching? a reply to the camera?
+Q123 4. Males, courtship and mating …Female flutter (threat) … an approaching male of another species / Female D, 24 Nov 2026 / ? / —which appendages
+Q124 4. Males, courtship and mating …Copulation … / Copulation / Male above the female while she fed (notebook)number of insertions; which palp
+Q125 4. Males, courtship and mating …Mating while the female fed. On 25 October 2026time, from the photographs’ capture times
+Q126 4. Males, courtship and mating …ly large fly. By my account, male H mounted her and mated while she fed, and she did not stop feeding (Fig. 8)duration of copulation; number of palp insertions; which spider approached
+Q127 4. Males, courtship and mating …Sexual cannibalism. The next day, 26 Octoberconfirm
+Q128 4. Males, courtship and mating …Sexual cannibalism. The next day, 26 October (confirm), female C killed and ate male Htime of day; whether the attack was seen; what remained of him
+Q129 4. Males, courtship and mating …A male at an abandoned sac. Male “Ron”origin; the same as male S?
+Q130 4. Males, courtship and mating …19 November and tore it open; by 17:54 it was a loose tangle of silk on the log, with no eggs in it (Fig. 12D)had he eaten anything from it? was her new clutch, laid three nights earlier, within his reach? did he court or mate with her afterwards?
+Q131 4. Males, courtship and mating …roy clutches that are not their own, so that the female lays again and mates with them (Schneider & Lubin 1996verify
+Q132 4. Males, courtship and mating …y)); a single observation cannot say whether this male was after eggs to eat, a clutch to destroy, or neither.Videos IMG_1739–1741, uploaded on 29–30 November and linked to this event in earlier drafts: their recording dates are to be read from the video metadata, and their content checked.
+Natural history 5–7
+Q133 5. The nest site …he pattern is clearest in female A. Her spot on S1 held her egg sac in November 2024 and again in January 2025describe the spot: height, aspect, size of the hollow
+Q134 5. The nest site …d spot (my note, posted 8 December; the juvenile is photographed beside a silk patch on 9 December; section 8)the note calls it one of her babies from last year: an inference; is this the hollow of Fig. 10E–G?
+Q135 5. The nest site …ow at dusk on 30 October (Fig. 11D). By midday the next day her nest had been bitten open, probably by a geckoseen, or inferred from the damage?
+Q136 5. The nest site …e region matches D’s and not that of female E, the only other female then known on the tree (Methods; Fig. S2)Earlier drafts gave Fig. 10E–G to female E. You confirmed on 19 December that the hollow is D’s; this draft now gives the female to D as well. Confirm, or tell me if you remember seeing both females on any of these evenings.
+Q137 5. The nest site …male J was in a small hollow low on the trunk, without eggs; she is notably orange and looks unlike the othersGelotia? newly moulted? photographs
+Q138 5. The nest site …ale, here female K, in a shallow cavity in the trunk beneath a projecting, moss-covered knob of bark at Site 1which tree, and height
+Q139 5. The nest site …her now carried a dense white mass of silk, the part of the nest that, by my reading, holds the eggs (Fig. 9B)eggs seen? when laid?
+Q140 5. The nest site …her female sat on a thin sheet of silk about a body length below a separate tuft of dense white silk (Fig. 9C)a nest? what is in the tuft?
+Q141 5. The nest site …bruary 2024 a female was photographed several times on the same tree, apparently a poinciana (Delonix regia)confirm
+Q142 5. The nest site … sheet on the bark, once with prey, and later, in the observer’s words, having “gotten fat” (Supplementary S6)permission to cite
+Q143 5. The nest site … November 2026 female D was moving about near her nest site when an adult male Jacksonoides came towards heralong the trunk?
+Q144 5. The nest site …Jacksonoides came towards her (along the trunk?); he was photographed at 18:25. When he was about 60 cm awayestimated?
+Q145 5. The nest site …about 60 cm away (estimated?) she turned to face him and held still, then performed a rapid fluttering displaywhich appendages: first legs, palps or both; for how long?
+Q146 5. The nest site … found her; as the camera came close she did not display but went straight back to her position over the eggs.Was either filmed? File names.
+Q147 6. Laying and the egg sac …h a translucent wall, covered by a sheet of fluffy, crimped white silk on which the female sits (Figs 11, 21B)sac diameter
+Q148 6. Laying and the egg sac …0.6 km from S1 in January 2025 (Supplementary S1). Broods numbered about 40 (female A, 2024) and 44 (female B)count female M’s young from the day-12 photographs, and the unhatched eggs
+Q149 6. Laying and the egg sac … and the unhatched eggs). The eggs are nearly spherical, pale cream to yellowish, and translucent (Fig. 14A–B)diameter in mm, from a photograph with a scale
+Q150 6. Laying and the egg sac …ded at the time as the base layer of a sac without eggs, and the next evening she was sitting on it (Fig. 12B)under the log?
+Q151 6. Laying and the egg sac …er clutch. At 08:43 the next morning she was sitting on a fluffy white sheet in a hollow of the log (Fig. 12C)is this where the eggs are? count, if they can be seen
+Q152 6. Laying and the egg sac …BFemale C on her empty first sac, 12 Nov 2026, 18:56 = Fig. 11Fmove here in the final layout
+Q153 6. Laying and the egg sac … November, 17:54, the first sac after male “Ron” tore it open: a loose tangle of silk on the log, with no eggsconfirm that this is the first sac
+Q154 7. Guarding …vember until 8 December, 19 days, then moved off it; she was off the sac for the last 17 days before emergencedid she stay beside it?
+Q155 7. Guarding …was gone from an intact nest, and she was not seen again at any of the next three visits (Fig. 21; section 9).Was she found anywhere else on the tree? Any sign of a predator?
+Q156 7. Guarding …that a female first sits directly on the sac and then spends more and more time off it, though always close bywhich clutches is this based on?
+Natural history 8–10
+Q157 8. Development and emergence … the sac (Table 4; Fig. 13). These are the only clutches so far followed from laying, or near it, to emergenceadd female M’s, female C’s and any wild clutch of 2026–27
+Q158 8. Development and emergence …A, 1 (wild) … Nov / Guarding when found; on the nest at emergence / — / 25 Dec 2024,time
+Q159 8. Development and emergence …A, 5 (wild) … / A, 5 (wild) / About 9–10 Dec 2025, a day or so after a large mealmy recollection; not photographed
+Q160 8. Development and emergence …A, 5 (wild) … ge meal (my recollection; not photographed) / ? / — / — / — / — / Lostinferred from my count
+Q161 8. Development and emergence …A, 6 (wild) … 2025 (“third attempt”); slim on silk 29 Dec / On the sac at Christmasphotographed 25 Dec, 17:12: on the sac?
+Q162 8. Development and emergence …A, 6 (wild) … photographed 25 Dec, 17:12: on the sac?) / — / Not seen / — / — / Lostinferred: absent again by early Jan
+Q163 8. Development and emergence …A, 7 (wild) … / A, 7 (wild) /Between 29 Dec 2025 and 9 Jan 2026, by my count
+Q164 8. Development and emergence …E, 1 (wild, tree 1) … r at least a week gravid at the site / 24–26 Nov; absent from 29 Nov /in the vial?
+Q165 8. Development and emergence …E, 1 (wild, tree 1) … n tree ants, 2 Dec; eggs moved to a glass vial in female M’s enclosurefate
+Q166 8. Development and emergence …R (wild, Redlynch) … lynch) / Freshly laid, 22 Nov 2026 / On guard 22 Nov / ? / ? / ? / ? /not checked since
+Q167 8. Development and emergence …Nest Y = female J (wild, tree 2, low) … / Nest Y = female J (wild, tree 2, low) / By 2 Dec 2026by 26 Nov?
+Q168 8. Development and emergence …M, 1 (indoors) … ; legs clear day 11; young dark, setose, legs banded, moving, day 14 /expected 30 Dec – 3 Jan
+Q169 8. Development and emergence …M, 1 (indoors) … setose, legs banded, moving, day 14 / (expected 30 Dec – 3 Jan) / ? /count
+Q170 8. Development and emergence …K, 1 (wild, under a bark knob) … c 2026 (dense white silk on the underside of the knob; not seen 8 Dec)eggs seen?
+Q171 8. Development and emergence …C, 1 (indoors) … of 26 Nov 2026 / On a sheet in a hollow of the log, 27 Nov 08:43 / ? /expected 1–5 Jan
+Q172 8. Development and emergence … many showed internal structure when backlit (Fig. 14C). On day 8 a few eggs were creased or folded (Fig. 14D)the membrane loosening before hatching? check the 2 December series at full resolution
+Q173 8. Development and emergence … that evening show pale young with legs, no setae and no pigment, among intact eggs and a few collapsed shellsadd one of the 3 December phone photographs, 1000292009–1000292093, to Fig. 14 (N6)
+Q174 8. Development and emergence …ow and creased, apparently not developing (Fig. 14G); on day 12 the mother was sitting on them (Figs 14H, 15).Continue: setae and pigment (stage S), the first moult in the clutch (M), emergence (X); count the young and the eggs that failed.
+Q175 8. Development and emergence … is stage S of Table S7, and probably M, the first moult, though no shed skins could be picked out in the clipcheck the 6 December evening photographs: are the “translucent structures” the shed postembryo skins?
+Q176 8. Development and emergence …f female M’s enclosure, about 5 mm from her clutch, so these readings are close to the clutch’s own conditionslogger model and accuracy
+Q177 8. Development and emergence …g from the egg, and the young then stayed in the nest through two moults before leaving (Abhijith & Hill 2025)check temperatures and stage definitions in that paper before comparing
+Q178 8. Development and emergence … for hers, was laid by a planthopper given to her as prey, on 18 November, and hatched into planthopper nymphsdate
+Q179 8. Development and emergence …nd opisthosoma distinct (Video S9). I, J and L, to come. Scratches on the acrylic show as fine diagonal lines.Scale bars; one fixed framing for the final plate.
+Q180 8. Development and emergence … were brought indoors. The abrupt steps on some mornings are probably the room being opened or air-conditionedconfirm
+Q181 8. Development and emergence …The Christmas emergence. On 25 December 2024 I found female A’s brood emerging and telephoned Monikasurname
+Q182 8. Development and emergence …, one on the tree and one indoors, although female A had laid an estimated two to four days earlier (Fig. 13).Time: my timeline says about 2 pm; notes I wrote in 2025 say 9 am and 10 am. Which is right?
+Q183 8. Development and emergence … Spiderlings of both 2024 broods performed the adults’ stop–start stalking walk before they had eaten anythingtime after emergence
+Q184 8. Development and emergence …merged; F, adult male, 8 May 2026. The arrows show the order of stages; the panels show different individuals.Add postembryo (Fig. 14G) as the first stage.
+Q185 8. Development and emergence …ay I recorded that she was not, and that the spiderlings were not Gelotia; they were probably Jacksonoidesconfirm from the photographs
+Q186 9. Loss and starting again …spot. The tree was busy that afternoon. Between 14:23 and 14:57 eleven clips were filmed there: gravid femalesfemale A, or female A and another?
+Q187 9. Loss and starting again …f a cobweb, an adult male with unusually pale, blonde palps (Fig. 18C), and an adult male signalling (Fig. 7F)the same male?
+Q188 9. Loss and starting again …to seven days after laying the clutch I had described as “a huge brood”. As I recall it, she had eaten a largeleafhopper or cicada?
+Q189 9. Loss and starting again …2 December, and after the loss I saw her take another large meal and lay a full clutch again a day or so laterdates; not photographed
+Q190 9. Loss and starting again …nsidering a mesh cover; a female was photographed on the bark among silk lines there at 17:12 on Christmas Dayfemale A on her nest? sac visible in the other four photographs?
+Q191 9. Loss and starting again …d pale, moving over silk lines at the site and then sitting on and beside a fluffy sheet of crimped white silkis this the sheet of her third clutch? the eggs are not visible
+Q192 9. Loss and starting again …e she was back on 9 January 2026, and on 13 January I noted her “lookin thiccc, hopefully can make attempt #5”what happened next?
+Q193 9. Loss and starting again …est site, with the silk remnant left after the first loss and the older juvenile that settled in her old spot.Add the 25 December 2025 photographs, now in the archive, as a filled symbol.
+Q194 9. Loss and starting again …Female D. On 31 October 2026, the day after she laid, female D’s nest was bitten open, probably by a geckoseen, or inferred; species
+Q195 9. Loss and starting again …ow, 25–30 days after the loss, and she sat on the new sheet on every visit to 3 December (nest X; Fig. 22A–C).You describe this hollow as “eaten by a gecko, rebuilt, eaten again”. Is the second loss the disappearance of the first clutch in early November, after she had repaired the nest, or was nest X eaten later? If nest X, when, and was the female on its sheet on 11 and 15 December (section 10) sitting on an empty nest?
+Q196 9. Loss and starting again …on 2 December, and the sheet was still whole (Fig. 21C); by my recollection she disappeared around 30 Novemberlast seen 26 November on the photographs; was she checked on 27 or 28 November?
+Q197 9. Loss and starting again …16:13 the sheet had been pulled open and eggs were exposed, some hanging loose in the silk below it (Fig. 21E)pale ovoid bodies: eggs or postembryos? check at full resolution; how many ants; were eggs carried off?
+Q198 9. Loss and starting again … female M’s enclosure; a small pad of silk and a few eggs stayed on the bark beside the fallen leaf (Fig. 21F)How many eggs went into the vial, and roughly how many stayed on the bark? Keep the vial for a final count (N5).
+Q199 9. Loss and starting again …ter: on 12 December young were lying together under the remaining silk at the nest site (Fig. 21H; section 10)In the wide view taken just before (12 December, 14:03) there is fresh-looking bare orange bark, as if a flake had come away, above a small tuft of silk. Is that where you scraped up the nest on 2 December, and is the tuft the one with the young?
+Q200 9. Loss and starting again …the sequence is clear: the nest stood unguarded for at least three days and possibly six before it was opened.Do green tree ants nest in or forage on these two trees? Cite a source on O. smaragdina as a predator of arthropods and of spider eggs, after a literature search.
+Q201 10. The year …ervers gives 79 days with a record of the species, from June 2019 to November 2026 (Fig. 23; Supplementary S6)recount at the data freeze, adding 14 July 2025 and the December 2026 days
+Q202 10. The year …eptember 2025, and both are of females or juveniles. My impression that September is the peak of male activitystated in earlier drafts
+Q203 10. The year …adult male. Effort was uneven across months and years, so the bars measure observation as much as the spiders.Redraw at the data freeze.
+Q204 10. The year …emale photographed on female A’s tree on 14 July 2025, shows that adults are active on the trunk in mid-wintergravid or not?
+Q205 10. The year …ading marks the wet season (approximately November to April). The April–May 2026 nest is excluded (section 8).Redraw at the data freeze: add July 2025 (adult female), December 2026, hatching from the egg membrane, and the ant attack.
+Q206 10. The year …captive females had laid. Four clutches, two wild and both indoors, were laid within nine days, 18–26 Novemberjudgment: a shared seasonal cue, or chance? Females kept indoors since 18 October and 4 November laid in the same week as females on the trees
+Q207 10. The year …d clutch on about 30 December – 7 January, female M’s on 30 December – 3 January and female C’s on 1–5 Januaryreplace with what happened
+Q208 10. The year …like female D’s rather than E’s patch, which, since the V is shared (Methods), does not identify her (Fig. S2)Where was the 12 December female (14:11–14:14): at E’s nest site with the young, at nest X, or elsewhere? If she was beside the young, she was probably not E, whose eye region lacks the V.
+Q209 10. The year …0 November and 2 December, and on 15 December a female sat on a fluffy sheet with the same tuft above her headwas the 15 December female (18:59) at nest X too?
+Q210 10. The year …on enlargement look more like planthopper nymphs (Hemiptera: Fulgoroidea) on a waxy secretion than spiderlingswhat were the white animals beside the female at 18:32 on 11 December, and the loose cluster of pale eggs photographed at 18:33?
+Q211 10. The year …female absent from an intact nest. Triangle, first postembryos seen. Diamonds, adult males on female A’s tree.Update to the end of the season.
+Q212 10. The year …cumented more than once; dashed, documented once. Durations are from Table 4; the 30 cm figure is my estimate.Redraw: add hatching from the egg membrane at about day 9, and abandonment as a route to loss.
+Discussion
+Q213 A life tied to a patch of bark …Jumping spiders commonly build silk nests in which they rest, moult and lay (Jackson 1979check what the paper says about oviposition and guarding
+Q214 A life tied to a patch of bark …ition and guarding)), but sustained attachment to one site across clutches and seasons is less often describedcite, after a literature search
+Q215 A life tied to a patch of bark … a predator “has had her number”, is a fair hypothesis: a predator that has found a nest once can return to itcite evidence that geckos or other nest predators revisit sites
+Q216 Losing clutches and starting again …tch of developing eggs when she laid the first, so that losing a clutch cost her those eggs but not the seasoncite work on successive egg batches in spiders
+Q217 Losing clutches and starting again …mply die with her eggs. But it does show that an unguarded nest on a trunk that ants patrol does not last longdo Oecophylla forage regularly on these two trees? cite
+Q218 Losing clutches and starting again …o shared her enclosure for a day or two from 29 October, or in the wild before she was collected on 18 Octoberwas she adult then?
+Q219 How males find sedentary females …de her nest with visual displays and a female inside her nest with vibratory signals on the silk (Jackson 1977verify
+Q220 How males find sedentary females …t in Portia but have not been described as the main element of a display in any spartaeine I have read aboutthe search was not exhaustive: check Jackson & Hallas 1986b and the display studies cited by Richman & Jackson 1992 before any claim of priority
+Q221 How males find sedentary females …le on her nest without harm (section 4). Clearing the laying site, feeding before laying, or both, remain openone observation
+Q222 Development and the timing of emergence … three weeks in the nest still to go, room for a second moult there, and the series will show whether it comescomplete when the series is done
+Q223 Development and the timing of emergence …rood, at about 28 °C, emerges in fewer than 36 days, temperature is the likely reason indoor clutches run fastand a logger on the trunk would give the wild comparison
+Q224 Conclusions … spider into a tall, angular one, must find these sedentary females; one was eaten by the female he had mated.Final sentence on identity once the microscopy is complete.
+Acknowledgements and references
+Q225 Acknowledgements …I thank Monikasurname
+Q226 Acknowledgements …I thank Monika (surname) for checking female B’s brood on Christmas Day 2024, and Angesurname
+Q227 Acknowledgements …od on Christmas Day 2024, and Ange (surname) for help with the captive animals, their notebook and photographsconfirm names and wording
+Q228 Acknowledgements …hs (confirm names and wording). I thank the iNaturalist observers whose records are listed in Supplementary S6names or usernames, with each observer’s permission
+Q229 Acknowledgements …(names or usernames, with each observer’s permission), and those who identified or commented on my own recordsconfirm names
+Q230 Acknowledgements …es, with each observer’s permission), and those who identified or commented on my own records (confirm names).Joseph Schubert, Barry Richardson, Robert Whyte and Ethan Yeoman discussed identification and future work: confirm names, their consent and wording.
+Q231 Acknowledgements …rt Whyte and Ethan Yeoman discussed identification and future work: confirm names, their consent and wording.)Reviewers; museum staff; co-author contributions.
+Q232 References …(2026). Occurrence records of Mintonia, Gelotia and Cyrba in Australia. Online at https://www.ala.org.auaccessed 16 November 2026; cite the records as listed in S6
+Q233 References …ia* and Gelotia, Australian National Insect Collection and Australian Museum. Online at https://www.gbif.orgaccessed 16 November 2026; give occurrence keys 5932048703, 5932144276, 5932042930, 5932075288 and 2446183901, or a GBIF download DOI
+Q234 References …ns of Gelotia, Spartaeinae and Salticidae in north-eastern Queensland. Online at https://www.inaturalist.orgaccessed 24 November 2026; list observation numbers in S6
+Q235 References …versatility in the jumping spider, Phidippus johnsoni (Araneae: Salticidae). Animal Behaviour 25: 953–957.Verify the citation and the claim it supports.
+Q236 References …ng spiders (Araneae: Salticidae). Version 2. Lucidcentral, online at https://apps.lucidcentral.org/salticidae/accessed DATE
+Q237 References …Whyte, R. & Anderson, G. (2017). A Field Guide to Spiders of Australia. CSIRO Publishing, Clayton Southcheck edition and the page for “Mintonia”
+Q238 References …er Catalog (2026). World Spider Catalog. Version 27. Natural History Museum Bern, online at http://wsc.nmbe.chaccessed DATE
+Q239 References …To add after a literature search: a general source on salticid nests; successive egg batches and sperm storage in spiders; Oecophylla smaragdina as a predator of arthropods and spider eggs; nest-predator return visits; a spider embryonic staging scheme.
+Supplementary material
+Q240 S1. Complete dated record …11 Aug 2024 … / 11 Aug 2024 / Unidentified / In a clear container indoorswhere found
+Q241 S1. Complete dated record …27 Aug 2024, 19:21 … Adult male / Walking over my fingers, at a site about 4.3 km ESE of S1where? substrate?
+Q242 S1. Complete dated record …19 Oct 2024 … 4 / Unidentified female-type / On a wooden surface with cobweb strandswhere
+Q243 S1. Complete dated record …3 Nov 2024 … e earliest public video of the species, posted under the name Mintoniacheck date and link
+Q244 S1. Complete dated record …14 Nov 2024 … / 14 Nov 2024 / Female B / Collected gravid at site S3substrate
+Q245 S1. Complete dated record …19 Dec 2024, 16:40–16:48 … 1219203614 (38 s: an individual beside moss, then walking over lichen)the same male?
+Q246 S1. Complete dated record …22 Dec 2024, 11:25–11:30 … / 22 Dec 2024, 11:25–11:30 / Female Aand a second individual?
+Q247 S1. Complete dated record …22 Dec 2024, 11:25–11:30 … nd settles on it (video); a second, possibly younger individual nearbycheck
+Q248 S1. Complete dated record …/ 25 Dec 2024,time
+Q249 S1. Complete dated record …25 Dec 2024, (time) … by phone). Spiderlings use the stalking walk before their first meal.Timeline: about 2 pm; my 2025 notes: 9 am, 10 am
+Q250 S1. Complete dated record …25 Dec 2024 … nge theridiid-like spider with a rolled-leaf retreat on the same trunkidentify
+Q251 S1. Complete dated record …28 Dec 2024, by 15:10 … th small dark objects, then a larger orange-brown salticid in sunlightwhat does it show: spiderlings, or which spider?
+Q252 S1. Complete dated record …29 Dec 2024, 11:00–11:06 … bark near female A, walking beside a row of round purple-brown objectsinsect eggs?
+Q253 S1. Complete dated record …1 Jan 2025, 11:57– 12:32 … / 1 Jan 2025, 11:57– 12:32 / Captive femalewhich?
+Q254 S1. Complete dated record …1 Jan 2025, 11:57– 12:32 … und her (three clips); an orange theridiid in another box (photograph)why were they in captivity?
+Q255 S1. Complete dated record …1 Jan 2025, 14:17– 14:47 … / 1 Jan 2025, 14:17– 14:47 / Adult femalefemale A or another?
+Q256 S1. Complete dated record …8 Jan 2025, 09:00– 09:53 … avid female at S1b minutes earlier; a pale adult female at S1 at 09:00female A off her sac, or another female?
+Q257 S1. Complete dated record …1 Feb 2025 … / 1 Feb 2025 / Unidentified female-type / In a hollow in the barkwhere
+Q258 S1. Complete dated record …5 Feb 2025 … / Unidentified female, site L4 / Beside a cluster of pale oval objectseggs?
+Q259 S1. Complete dated record …14 Jul 2025, 15:35–15:49 … / 14 Jul 2025, 15:35–15:49 / Adult femalefemale A?
+Q260 S1. Complete dated record …14 Jul 2025, 15:35–15:49 … le A’s tree in mid-afternoon; the only dry-season record from the treegravid? at her spot?
+Q261 S1. Complete dated record …13 Nov 2025 … Nov 2025 / Unidentified / Strongly patterned individual on mossy barkwhere
+Q262 S1. Complete dated record …9 Dec 2025 … 16B). My note: one of last season’s brood has settled in her old spotinference
+Q263 S1. Complete dated record …25 Dec 2025, 17:12 … cover. A female photographed on pale bark among silk lines at the siteon the sac?
+Q264 S1. Complete dated record …28 Dec 2025, 10:38–10:42 … / 28 Dec 2025, 10:38–10:42 / Female Aconfirm
+Q265 S1. Complete dated record …30 Dec 2025 … / 30 Dec 2025 / Female Aconfirm
+Q266 S1. Complete dated record …28 Apr 2026 … ale; wild males / A female under a silk canopy on bark near the hollowGelotia?
+Q267 S1. Complete dated record …6 May 2026 … / 6 May 2026 / Female / Under a silk canopy with debrisGelotia?
+Q268 S1. Complete dated record …9 May 2026 … / 9 May 2026 / Female / On a fluffy silk nest on lichen barkGelotia? the same female?
+Q269 S1. Complete dated record …6 Jun 2026 … / 6 Jun 2026 / — / Six videoscontent
+Q270 S1. Complete dated record …21 Jun 2026 … irst recorded as a female proves to be a male; one male has pale palpswhere
+Q271 S1. Complete dated record …Jun–Jul 2026 (CapCut edits exported 22 Jun, 6, 7 and 12 Jul) … another male (12 Jul). Filming dates are on or before the export datesdates; are these the 6 June videos, V33–38?
+Q272 S1. Complete dated record …25 Oct 2026 … ile she feeds (date from the photographs’ capture times) / Photographsnot in archive
+Q273 S1. Complete dated record …25 Oct 2026, 16:08 … Oct 2026, 16:08 / Wild male / Adult male on female A’s tree (Fig. 1D)identity
+Q274 S1. Complete dated record …/ 26 Oct 2026confirm
+Q275 S1. Complete dated record …31 Oct 2026, 12:04–12:06 … t 2026, 12:04–12:06 / Female D / Nest bitten open, probably by a geckoseen?
+Q276 S1. Complete dated record …/ Early Nov 2026date
+Q277 S1. Complete dated record …31 Oct 2026, 11:59 … / 31 Oct 2026, 11:59 / Wild male / Adult male on female A’s treeidentity
+Q278 S1. Complete dated record …9 Nov 2026 … ewed and swallowed”; a housefly took 2 h; a fruit fly at 16:30 took 1½h
+Q279 S1. Complete dated record …/ 9 Nov 2026notebook: 9/10
+Q280 S1. Complete dated record …/ 9 Nov 2026 (notebook: 9/10), 7.30am or pm?
+Q281 S1. Complete dated record …16–17 Nov 2026, 17:36–17:47 … female on mossy bark nearby (17 Nov 17:36–17:37, photograph and stack)same individual?
+Q282 S1. Complete dated record …18–( ) Nov 2026 … otographed daily from 18 Nov and taken at first for hers; they hatcheddate
+Q283 S1. Complete dated record …/ About 18–20 Nov 2026date
+Q284 S1. Complete dated record …20 Nov 2026, 10:55–14:40 … 3:00 (“he seems interested”); at 14:40 “Ron is eating the small spood”the insect or a small spider?
+Q285 S1. Complete dated record …24 Nov 2026 … r the planthopper eggs; passed over at first as a second batch of themcount; silk sheet?
+Q286 S1. Complete dated record …24 Nov 2026 … er at first as a second batch of them (count; silk sheet?) / Observer;photograph
+Q287 S1. Complete dated record …551, _182556; stacks made 24 Nov 20:10, 20:13 / / 24 Nov 2026 / Female D / Within about 30 cm of her nest siteEarlier drafts called her ‘slim’ here. In 20261124_182510 her abdomen looks full, which would fit her laying nest X within five days. Was ‘slim’ your observation at the time?
+Q288 S1. Complete dated record …24 Nov 2026 … pproaches; at about 60 cm she faces him, performs a fluttering displaydescribe
+Q289 S1. Complete dated record …24 Nov 2026 … d at 18:25 / 20261124_182510, _182523; stacks made 24 Nov 20:14, 20:16video?
+Q290 S1. Complete dated record …24 Nov 2026 … urns over them as the camera approaches, without displaying / Observerphotographs
+Q291 S1. Complete dated record …25 Nov 2026, 18:00 … / Stacks made 25 Nov 20:16 (captured 18:00:31) and 20:21 (no metadata)the 20:08 stack: which female?
+Q292 S1. Complete dated record …26 Nov 2026, night … 26 Nov 2026, night / Female C / Lays her clutch, 32 days after matingcount
+Q293 S1. Complete dated record …27 Nov 2026, 08:43 … fter laying, on a fluffy white sheet in a hollow of the log (Fig. 12C)where are the eggs?
+Q294 S1. Complete dated record …/26–27 Nov 2026?
+Q295 S1. Complete dated record …(26–27 Nov 2026?) … / (26–27 Nov 2026?) /?
+Q296 S1. Complete dated record …(26–27 Nov 2026?) … / (26–27 Nov 2026?) / (?) / iPhone XR videos, numbered around IMG_1867content
+Q297 S1. Complete dated record …(26–27 Nov 2026?) … d around IMG_1867 (content) / IMG_1864, IMG_1866-1, IMG_1874, IMG_1876not examined
+Q298 S1. Complete dated record …29 Nov 2026, 12:58 … / 29 Nov 2026, 12:58 / Adult femaleidentity
+Q299 S1. Complete dated record …29 Nov 2026, afternoon – 17:54 … by 17:54 a loose tangle of silk on the log, no eggs inside (Fig. 12D)courtship or mating afterwards?
+Q300 S1. Complete dated record …2 Dec 2026, 09:31–09:37 … / 2 Dec 2026, 09:31–09:37 / Female Mconfirm clutch
+Q301 S1. Complete dated record …2 Dec 2026, about 16:00 … to come) / Phone photographs 1000291516, _517, _520, _522 (sent 16:11)upload originals
+Q302 S1. Complete dated record …2 Dec 2026, 16:09–16:19 … mall pad of silk and a few eggs left beside the fallen leaf (Fig. 21F)number rescued
+Q303 S1. Complete dated record …3 Dec 2026, 17:25–17:38 … _173838 (44); video 20261203_172733; MacroCut_1000292024_20261203-1730not examined
+Q304 S1. Complete dated record …3 Dec 2026, 22:33 … / On her sheet at night; a separate silk patch with a loose egg nearbywhose?
+Q305 S1. Complete dated record …3 Dec 2026, 22:43–22:44 … / 3 Dec 2026, 22:43–22:44 / Adult femaleidentity
+Q306 S1. Complete dated record …5 Dec 2026, 14:18–14:29 … eet in a rough bark hollow (Fig. 22F) / 20261205_141832 to _141859 (3)not examined
+Q307 S1. Complete dated record …6 Dec 2026, 22:13–22:20 … odied postembryos with legs; translucent tubular structures among themlegs, or the first shed skins?
+Q308 S1. Complete dated record …18:33: a loose cluster of about 15–20 large, pale eggs under thin silk, a slender long-legged spider beside itwhose eggs are these?
+Q309 S1. Complete dated record …ver a dark opening in a fluffy white sheet (focus-stacks; source frames 19:12; no position in the stack files)where and which female?
+Q310 S1. Complete dated record …184059, 20261214_163751 to _175533 (7), 20261215_070412 to _070743 (5), and MacroCut exports of 11–15 Decembercopy these into the local Watts_Ingest folder and I will go through them: the 14 and 15 December clips especially
+Q311 S1. Complete dated record …/to come
+Q312 S1. Complete dated record …(to come) … / (to come) / Females C, E (vial), M, R, G, D, J; nests X and Y /First moult, emergence and brood counts; fates of the wild clutches; further laying
+Q313 S2. Sources of figure panels …10C … / 10C / One of P314–317 (20251206_1532–1533)confirm frame
+Q314 S2. Sources of figure panels …14B … / 14B / v4.13 Fig. 13B; 20261129_1428xxfile
+Q315 S2. Sources of figure panels …22F … ck-20261205-204147.jpg / 5 Dec 2026, 14:29:19 (source frames) / Site 1by content
+Q316 S4. Captive-animal notebook, 25 October – 20 November 2026 …1 Nov … view: not laying because of the light / “Sally - we put some carboardsic
+Q317 S4. Captive-animal notebook, 25 October – 20 November 2026 …9 Nov … / 9 Nov / — / Female Cor M?
+Q318 S4. Captive-animal notebook, 25 October – 20 November 2026 …9 Nov … / 9 Nov / 16:30 / Female C / Ate a fruit fly, taking 1½hours?
+Q319 S4. Captive-animal notebook, 25 October – 20 November 2026 …/ 9 Novwritten “9/10”
+Q320 S4. Captive-animal notebook, 25 October – 20 November 2026 …9 Nov (written “9/10”) … / 9 Nov (written “9/10”) / 7.30am or pm?
+Q321 S4. Captive-animal notebook, 25 October – 20 November 2026 …/ 10 Novwritten “10/1?”
+Q322 S4. Captive-animal notebook, 25 October – 20 November 2026 …10 Nov … nd spent two hours near its base, by the water / “Moved Sally into newword scribbled out
+Q323 S4. Captive-animal notebook, 25 October – 20 November 2026 …10 Nov … ng like she was going to make a bigger jump after that, but she assestsic
+Q324 S4. Captive-animal notebook, 25 October – 20 November 2026 …11 Nov … 20261110_200807); it held no eggs when torn open on 29 Nov / “Sally iscrossed out: laying her eggs
+Q325 S4. Captive-animal notebook, 25 October – 20 November 2026 …20 Nov … / 20 Nov / 14:40 / Male “Ron” / Eating a small jumping spideror the insect?
+Q326 S4. Captive-animal notebook, 25 October – 20 November 2026 …20 Nov 2026 … / 20 Nov 2026 / 10:55–12:30 / Female C / Enclosure 2 /from logger
+Q327 S6. Records by other observers …ithin 150 km of Cairns and 348 identified only to Salticidae within 80 km of Cairns (other than those listed).Ask each observer’s permission to cite their records.
+Q328 S6. Records by other observers …11 Sep 2025 … / 11 Sep 2025 / rattyexplores /locality
+Q329 S7. Development of female M’s clutch …acro lens; they are operational, not the formal embryological stages, which require cleared or stained embryoscite a spider staging scheme
+Q330 S7. Development of female M’s clutch …7 … / 7 / 1 Dec / 07:04–07:12 (22) /B–D?
+Q331 S7. Development of female M’s clutch …8 … / 8 / 2 Dec / 09:31–09:37 (67); 11:14 (1); 11:21 (15) /D?
+Q332 S7. Development of female M’s clutch …12 … / 12 / 6 Dec / 10:48 (3); 15:48–15:51 (20); 22:13–22:20 (50) / HM?
+Q333 S7. Development of female M’s clutch …12 … g on the young; in the evening, translucent structures among the youngshed skins?
+Q334 S7. Development of female M’s clutch …14 … / 14 / 8 Dec / 00:12 (video, 29 s) / SM?
+Q335 S7. Development of female M’s clutch …( ) … / ( ) / ( ) / ( ) /M, X
+Q336 S7. Development of female M’s clutch …( ) … / ( ) / ( ) / ( ) / (M, X) /First moult confirmed; emergence
+Q337 S8. Time-lapse video …A video of female M’s clutch from day 3 to emergence, made from the daily photographs aligned to one another and played at two frames per second, with the day, time and logger temperature on each frame. To be made when the series is complete.
