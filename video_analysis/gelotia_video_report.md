@@ -168,7 +168,7 @@ In [IMG_1940](https://drive.google.com/file/d/1nHo29nGJdX5ccIrRWdXSLKZJzDOiXF6R/
 
 - Every video in the local Gelotia folders, plus two strays found elsewhere, was sampled at two frames a second or finer. That is 194 file names, of which 67 are copies or edits of the other 127. Copies were matched to their source, and the source was watched.
 - 147 videos in your private JumpingSpiders Drive folder were not watched. The Drive connector stops at 10 MB and the website needs your sign-in. Many may not be Gelotia, but about 50 fall on key dates, including 25 October (the mating day) and 14, 18, 20 and 21 December. They are listed with links.
-- Another 23 from that folder have copies on this PC filed with other projects. I did not go through those second by second.
+- Another 23 from that folder have copies on this PC filed with other projects. I checked six frames of each, and none is Gelotia.
 - Rhythms and strike times were read from the frames by eye or from a stabilised strip. Only those clips were checked faster than two frames a second, so very brief actions elsewhere could be missed.
 - No spider name or tree number is spoken in any clip except your 20 December walkthrough. Transcripts are automatic.
 - No video resolves the J or G question. The walkthrough has you describing the scar on tree 3, but the mark itself is not readable in any clip.
