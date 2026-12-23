@@ -12,10 +12,10 @@ Drafts of *Life at the nest: site fidelity, repeated clutches, maternal care and
 | `src/<version>/*.md` | The draft text, one file per part, concatenated in file order |
 | `src/assets/` | Page template and stylesheet shared by every draft |
 | `drafts/<version>/` | Built HTML, PDF and figure images for each draft |
-| `data/` | Logger data, media catalogue additions, video analysis, bark matches (`bark_matches_2026-12-22.csv`) and the days behind Fig. 23 (`record_days.csv`) |
+| `data/` | Logger data, media catalogue additions, video analysis, bark matches (`bark_matches_2026-12-22.csv`) and the days behind Fig. 23 (`record_days.csv`), and the author’s iNaturalist records with positions (`inaturalist_own_records.csv`) |
 | `review/` | Sheets for questions that need the author’s eye |
 | `tools/build.py` | `python3 tools/build.py v5.9 "22 December 2026"` rebuilds HTML and PDF (needs pandoc, Node and Playwright) |
 
 ## Privacy
 
-Every image in this repository has had its EXIF metadata (including GPS) removed. No position at the author’s home is published; the media catalogue gives place only as “Site 1”, “Indoors” or a site code.
+Every image in this repository has had its EXIF metadata (including GPS) removed. The paper’s text and captions give no position for the author’s home. The data files do hold full location data, GPS and home included, at the author’s direction: `data/inaturalist_own_records.csv` and the logs in `video_analysis/`.
