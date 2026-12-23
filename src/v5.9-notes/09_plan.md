@@ -1,6 +1,6 @@
 # Gelotia paper: plan to publication and change log {.title .unlisted}
 
-<p class="author">Notes accompanying review draft v5.9, 22 December 2026. Not part of the manuscript.</p>
+<p class="author">Notes accompanying review draft v5.9, 23 December 2026. Not part of the manuscript.</p>
 
 ## Plan to publication {#plan}
 
@@ -39,13 +39,13 @@
 
 ### Questions for Brendan, most useful first
 
-1. **The nest of April–May 2026 (Q185).** Are the spiderlings of 3 May hers?
-2. **Tree 3’s orange female (Q338):** J or G? And does nest Y on tree 3 stand, or did you mean tree 4?
-3. **S1b (Q340):** a separate tree, or not?
-4. **The two iNaturalist records I read as not *Gelotia* (Q343),** and the three males I read as subadult.
-5. **The skins of day 16 (Q349).**
-6. **Site distances in print (Q339):** keep or withhold?
-7. **The AI-use statement (Q349):** does it say what you want?
+1. **S1b (Q340):** a separate tree, or not?
+2. **Site distances in print (Q339):** keep or withhold?
+3. **The AI-use statement (Q349):** does it say what you want?
+4. **Three males I read as subadult (Q343, Q349),** and the skins of day 16 (Q349).
+5. **The close photograph of the May spiderlings (Q185):** is there a full-size original?
+
+Answered 23 December: the May female is *Gelotia*, her supposed spiderlings are doubtful; iNaturalist 256086143 and 244880297 are *Jacksonoides*.
 
 </div>
 
@@ -85,7 +85,7 @@ Every change with its evidence and confidence is in `review/v5.9_correction_ledg
 
 **Figures:** charts 13, 20, 23, 24, 25 and 26 redrawn; Fig. 21H moved to 22G; new panels in Figs 8, 9, 14 and 22.
 
-**Queries:** numbers are kept from v5.8. Forty-nine are closed and twelve are new (Q338–Q349).
+**Queries:** numbers are kept from v5.8. Fifty-four are closed and eleven new ones are open (Q339–Q349).
 
 **Not done:** 139 archive videos are unwatched; older photograph panels were not re-examined one by one; bark matching was run against 27 reference photographs, and the full all-pairs run did not finish.
 
