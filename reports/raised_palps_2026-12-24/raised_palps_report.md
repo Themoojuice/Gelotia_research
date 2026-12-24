@@ -46,7 +46,7 @@ Walking, waving and grooming do not count. The palp circling Jackson (1990: 476)
 | *Euryattus* sp. (Salticidae, Queensland) | Jackson 1985: 160-161. Text read, plate not seen | "Erected" palps are held about 45° up and 90° out to the side; the plate shows females | Partial |
 | *Brettus cingulatus* (Spartaeinae) | [Pai & Hill 2020, Fig. 1, frames 9-23](https://peckhamia.com/peckhamia/PECKHAMIA_210.1.pdf#page=4). Seen | Viewed from above; male's long first legs reach forward. No raised palps visible, but this angle would hide some of the height | Not a match |
 | *Habronattus borealis* | [Film](https://www.youtube.com/watch?v=3e4eILrUs5s). Seen | Palps in front of the face, below the eyes | Not a match |
-| *Asemonea tenuipes* | Text only | Erect-palp flickering listed as absent | Not a match |
+| *Asemonea tenuipes* | Text only, read online; I did not record the citation, so do not cite this row | Erect-palp flickering listed as absent | Not a match |
 
 **One caution about the *Pardosa* comparison.** *Pardosa* carry small anterior median eyes low on the face, so clearing them is easier than in a jumping spider. The fairer test is whether the palps rise above the top of the carapace, and *P. saltans* and *P. hortensis* pass it. Wolf spiders and jumping spiders are only distantly related, so the shared pose is most likely convergent (my judgement).
 
