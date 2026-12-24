@@ -1,22 +1,25 @@
 # Raised palps in other spiders, and spartaeine courtship on film
 
-24 December 2026. Written by Claude. The draft has not been edited.
+24 December 2026, updated 25 December (Brisbane). Written by Claude. The draft has not been edited.
+
+**Corrected in this update.** The first version said I had found no other jumping spider with raised palps, and gave *Brettus* as the only other spartaeine filmed. Both were wrong. Males of at least two jumping spiders, *Cosmophasis umbratica* and *Orsima ichneumon*, hold the palps almost vertical when fighting other males, and *Neobrettus tibialis* was also filmed courting and mating. The update adds a section on the first legs.
 
 ## Answers
 
-**1. Does any other spider raise its palps above its eyes and hold them there, as male *Gelotia* does?** Yes. Courting males of several *Pardosa* wolf spiders (Lycosidae) do. Within the Spartaeinae, and within jumping spiders generally, I found no match.
+**1. Does any other spider raise its palps above its eyes and hold them there, as male *Gelotia* does?** Yes. Courting males of several *Pardosa* wolf spiders (Lycosidae) do. So do males of two jumping spiders outside the Spartaeinae, but in fights with other males, not in courtship. Within the Spartaeinae I found no match.
 
 - Clearest film, both palps: [*Pardosa saltans*, from 0:31](https://www.youtube.com/watch?v=TiWWV86K2wY&t=31s). Pause at 0:33.
 - Clearest film, one palp in side view: [*Pardosa hortensis*, at 0:44](https://www.youtube.com/watch?v=ceqagY7SGYg&t=44s).
 - Published drawings and timings: [Töpfer-Hofmann et al. 2000, p. 261, Figs 7-12](https://britishspiders.org.uk/system/files/library/110702.pdf).
 
-**2. Has another spartaeine's courtship or mating been filmed?** Yes. *Brettus cingulatus* was filmed courting and mating in June 2020, and frames from a 219 s clip were [published that year (Pai & Hill 2020, Fig. 1)](https://peckhamia.com/peckhamia/PECKHAMIA_210.1.pdf#page=4). The paper must not say *Gelotia* is the first spartaeine filmed courting or mating. I found no earlier film for *Gelotia*.
+**2. Has another spartaeine's courtship or mating been filmed?** Yes, in two species. *Neobrettus tibialis* was recorded courting and mating in the laboratory [(Hou et al. 2026: 445, 452)](https://doi.org/10.26107/RBZ-2026-0028); no video is linked. *Brettus cingulatus* was filmed courting and mating in June 2020, and frames from a 219 s clip were [published that year (Pai & Hill 2020, Fig. 1)](https://peckhamia.com/peckhamia/PECKHAMIA_210.1.pdf#page=4). The paper must not say *Gelotia* is the first spartaeine filmed courting or mating. I found no earlier film for *Gelotia*.
 
 | Claim | Confidence | What drives the doubt |
 |---|---|---|
 | Held, raised palps are not unique to *Gelotia* among spiders | Very high (about 99%) | Seen on film and drawn in a paper |
 | No other spartaeine has been *published* doing it | Moderate (about 75%) | Jackson & Hallas 1986b was not read in full; most papers were searched as text, not figure by figure |
-| No other salticid does it | Low to moderate (about 50%) | Over 6,000 species, few with described courtship; my search was a small sample |
+| Other jumping spiders raise the palps to near vertical in male fights | High (about 95%) | Stated in two papers; text read through a summariser, and the published photographs are too small to show palp height against the eyes |
+| No other jumping spider holds the palps up like this in *courtship* | Low to moderate (about 50%) | Over 6,000 species, few with described courtship; my search was a small sample |
 | *Brettus cingulatus* courtship and mating were filmed first | Very high | Published frames seen; dated June 2020 |
 
 ## The pose being matched
@@ -38,11 +41,15 @@ Walking, waving and grooming do not count. The palp circling Jackson (1990: 476)
 | *Pardosa hortensis* | [Film, 0:44](https://www.youtube.com/watch?v=ceqagY7SGYg&t=44s). Seen, enlarged | One palp vertical, well above the head, 44.0-45.2 s, folding down by 45.5 s | **Match**, one palp, about 1.5 s |
 | *Pardosa* sp. (uploader suggests *P. amentata*) | [Film, 1:37](https://www.youtube.com/watch?v=EuGIciWHf8s&t=97s). Seen, enlarged | One palp vertical above the head, the other held forward and down; repeated | **Match**, one palp; species uncertain |
 | *Pardosa amentata* | [Film, 0:13](https://www.youtube.com/watch?v=YS7ZQbH_Cs8&t=13s), Sweden, 1976. Seen, low resolution | One palp angled up from the front of the head, not clearly vertical | Partial |
+| *Cosmophasis umbratica* (Salticidae) | [Lim & Li 2004, p. 443; Fig. 16b, d on p. 441](https://lkcnhm.nus.edu.sg/app/uploads/2017/06/52rbz435-448.pdf#page=7). Figure seen, text via summariser | Male against male: palps almost perpendicular to the ground, about 30° apart, with the first legs also almost vertical. The embrace lasts 0.5-1 s | **Match in position, not in context** (fighting) |
+| *Orsima ichneumon* (Salticidae) | [Wee et al. 2017, p. 434; Fig. 7c on p. 431](https://lkcnhm.nus.edu.sg/app/uploads/2017/09/65rbz426-439.pdf#page=6). Figure seen, text via summariser | Male against male: palps almost vertical, bent 90° at the base. The embrace lasts 0.5-5 s | **Match in position, not in context** (fighting) |
+| *Myrmarachne assimilis*, *M. bakeri* (Salticidae) | [Nelson & Jackson 2007, pp. 1666, 1671](https://zenodo.org/records/5229418/files/source.pdf). Text via summariser | Palps "erect" with first legs erect when embracing and in male fights; palp angle not given | Partial |
+| *Thiania bhamoensis* (Salticidae) | [Li, Yik & Seah 2002, pp. 146-147](https://lkcnhm.nus.edu.sg/app/uploads/2017/06/50rbz143-151.pdf). Text via summariser | Male fights: first legs straight out to each side, 180° apart, palps stiff but held out sideways, not up | Partial |
 | *Habronattus coecatus* group (Salticidae) | [Elias et al. 2012, p. 527 and Fig. 3](https://utsc.utoronto.ca/~amason/pdf/elias_etal_BJLS2012.pdf#page=7). Text and drawing seen | "Settle": male stands tall and extends the palps upwards. The drawing puts them out to the sides, the higher one about level with the eyes | Partial. [Film](https://www.youtube.com/watch?v=QuWMmAqnpCI): forelegs go up, palps stay low |
 | *Portia* spp. (Spartaeinae) | [Jackson & Hallas 1986a, Fig. 30](https://www.gwern.net/doc/biology/portia/1986-jackson.pdf#page=30). Seen | "Raised" palps are folded: the top of the fold is below the eyes and the tips point down beside the chelicerae | **Not a match**, despite the name |
 | *Portia* sp., South Africa | [iNaturalist 417378522](https://www.inaturalist.org/observations/417378522). Seen, enlarged | White palps held straight out in front, near a second *Portia*. Photographed from below, so height cannot be judged | Unresolved. The best spartaeine lead |
 | *Portia* sp., two rival males | [iNaturalist 83596875](https://www.inaturalist.org/observations/83596875). Seen, enlarged | Palps spread to the sides at about head height, not vertical | Partial |
-| *Neobrettus tibialis* (Spartaeinae) | [Hou et al. 2026](https://doi.org/10.26107/RBZ-2026-0028). Text | Courting males spread the palps diagonally. Females facing females raise them at 30-60° until they touch, covering the clypeus | Partial |
+| *Neobrettus tibialis* (Spartaeinae) | [Hou et al. 2026](https://doi.org/10.26107/RBZ-2026-0028), elements 13 (p. 446) and 18 (p. 448). Text via summariser | Courting males spread the palps diagonally outward. Females facing females lift them to the midline until they touch, at 30-60°, hiding the clypeus. The clypeus is below the eyes, so this is not above them | Partial |
 | *Euryattus* sp. (Salticidae, Queensland) | Jackson 1985: 160-161. Text read, plate not seen | "Erected" palps are held about 45° up and 90° out to the side; the plate shows females | Partial |
 | *Brettus cingulatus* (Spartaeinae) | [Pai & Hill 2020, Fig. 1, frames 9-23](https://peckhamia.com/peckhamia/PECKHAMIA_210.1.pdf#page=4). Seen | Viewed from above; male's long first legs reach forward. No raised palps visible, but this angle would hide some of the height | Not a match |
 | *Habronattus borealis* | [Film](https://www.youtube.com/watch?v=3e4eILrUs5s). Seen | Palps in front of the face, below the eyes | Not a match |
@@ -50,12 +57,55 @@ Walking, waving and grooming do not count. The palp circling Jackson (1990: 476)
 
 **One caution about the *Pardosa* comparison.** *Pardosa* carry small anterior median eyes low on the face, so clearing them is easier than in a jumping spider. The fairer test is whether the palps rise above the top of the carapace, and *P. saltans* and *P. hortensis* pass it. Wolf spiders and jumping spiders are only distantly related, so the shared pose is most likely convergent (my judgement).
 
+## The first legs: does *Gelotia* hold them straight out like *Pardosa saltans*?
+
+Brendan suggested this on 24 December. **Partly, and in one clip.**
+
+**What *P. saltans* does.** In the [film](https://www.youtube.com/watch?v=TiWWV86K2wY&t=33s) both first legs are held out to the sides and up, clear of the ground, about 25-30° above horizontal (measured on the frame at 0:33; the camera angle adds perhaps 10° of error). They are already out at 0:24, before the palps rise, and stay out in every frame sampled to at least 0:42, while both palps are up. Töpfer-Hofmann et al. (2000: 260, 262) describe the same thing: first legs stretched out sideways in the start display.
+
+**What Harry does.** Clip 881 is the best match:
+
+![Harry, clip 881, with both palps up](harry_clip881_legs_and_palps.jpg)
+
+- With both palps up, one front leg is straight and level, off the branch, while a leg on the other side stands near vertical (about 75°).
+- The level leg holds for about 0.4 s from the start of the clip, then sinks. Harry may have held it longer before the clip begins. After the cut it is still extended, pointing slightly down and towards the camera, for about 5 s.
+- The vertical leg stays up for at least 2.5 s before the cut and is still up afterwards.
+- So both species combine raised palps with straight, lifted legs. *P. saltans* spreads the pair evenly; Harry's are uneven, one level and one up.
+
+Leg identity: the level one is a first leg (moderate confidence; it is the foremost on that side). The vertical one could be a first or second leg, because its base is hidden behind the carapace. The draft calls it a first leg.
+
+**It does not always go with raised palps.** I sampled ten male clips as still frames:
+
+| Clip | Palps | First legs |
+|---|---|---|
+| [881, Harry](https://drive.google.com/file/d/1IaarakQ5PFXRNG_dHFv8MtRw6vaQntjd/view) | Both up | One straight and level, one leg near vertical |
+| [875, Harry](https://drive.google.com/file/d/1Nuq0GgHDswxlLHm-PwrLtc5hylS9lUIU/view) | Up, longest display | Bent down to the branch. Not held out |
+| [879, Harry with Sally2 near](https://drive.google.com/file/d/1AnpeVn_rnSjbllW4mvQBbmuo87XGo6zS/view) | Both up, then one | From 0:29 to at least 0:36 the near one is stretched forward and low over silk. It looks like support, not display |
+| [927, Harry](https://drive.google.com/file/d/1bLWF4XWcM3th3WPwzjrH5w3WAzVd0wAe/view) | One up for long periods | Arched down to the floor |
+| [Wild male, 14 Nov 2026](https://drive.google.com/file/d/1zDessXFWsnDny6HC8Rxpw-ovJ3bQKebZ/view) | Up in front of the face | Arched forward; tips at or near the bark |
+| [Wild male, 1 Jan 2025](https://drive.google.com/file/d/14RtBImpbsZdgr_lnoJy_35zxMdCjbS0O/view) | Up in front of the face | Arched forward, long and bowed, for at least 10 s |
+| [Wild male, 19 Dec 2024](https://drive.google.com/file/d/1A6gDioTHq06OkP48klfim5c9HHOUf_uu/view) | Not clearly raised | Both straight in a V for about 3 s. He was walking over moss, so this may be reaching |
+| [Same male, second clip](https://drive.google.com/file/d/1Z-DTXzZQvoddi4Uzm2v9seqO8030kh03/view) | Not clearly raised | Bent, then walking |
+| [Wild male, 6 Jun 2026](https://drive.google.com/file/d/1KPQzaQTxp-bYCq5-YU415SJhNZ-q46ln/view) | Low | Bent |
+| [Second captive male](https://drive.google.com/file/d/1eJdgmlh1l636ynjS1IfE0RD7ves3BRGD/view) | Low | Bent; one lifted while turning |
+
+Confidence that a male *Gelotia* can hold a front leg straight out with both palps up: about 90%, limited by one clip of one captive male. Confidence that it is a regular part of the display: about 35%, because the longest display (875) lacks it. No female is in frame in 881.
+
+**Who else combines the two?**
+
+- *P. saltans* and *P. alacris*: yes, in courtship. In *P. alacris* the first legs are held high while the palps turn (Töpfer-Hofmann et al. 2000: 262).
+- *Cosmophasis umbratica*: yes, both near vertical, in male fights. *Orsima ichneumon*: palps vertical with the first legs fully extended and spread 80-180°, in the embrace (pp. 432-433). *Myrmarachne*: similar.
+- *Euryattus* sp., Queensland: legs and palps both about 45° up and out to the side, rare, just before embracing (Jackson 1985).
+- Spartaeines: courting *Portia labiata* and *P. schultzi* males combine erect first legs with the "raised" palp posture (Jackson & Hallas 1986a, Table 14), but that is the folded one below the eyes. Courting *Neobrettus* males extend the first legs forward with the palps spread, not raised. I found none that does both as Harry does.
+
+**A hypothesis to test.** In the two jumping spiders with near-vertical palps, the pose belongs to fights between males. Harry's could therefore be a threat rather than courtship, possibly at his own reflection in the enclosure. The wild male of 14 November had no female in frame either. A clip of a male facing a female, and one facing a male or a mirror, would separate the two. This is my speculation (about 30% that it is mainly a threat).
+
 ## Spartaeine courtship and mating on record
 
 | Species | Film | Photographs, drawings or text |
 |---|---|---|
 | *Brettus cingulatus* | [Pai & Hill 2020](https://peckhamia.com/peckhamia/PECKHAMIA_210.1.pdf#page=4): frames from 25 fps clips; the clips themselves are not linked. Also ["Couple dance", 40 s, YouTube](https://www.youtube.com/watch?v=TyVYCWLJOT0): male with first legs spread beside a female; no mating shown | iNaturalist: [male mating with a female over her egg sac](https://www.inaturalist.org/observations/124112447); [pair mating beside spiderlings](https://www.inaturalist.org/observations/142198724) |
-| *Neobrettus tibialis* | None found | Mating photograph, Banerjee, Caleb & Hill 2019 (Peckhamia 198.1, Fig. 9); laboratory courtship figures, Hou et al. 2026 |
+| *Neobrettus tibialis* | Hou et al. 2026: 445: all interactions recorded on a phone, including mating (p. 452); no public video found | Mating photograph, Banerjee, Caleb & Hill 2019 (Peckhamia 198.1, Fig. 9); laboratory courtship figures, Hou et al. 2026 |
 | *Portia* spp. | None found | Jackson 1982; Jackson & Hallas 1986a. iNaturalist: [courting male, first legs raised](https://www.inaturalist.org/observations/82126271) |
 | *Cyrba* spp. | None found | Jackson & Hallas 1986b; Jackson 1990a; Cerveira & Jackson 2013 |
 | *Phaeacius*, *Cocalus*, *Mintonia*, *Spartaeus*, *Holcolaetis* | None found | For text and drawings, only the project library was searched |
@@ -65,11 +115,11 @@ Walking, waving and grooming do not count. The palp circling Jackson (1990: 476)
 
 Draft v5.9, Discussion, "How males find sedentary females". Replace the sentence beginning "Palps raised above the carapace and held there":
 
-> Raised, motionless palps are not unique to *Gelotia* among spiders: courting males of the wolf spiders *Pardosa saltans* and *P. baehrorum* also raise both palps until they stand erect above the head (Töpfer-Hofmann et al. 2000: figs 7-12). I have found no published description, photograph or film of this posture in another spartaeine; the "raised" palps of *Portia* are folded, with the tips pointing down beside the chelicerae (Jackson & Hallas 1986a: fig. 30).
+> Raised, motionless palps are not unique to *Gelotia* among spiders. Courting males of the wolf spiders *Pardosa saltans* and *P. baehrorum* raise both palps until they stand erect above the head (Töpfer-Hofmann et al. 2000: figs 7-12), and *P. saltans* does so with its first legs stretched out to the sides. In jumping spiders, males of *Cosmophasis umbratica* (Lim & Li 2004) and *Orsima ichneumon* (Wee et al. 2017) hold the palps almost vertical while fighting other males. I have found no published description, photograph or film of the posture in another spartaeine; the "raised" palps of *Portia* are folded, with the tips pointing down beside the chelicerae (Jackson & Hallas 1986a: fig. 30). In one clip male H also held a front leg straight and level while both palps were raised, but in his longest display the legs stayed bent.
 
 If the paper describes the footage as new, use:
 
-> Courtship and mating have been filmed in one other spartaeine, *Brettus cingulatus* (Pai & Hill 2020); to my knowledge these are the first such recordings for *Gelotia*.
+> Courtship and mating have been filmed in at least two other spartaeines, *Brettus cingulatus* (Pai & Hill 2020) and *Neobrettus tibialis* (Hou et al. 2026); to my knowledge these are the first such recordings for *Gelotia*.
 
 **Correction to v5.9.** It says the raised palps "have a near-equivalent in *Portia*". Having seen the figure, I would drop that.
 
@@ -83,6 +133,10 @@ If the paper describes the footage as new, use:
 This cannot prove the pose is absent elsewhere. A still photograph catches a few seconds of display only by luck, and a view from above hides palp height.
 
 ## Gaps and errors
+
+- My first pass missed the jumping spider fights because I searched for courtship. Male contests in other species have still not been searched properly.
+- Five more male clips were not checked for leg position: 27 (two clips) and 29 December 2024, 27 August 2024, and the 26 October 2026 lunge.
+- Lim & Li, Wee et al., Li et al., Nelson & Jackson and Hou et al. were read through a page summariser. Check wording and page numbers against the PDFs before citing.
 
 - Some *Cyrba* thumbnails did not load. Most of the roughly 6,800 spartaeine records have no sex annotation and were not screened.
 - Several papers were read through a page summariser, so wording and page numbers for Töpfer-Hofmann et al. and Hou et al. should be checked against the PDFs before citation.
