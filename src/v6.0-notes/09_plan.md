@@ -69,6 +69,7 @@ Every change with its evidence and confidence is in `review/v6.0_correction_ledg
 - **Raised palps.** Two *Pardosa* wolf spiders raise both palps above the head. The comparison with *Portia* as a near-equivalent is withdrawn.
 - **Replacement clutches in *Stegodyphus lineatus*:** 11.6 days, not 18.5.
 - **“Photographs taken on 44 days”** could not be reproduced from the files and is now “several dozen days”.
+- **Every older reference checked against its source** (`review/v6.0_reference_check.md`). All exist; about ten sentences were corrected, among them how *Holcolaetis* guards its eggs and which spartaeines have been filmed courting.
 - Clip counts (144), record days (97; 16 with adult males) and Figs 23–25.
 
 </div>

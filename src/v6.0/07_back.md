@@ -50,7 +50,7 @@ Jackson, R. R. (1979). Nests of *Phidippus johnsoni* (Araneae, Salticidae): char
 
 Jackson, R. R. (1980). Cannibalism as a factor in the mating strategy of the jumping spider *Phidippus johnsoni* (Araneae, Salticidae). *Bulletin of the British Arachnological Society* 5(3): 129–133.
 
-Jackson, R. R. (1985). The biology of *Euryattus* sp. indet., a web-building jumping spider (Araneae, Salticidae) from Queensland: utilization of silk, predatory behaviour and intraspecific interactions. *Journal of Zoology (B)* 1(1): 145–173.
+Jackson, R. R. (1985). The biology of *Euryattus* sp. indet., a web-building jumping spider (Araneae, Salticidae) from Queensland: utilization of silk, predatory behaviour and intraspecific interactions. *Journal of Zoology (B)* 1(1): 145–173. doi:10.1111/j.1469-7998.1985.tb00070.x
 
 Jackson, R. R. (1988). The biology of *Jacksonoides queenslandica*, a jumping spider (Araneae: Salticidae) from Queensland: intraspecific interactions, web-invasion, predators, and prey. *New Zealand Journal of Zoology* 15(1): 1–37. doi:10.1080/03014223.1988.10422606
 
@@ -62,7 +62,7 @@ Jackson, R. R. (1990c). Predatory and nesting behaviour of *Cocalus gibbosus*, a
 
 Jackson, R. R. (1995). Cues for web invasion and aggressive mimicry signalling in *Portia* (Araneae, Salticidae). *Journal of Zoology* 236(1): 131–149. doi:10.1111/j.1469-7998.1995.tb01789.x
 
-Jackson, R. R. & Blest, A. D. (1982). The biology of *Portia fimbriata*, a web-building jumping spider (Araneae, Salticidae) from Queensland: utilization of webs and predatory versatility. *Journal of Zoology* 196: 255–293.
+Jackson, R. R. & Blest, A. D. (1982). The biology of *Portia fimbriata*, a web-building jumping spider (Araneae, Salticidae) from Queensland: utilization of webs and predatory versatility. *Journal of Zoology* 196(2): 255–293. doi:10.1111/j.1469-7998.1982.tb03504.x
 
 Jackson, R. R. & Hallas, S. E. A. (1986a). Comparative biology of *Portia africana*, *P. albimana*, *P. fimbriata*, *P. labiata*, and *P. shultzi*, araneophagic, web-building jumping spiders (Araneae: Salticidae): utilisation of webs, predatory versatility, and intraspecific interactions. *New Zealand Journal of Zoology* 13: 423–489. doi:10.1080/03014223.1986.10422978
 
@@ -110,7 +110,7 @@ Takács-Vágó, H., Szűts, T. & Szabó, K. (2026). New data on jumping spiders 
 
 Töpfer-Hofmann, G., Cordes, D. & von Helversen, O. (2000). Cryptic species and behavioural isolation in the *Pardosa lugubris* group (Araneae, Lycosidae), with description of two new species. *Bulletin of the British Arachnological Society* 11(7): 257–274.
 
-Wanless, F. R. (1984). A review of the spider subfamily Spartaeinae nom. n. (Araneae: Salticidae) with descriptions of six new genera. *Bulletin of the British Museum (Natural History), Zoology* 46(2): 135–205.
+Wanless, F. R. (1984). A review of the spider subfamily Spartaeinae nom. n. (Araneae: Salticidae) with descriptions of six new genera. *Bulletin of the British Museum (Natural History), Zoology* 46(2): 135–205. doi:10.5962/bhl.part.15964
 
 Whyte, R. & Anderson, G. (2017). *A Field Guide to Spiders of Australia*. CSIRO Publishing, Clayton South <sup class="aq" id="q237"><a href="#qq237">Q237</a></sup>.
 
