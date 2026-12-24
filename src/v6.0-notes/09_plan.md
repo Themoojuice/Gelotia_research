@@ -71,10 +71,15 @@ Every change with its evidence and confidence is in `review/v6.0_correction_ledg
 - **“Photographs taken on 44 days”** could not be reproduced from the files and is now “several dozen days”.
 - **Every older reference checked against its source** (`review/v6.0_reference_check.md`). All exist; about ten sentences were corrected, among them how *Holcolaetis* guards its eggs and which spartaeines have been filmed courting.
 - **Fig. 7I.** The palp timeline was wrong. Male H held both palps up for about 11 s without a break, not 2 s and 4.5 s, and clip 881 has a loss of focus, not a cut.
+- **Clip 927 shows no fly.** The red object is male H’s own chelicerae, as I had said on 7 December; the palp rises once and sinks slowly. Fig. 6F now shows the capture of a small spider on 14 December, wrongly described before as prey held in forceps.
+- **Every draft statement compared with what I have said**, and every prey image looked at again (`review/v6.0_confirmed_facts_check.md`).
+- **Tree 2:** the lost nest was at the lower of its two sites, and a female was on the spot on 20 December.
+- **A third sheet in the low hollow on tree 1** by the morning of 23 December (Fig. 22L).
+- **Lines over nests and debris in front of females** are now described (section 5).
 - **Fig. 6H is not prey.** The object hung in the silk at the same spot from 8 to 19 December.
 - **The planthopper wax came after the female beside it**, between 1 and 3 December, and was probably an egg mass.
 - **Raised palps in two more jumping spiders**, *Cosmophasis umbratica* and *Orsima ichneumon*, in fights between males.
-- **Dated record:** eight clips of December added, two tree 4 nests untangled, a swollen female high on tree 2 on 22 December, and male H’s display of 26 October, 08:17.
+- **Dated record:** eight clips of December added, two tree 4 nests untangled, a swollen female on tree 2 on 22 December, and male H’s display of 26 October, 08:17.
 - Clip counts (144), record days (97; 16 with adult males) and Figs 23–25.
 
 </div>
