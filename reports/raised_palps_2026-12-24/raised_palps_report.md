@@ -6,6 +6,8 @@
 
 **Corrected in the third pass (25 December).** I had suggested, at about 30%, that Harry's pose was mainly a threat, possibly at his own reflection. I wrote that without checking it against what Brendan had already confirmed, or against who else was in the clips. It does not hold up; see [Who was Harry displaying to?](#who-was-harry-displaying-to) That pass also covers the male clips I had not looked at, adds one more display clip, and withdraws the "cut" in clip 881.
 
+**Corrected in the fourth pass (25 December).** I described Harry's legs in clip 881 as "level" and "near vertical" without checking that the clip was the right way up. It shows the same branch as IMG_0906, and one of the two is upside down. I could not establish which, so those words are gone and the legs are now described against his own body. See [Which way up is clip 881?](#which-way-up-is-clip-881)
+
 ## Answers
 
 **1. Does any other spider raise its palps above its eyes and hold them there, as male *Gelotia* does?** Yes. Courting males of several *Pardosa* wolf spiders (Lycosidae) do. So do males of two jumping spiders outside the Spartaeinae, but in fights with other males, not in courtship. Within the Spartaeinae I found no match.
@@ -26,7 +28,7 @@
 
 ## The pose being matched
 
-From Harry's frames: palp shafts vertical, dark bulbs above the top of the carapace and so above the anterior median eyes, held still. See [Fig. 6A](https://github.com/Themoojuice/gelotia_research/blob/main/drafts/v5.0/fig/f06a.jpg) and [Video S2](https://github.com/Themoojuice/gelotia_research/blob/main/drafts/v5.4/vid/sv02_maleH_875.mp4). Draft v5.9 gives both palps up for 2 s, then 4.5 s, and one palp up for 15 s, in one clip, and both up for the last 5 s of another (at least 7 s in all, see clip 881 below).
+"Up" here means towards the spider's own back, not away from the ground. From Harry's frames: palp shafts at right angles to the top of the carapace, dark bulbs above the top of the carapace and so above the anterior median eyes, held still. See [Fig. 6A](https://github.com/Themoojuice/gelotia_research/blob/main/drafts/v5.0/fig/f06a.jpg) and [Video S2](https://github.com/Themoojuice/gelotia_research/blob/main/drafts/v5.4/vid/sv02_maleH_875.mp4). Draft v5.9 gives both palps up for 2 s, then 4.5 s, and one palp up for 15 s, in one clip, and both up for the last 5 s of another (at least 7 s in all, see clip 881 below).
 
 In other frames, such as [Fig. 7A](https://github.com/Themoojuice/gelotia_research/blob/main/drafts/v5.0/fig/f07a.jpg), the palps sit in front of the face and cover the eyes. The display therefore includes both positions, and the paper should name them separately.
 
@@ -69,18 +71,38 @@ Brendan suggested this on 24 December. **Partly, and in one clip.**
 
 ![Harry, clip 881, with both palps up](harry_clip881_legs_and_palps.jpg)
 
-- With both palps up, one front leg is straight and level, off the branch, while a leg on the other side stands near vertical (about 75°).
-- The level leg holds for about 0.4 s from the start of the clip, then sinks. Harry may have held it longer before the clip begins. From 0:06.5, when the picture is sharp again, a front leg on that side is still extended, pointing slightly down and towards the camera, for about 5 s.
-- The vertical leg stays up for at least 2.5 s and is still up from 0:06.5 to the end. Between the two the camera loses focus. Draft v5.9 calls this a cut and I repeated it; stepping through the frames I see a focus hunt with no jump in the picture (largest frame-to-frame change score 0.025 out of 1). If so, he held that leg up for about 11 s.
-- So both species combine raised palps with straight, lifted legs. *P. saltans* spreads the pair evenly; Harry's are uneven, one level and one up.
+- With both palps up, one front leg is held straight out in front, off the branch. A leg on the other side is lifted past the top of his carapace, away from the branch he is standing on, at about 75° to the picture's horizontal.
+- The forward leg holds for about 0.4 s from the start of the clip, then sinks. Harry may have held it longer before the clip begins. From 0:06.5, when the picture is sharp again, a front leg on that side is still extended, pointing slightly towards the branch and the camera, for about 5 s.
+- The lifted leg stays up for at least 2.5 s and is still up from 0:06.5 to the end. Between the two the camera loses focus. Draft v5.9 calls this a cut and I repeated it; stepping through the frames I see a focus hunt with no jump in the picture (largest frame-to-frame change score 0.025 out of 1). If so, he held that leg up for about 11 s.
+- So both species combine raised palps with straight, lifted legs. *P. saltans* spreads the pair evenly; Harry's are uneven, one forward and one lifted over his back. His angles to the ground are unknown, so they cannot be compared with the 25-30° measured for *P. saltans*.
 
-Leg identity: the level one is a first leg (moderate confidence; it is the foremost on that side). The vertical one could be a first or second leg, because its base is hidden behind the carapace. The draft calls it a first leg.
+Leg identity: the forward one is a first leg (moderate confidence; it is the foremost on that side). The lifted one could be a first or second leg, because its base is hidden behind the carapace. The draft calls it a first leg.
+
+### Which way up is clip 881?
+
+**Not settled.** Clip 881 and [IMG_0906](https://drive.google.com/file/d/1bwYtn2LLs_-hUr90M-CH-YlQZpNRNFyf/view) share the branch, the knot, the blue loop and its strands, and match only when one is turned 180° (about 98% sure).
+
+![Clip 881 beside IMG_0906 as it plays and turned 180°](harry_881_vs_IMG0906_orientation.jpg)
+
+| Evidence | Points to | Weight |
+|---|---|---|
+| IMG_0906 is an untouched iPhone file whose rotation tag says upright portrait. As it plays, Harry hangs under the branch | 881 upside down | Weakened by the next row |
+| IMG_0909 and IMG_0914, filmed 6 minutes apart, carry the same tag, yet what looks like the same white printed pot has its ragged end at the top in one and at the bottom in the other. Either the enclosure was turned over or the tag missed the phone being inverted | The tag cannot decide this | Moderate; the two clips may show different sides of the pot |
+| The blue loop stands clear of the branch on Harry's side, as a slack loop hung from above would | 881 upside down | Weak; stiff plastic would do the same either way |
+| In IMG_0906 as it plays, the brighter light falls on the branch from below. Turned over, it falls from above | 881 right way up | Weak; the light source is not in view |
+| 881 is an edited export with no rotation tag | Nothing | None |
+
+I lean about 55 to 45 towards 881 being upside down, which is close to a coin toss. The unedited original of 881 would probably decide it. It is not among the Drive videos from 22 October to 8 November, nor in the local Gelotia_vids folder. I found no falling drop, hanging thread or wider shot of the enclosure that shows which way is down. About 70 of the photographs from those weeks would not download, so one of them may still show it.
+
+**What this changes.** If 881 is upside down, the leg I called near vertical was pointing at the ground. It was still held out over his back, away from the branch, for about 11 s. Relative to his body it was lifted either way, and so were the palps. What cannot be claimed is "level", "vertical" or any angle to the ground.
+
+**Other clips.** Nothing in the report about 875, 879 or 927 depends on gravity: palps are judged against the carapace, and Sally2's position against the branch or the way he faces. In 875 he stands over leaf litter and pebbles, so it is very probably the right way up (about 90%; also an edited export with no tag).
 
 **It does not always go with raised palps.** I sampled ten male clips as still frames, then the rest (second table):
 
 | Clip | Palps | First legs |
 |---|---|---|
-| [881, Harry](https://drive.google.com/file/d/1IaarakQ5PFXRNG_dHFv8MtRw6vaQntjd/view) | Both up | One straight and level, one leg near vertical |
+| [881, Harry](https://drive.google.com/file/d/1IaarakQ5PFXRNG_dHFv8MtRw6vaQntjd/view) | Both up | One straight out in front, one leg lifted over the back |
 | [875, Harry](https://drive.google.com/file/d/1Nuq0GgHDswxlLHm-PwrLtc5hylS9lUIU/view) | Up, longest display | Bent down to the branch. Not held out |
 | [879, Harry with Sally2 near](https://drive.google.com/file/d/1AnpeVn_rnSjbllW4mvQBbmuo87XGo6zS/view) | Both up, then one | From 0:29 to at least 0:36 the near one is stretched forward and low over silk. It looks like support, not display |
 | [927, Harry](https://drive.google.com/file/d/1bLWF4XWcM3th3WPwzjrH5w3WAzVd0wAe/view) | One up for long periods | Arched down to the floor |
@@ -91,7 +113,7 @@ Leg identity: the level one is a first leg (moderate confidence; it is the forem
 | [Wild male, 6 Jun 2026](https://drive.google.com/file/d/1KPQzaQTxp-bYCq5-YU415SJhNZ-q46ln/view) | Low | Bent |
 | [Second captive male](https://drive.google.com/file/d/1eJdgmlh1l636ynjS1IfE0RD7ves3BRGD/view) | Low | Bent; one lifted while turning |
 
-Confidence that a male *Gelotia* can hold a front leg straight out with both palps up: about 90%, limited by one clip of one captive male. Confidence that it is a regular part of the display: about 35%, because the longest display (875) lacks it. No female is in frame in 881.
+Confidence that a male *Gelotia* can hold a front leg straight out with both palps up: about 90%, limited by one clip of one captive male. This does not depend on which way up the clip is. Confidence that it is a regular part of the display: about 35%, because the longest display (875) lacks it. No female is in frame in 881.
 
 **The other male clips.** Sampled at 0.5 to 4 frames per second, so a flick of the palps shorter than about a second could be missed.
 
@@ -131,7 +153,7 @@ So a straight front leg together with raised palps still rests on clip 881 alone
 | Clip | Sally2 | Reflecting wall in his line of sight |
 |---|---|---|
 | [875](https://drive.google.com/file/d/1Nuq0GgHDswxlLHm-PwrLtc5hylS9lUIU/view) | **Yes.** Brendan confirmed on 7 December that Fig. 6A-C shows Harry from behind, courting Sally2; 6A and 6B match this clip. A second animal is also on film: an out-of-focus shape with a bent leg moves along the far side of the branch ahead of him, 0:01-0:05, while both his palps are up or one is briefly lowered | None visible; the background is too blurred to exclude one |
-| [881](https://drive.google.com/file/d/1IaarakQ5PFXRNG_dHFv8MtRw6vaQntjd/view) | **Yes, by Brendan's account** (Fig. 6C is this clip). Not in frame | None visible in front of him. The camera is looking through a droplet-covered wall |
+| [881](https://drive.google.com/file/d/1IaarakQ5PFXRNG_dHFv8MtRw6vaQntjd/view) | **Yes, by Brendan's account** (Fig. 6C is this clip). Not in frame | None visible in front of him. The camera is looking through a wall with out-of-focus pale spots, which I earlier called droplets; they may be ventilation holes |
 | [879](https://drive.google.com/file/d/1AnpeVn_rnSjbllW4mvQBbmuo87XGo6zS/view) | **Yes.** A paler spider is in frame at 0:15-0:22 and 0:39-0:40. Following the camera's pan, she is on the side he faces, about 2 to 3 of his body lengths away, foot to foot. She faces him at 0:21 | He stands on a clear surface that shows a faint image beneath him, not in front |
 | [IMG_0906](https://drive.google.com/file/d/1bwYtn2LLs_-hUr90M-CH-YlQZpNRNFyf/view) | Not in frame. [IMG_0909](https://drive.google.com/file/d/1GK2QsWtNdla2-EBrsIHC9TOvzbyR4Dfj/view), eight minutes later, pans from her to him in what looks like the same enclosure | None visible; dry plant matter in front |
 | [927](https://drive.google.com/file/d/1bLWF4XWcM3th3WPwzjrH5w3WAzVd0wAe/view) | **No.** Alone, by Brendan's account of 8 December; holding a fly | Reflective floor below him. The one clip where a reflection stays possible (about 20%) |
@@ -142,7 +164,7 @@ So a straight front leg together with raised palps still rests on clip 881 alone
 
 - **875:** about 90% that the moving shape is an animal, because it moves while the branch does not. About 80% that it is Sally2; blur is the only doubt, and it fits Brendan's account. Draft v5.9 says she is not in frame in 875. That should change.
 - **879:** about 85% that the paler spider is Sally2, from the two-animal enclosure and her colour. The distance assumes both are on the same surface and the zoom did not change.
-- **IMG_0906 is a display clip nobody had logged as one.** He hangs under the branch; the frames below are turned the right way up. It was filmed at 08:17 on 26 October, the morning after the recorded mating and 13 minutes before Sally2 lunged at him in [IMG_0914](https://drive.google.com/file/d/1D8JlkN0r-NQJHEMAQfsmwq7nX-Lhr7zU/view).
+- **IMG_0906 is a display clip nobody had logged as one.** In the file as it plays he hangs under the branch. The frames below are turned 180° to put his back at the top, which is not a claim about gravity. It was filmed at 08:17 on 26 October, the morning after the recorded mating and 13 minutes before Sally2 lunged at him in [IMG_0914](https://drive.google.com/file/d/1D8JlkN0r-NQJHEMAQfsmwq7nX-Lhr7zU/view).
 
 ![IMG_0906, palps going up and held](harry_IMG0906_palps_up.jpg)
 
@@ -167,13 +189,13 @@ So a straight front leg together with raised palps still rests on clip 881 alone
 
 Draft v5.9, Discussion, "How males find sedentary females". Replace the sentence beginning "Palps raised above the carapace and held there":
 
-> Raised, motionless palps are not unique to *Gelotia* among spiders. Courting males of the wolf spiders *Pardosa saltans* and *P. baehrorum* raise both palps until they stand erect above the head (Töpfer-Hofmann et al. 2000: figs 7-12), and *P. saltans* does so with its first legs stretched out to the sides. In jumping spiders, males of *Cosmophasis umbratica* (Lim & Li 2004) and *Orsima ichneumon* (Wee et al. 2017) hold the palps almost vertical while fighting other males. I have found no published description, photograph or film of the posture in another spartaeine; the "raised" palps of *Portia* are folded, with the tips pointing down beside the chelicerae (Jackson & Hallas 1986a: fig. 30). When male H did this in captivity a female was with him, by observation and in part on film. In one clip he also held a front leg straight and level while both palps were raised, but in his longest display the legs stayed bent.
+> Raised, motionless palps are not unique to *Gelotia* among spiders. Courting males of the wolf spiders *Pardosa saltans* and *P. baehrorum* raise both palps until they stand erect above the head (Töpfer-Hofmann et al. 2000: figs 7-12), and *P. saltans* does so with its first legs stretched out to the sides. In jumping spiders, males of *Cosmophasis umbratica* (Lim & Li 2004) and *Orsima ichneumon* (Wee et al. 2017) hold the palps almost vertical while fighting other males. I have found no published description, photograph or film of the posture in another spartaeine; the "raised" palps of *Portia* are folded, with the tips pointing down beside the chelicerae (Jackson & Hallas 1986a: fig. 30). When male H did this in captivity a female was with him, by observation and in part on film. In one clip he also held a front leg straight out in front, and another leg lifted over his back, while both palps were raised, but in his longest display the legs stayed bent.
 
 If the paper describes the footage as new, use:
 
 > Courtship and mating have been filmed in at least two other spartaeines, *Brettus cingulatus* (Pai & Hill 2020) and *Neobrettus tibialis* (Hou et al. 2026); to my knowledge these are the first such recordings for *Gelotia*.
 
-**Corrections to v5.9.** "Female C is not in frame in 875" should become "a second spider, probably female C, moves behind a branch in 875". The "cut" in clip 881 looks like a loss of focus. The sentence on displaying to his reflection should apply to clip 927 only, if it is kept. The draft also says the raised palps "have a near-equivalent in *Portia*". Having seen the figure, I would drop that too.
+**Corrections to v5.9.** "Female C is not in frame in 875" should become "a second spider, probably female C, moves behind a branch in 875". The "cut" in clip 881 looks like a loss of focus. Any description of a leg in 881 as vertical or level should be reworded against his body. The sentence on displaying to his reflection should apply to clip 927 only, if it is kept. The draft also says the raised palps "have a near-equivalent in *Portia*". Having seen the figure, I would drop that too.
 
 ## How widely I searched
 
@@ -188,6 +210,7 @@ This cannot prove the pose is absent elsewhere. A still photograph catches a few
 
 - My first pass missed the jumping spider fights because I searched for courtship. Male contests in other species have still not been searched properly.
 - The reflection idea was posted before I had checked who was present in each clip.
+- I turned IMG_0906 over for the figure and called that the right way up, although I had noticed it shared a branch with 881. I should have tested both then.
 - On my earlier pass I missed the second animal in clip 875 and never opened IMG_0906, which the clip log marks only as out of focus.
 - Lim & Li, Wee et al., Li et al., Nelson & Jackson and Hou et al. were read through a page summariser. Check wording and page numbers against the PDFs before citing.
 
