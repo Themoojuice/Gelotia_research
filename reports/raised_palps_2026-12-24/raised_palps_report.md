@@ -92,7 +92,7 @@ Leg identity: the forward one is a first leg (moderate confidence; it is the for
 | In IMG_0906 as it plays, the brighter light falls on the branch from below. Turned over, it falls from above | 881 right way up | Weak; the light source is not in view |
 | 881 is an edited export with no rotation tag | Nothing | None |
 
-I lean about 55 to 45 towards 881 being upside down, which is close to a coin toss. The unedited original of 881 would probably decide it. It is not among the Drive videos from 22 October to 8 November, nor in the local Gelotia_vids folder. I found no falling drop, hanging thread or wider shot of the enclosure that shows which way is down. About 70 of the photographs from those weeks would not download, so one of them may still show it.
+I lean about 55 to 45 towards 881 being upside down, which is close to a coin toss. The unedited original of 881 would probably decide it. It is not among the Drive videos from 22 October to 8 November, nor in the local Gelotia_vids or Gelotia paper folders (every video in both checked). I found no falling drop, hanging thread or wider shot of the enclosure that shows which way is down. About 70 of the photographs from those weeks would not download, so one of them may still show it.
 
 **What this changes.** If 881 is upside down, the leg I called near vertical was pointing at the ground. It was still held out over his back, away from the branch, for about 11 s. Relative to his body it was lifted either way, and so were the palps. What cannot be claimed is "level", "vertical" or any angle to the ground.
 
