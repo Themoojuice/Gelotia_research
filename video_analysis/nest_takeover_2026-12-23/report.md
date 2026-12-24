@@ -27,18 +27,20 @@ The clips support a figure and a passage in the main paper. Whether it becomes a
 - **Contact:** none in the clips seen. The closest approach is about 2 body lengths at 18:06:10.
 - **Still to be seen:** the eviction, his dance, her winning, his departure. These rest on Brendan's eyewitness account for now.
 
-## Were there eggs? Unresolved
+## Were there eggs? Unresolved, and nobody saw any
+
+Brendan confirmed on 25 December that he judged she had laid again and did not see eggs. His account and the film therefore agree on what was observed: a female back on a sheet that looked denser than in the morning. Whether eggs lay under it is still open. "Took the eggs hostage" in his first message was his reading of the scene, not a sighting of eggs.
 
 What Brendan said on film, clip 175627 at 5:42 to 6:01 (18:02:09 to 18:02:28): "Interesting, very interesting, look at that. She's re-laid. That was holier than the bloody Pope's nightgown this morning. And oh shit, the male is still fucking here." Two speech models agree on the sense; exact wording is moderate confidence.
 
 | For a new clutch | Against |
 |---|---|
-| He saw the nest directly, morning and evening, and judged that she had re-laid | Moulted young were in this nest on 12 December, and only cast skins showed on 19 December |
+| He saw the nest directly, morning and evening, and judged from its look that she had re-laid. He did not see eggs | Moulted young were in this nest on 12 December, and only cast skins showed on 19 December |
 | The female was back on the sheet, stayed there while the male approached, and turned to face him | The crescent edge, the gap and the lower oval opening are in the same places at 10:34 and 18:14 on the 23rd |
 | Eggs under dense silk would not show at 720p | No egg can be made out in any frame |
 | | A full abdomen at 18:31 fits a female that has not just laid, though it also fits one that has fed |
 
-My lean is that there was no new clutch, at about 75%. That is judgement from soft frames, not a finding. The sharper look of the silk at 18:14 cannot be used either way, because the morning frames are softer. No still photograph of this nest from 20 to 24 December is on Drive; the comparison uses video from 22 December 19:09 and 23 December 10:34, 18:14 and 18:36 (`nest_22-23_dec_registered.jpg`).
+My lean is that there was no new clutch, at about 80%. It was 75% while his remark could still have meant a sighting. That is judgement from soft frames, not a finding. A denser sheet can also mean she had added silk without laying. Clips 7 and 183232 and any later ones are to be searched for eggs directly. The sharper look of the silk at 18:14 cannot be used either way, because the morning frames are softer. No still photograph of this nest from 20 to 24 December is on Drive; the comparison uses video from 22 December 19:09 and 23 December 10:34, 18:14 and 18:36 (`nest_22-23_dec_registered.jpg`).
 
 ## Timeline
 
