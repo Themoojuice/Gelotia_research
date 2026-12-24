@@ -18,6 +18,8 @@ Atlas of Living Australia (2026). Occurrence records of *Mintonia*, *Gelotia* an
 
 Banerjee, I., Caleb, J. T. D. & Hill, D. E. (2019). New observations of the jumping spider *Neobrettus tibialis* (Araneae: Salticidae: Spartaeini) in West Bengal, India. *Peckhamia* 198.1: 1–9. doi:10.5281/zenodo.7170587
 
+Bui, V. B., Tran, D. T., Phan, Q. T. & Hoang, Q. D. (2026). New insights into two spartaeine genera, *Neobrettus* Wanless, 1984 and *Gelotia* Thorell, 1890 (Araneae, Salticidae). *ZooKeys* 1299: 183–192. doi:10.3897/zookeys.1299.219838
+
 Cerveira, A. M. & Jackson, R. R. (2013). Love is in the air and on the ground: olfactory and tactile cues elicit visual courtship behavior by *Cyrba* males (Araneae: Salticidae). *Journal of Arachnology* 41(3): 374–380. doi:10.1636/Hi12-42.1
 
 Cerveira, A. M., Nelson, X. J. & Jackson, R. R. (2021). Spatial acuity-sensitivity trade-off in the principal eyes of a jumping spider: possible adaptations to a ‘blended’ lifestyle. *Journal of Comparative Physiology A* 207(3): 437–448. doi:10.1007/s00359-021-01486-2
