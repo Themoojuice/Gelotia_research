@@ -1,6 +1,6 @@
 # What your *Gelotia* say about jumping spider evolution, and what they don't
 
-For Brendan. Written overnight, 24–25 December 2026, against draft v5.9. A proposed Discussion passage is in [`discussion_passage.md`](discussion_passage.md). The draft itself is untouched.
+For Brendan. Written on the night of 24 December 2026, against draft v5.9. A proposed Discussion passage is in [`discussion_passage.md`](discussion_passage.md). The draft itself is untouched.
 
 **How to read the marks.** *Checked* means I read the paper, its abstract or its catalogue record; the reference list says which. *Recalled* means from memory. *Judgement* means mine, and arguable.
 
@@ -81,9 +81,9 @@ Being eaten works differently. It removes rivals, so the survivors face *less* c
 
 **Harry, then, needs correcting.** You wrote that males may fail their first attempt and be eaten at once, "as I have observed before". The draft's dates say otherwise: he mated on 25 October, escaped a lunge at 08:31 on the 26th, and was eaten later that day. He may well have fathered Sally2's clutch. If you saw a different male killed on a first approach, it is not in the draft and it should be. Steve and Ron were both housed with the same female and she ate neither. One in three, with one female in a box, tells us that it happens and nothing about how often. In *P. johnsoni* it was under 1% of 1,834 encounters (draft reference, Jackson 1980).
 
-**The takeover on 23 December.** The famous precedent is *Stegodyphus lineatus*, where males throw out egg sacs so the female must lay again with their sperm. They caused 33% of egg losses among 278 females [25]. Would it pay a male *Gelotia*? Only if three things hold: the female will mate again, his sperm beats what she has stored, and the clutch is worth destroying. The first is plausible. The second is unknown, and in salticids that remate the first male often seems to win (draft reference, Cerveira & Jackson 2013). The third looks false here: the film shows no eggs, and it is about 80% likely that there was no new clutch. The film does not show the eviction or how it ended; those rest on your account.
+**The takeover on 23 December.** The famous precedent is *Stegodyphus lineatus*, where males throw out egg sacs so the female must lay again with their sperm. They caused 33% of egg losses among 278 females [25]. Would it pay a male *Gelotia*? Only if three things hold: the female will mate again, his sperm beats what she has stored, and the clutch is worth destroying. The first is plausible. The second is unknown, and in salticids that remate the first male often seems to win (draft reference, Cerveira & Jackson 2013). The third is in dispute. You thought eggs were probably damaged. No egg can be made out in the clips examined so far, and the footage analysis put it at about 80% that there was no new clutch. The eviction and the ending rest on your account, and two of your seven clips from that evening had not been found on Drive when I wrote this. They could change the answer.
 
-So my reading is that he was after her or her site, not her eggs (*judgement, about 70%*). A nest is where females reliably are. Ron nosing around the low nest on tree 1 fits the same reading.
+So my reading is that he was after her or her site, not her eggs (*judgement, about 65%; the two missing clips are the main doubt*). A nest is where females reliably are. Ron nosing around the low nest on tree 1 fits the same reading.
 
 ## 4. Did the eyes come first?
 
