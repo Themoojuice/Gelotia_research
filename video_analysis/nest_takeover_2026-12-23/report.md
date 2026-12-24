@@ -4,7 +4,7 @@ GPS -16.8995, +145.7081 (file metadata of the 18:11 to 18:41 clips). Times are A
 
 ## Status
 
-Interim. Brendan confirmed on 24 December that seven clips make up the encounter. Five are here. Clips 6 (0:56) and 7 (3:54, `20261223_182032.mp4`) were not on Drive at 23:20 on 24 December. They fall between 18:15 and 18:29, when the male got onto the nest, so everything below about the eviction, displays and contact applies only to the clips seen so far.
+Interim. Brendan confirmed on 24 December that seven clips make up the encounter. Five are here. Clip 6 (0:56) was not found on Drive at 09:05 on 25 December. Clip 7 (3:54, `20261223_182032.mp4`) is on Drive, but Google refused the download with a quota error at 08:01 and 09:05, so no frame of it has been seen. They fall between 18:15 and 18:29, when the male got onto the nest, so everything below about the eviction, displays and contact applies only to the clips seen so far.
 
 | His number | File | Length | On Drive |
 |---|---|---|---|
@@ -13,10 +13,10 @@ Interim. Brendan confirmed on 24 December that seven clips make up the encounter
 | 3 | 20261223_180525 | 1:53 | Yes |
 | 4 | 20261223_181134 | 1:31 | Yes |
 | 5 | 20261223_181320 | 1:55 | Yes |
-| 6 | not known | 0:56 | No |
-| 7 | 20261223_182032 | 3:54 | Uploading |
+| 6 | not known | 0:56 | Not found |
+| 7 | 20261223_182032 | 3:54 | Yes, download refused, [not watched](https://drive.google.com/file/d/1FHEZmO4MQlaEIPuLgeoAzsk2b3SP5HRj/view) |
 
-His gallery also shows clips of 1:09, 0:41 and 0:50 filmed between 18:31 and 18:41, and seven later ones (0:58, 2:43, 0:41, 2:05, 2:12, 0:54, 0:55). None is on Drive yet. The later ones may show the ending.
+His gallery also shows clips of 1:09, 0:41 and 0:50 filmed between 18:31 and 18:41, and seven later ones (0:58, 2:43, 0:41, 2:05, 2:12, 0:54, 0:55). The 1:09 clip is probably [`20261223_183232.mp4`](https://drive.google.com/file/d/19iQX20WbOWxpa4FXswNe4ulXt7xZXtdq/view) (18:32:32), because its 827 MB at the data rate of 183644 works out at about 70 seconds. It is on Drive, its download was refused at 09:05 on 25 December, and it has not been watched. The others were not found. The later ones may show the ending.
 
 ## Verdict so far
 
@@ -115,7 +115,19 @@ Novelty, as judgement:
 
 At 2 to 3 frames per second a movement shorter than about half a second could be missed. Every-frame viewing was of reduced crops, so very small leg or palp movements could still be missed. Morning clips were covered at 1 to 2 frames per second or slower, and the two edited midday exports at 2 per second. The morning photographs (104030, 104039, 104339, 104341, 104343, 104344) were opened: a male on the trunk edge in four, and nothing useful for the nest.
 
+## Two edited exports from 23 December
+
+| File | Length | Exported | What it shows |
+|---|---|---|---|
+| [MacroCut_1000307540](https://drive.google.com/file/d/1f7SlIB02JdBnQ1SFUxq2nTs9TDBaWkD1/view) | 1:27 | 13:26:31 | Male *Gelotia* in macro on red-brown bark. From about 1:15 to the end he is beside or on silk, with a pale silk patch under him at 1:24 to 1:27 |
+| [MacroCut_1000307483](https://drive.google.com/file/d/1Pj2sK8h98lEADBypnrXdu8hjzON2ecW1/view) | 0:49 | 13:32:33 | Male *Gelotia* in macro on mossy bark, warm colour grade, no nest seen |
+
+Both were viewed at 2 frames per second. No female is in either. Their metadata gives the export time only, so the filming date is not known. Both were exported more than four hours before the evening encounter and cannot show it. Frame matching found no convincing source among the five morning clips from 10:36 to 10:44. They may come from originals that have not been found. The silk in the first is not matched to the tree 3 nest, and the male is not matched to the evening male.
+
 ## Corrections made along the way
+
+- Clip 7 finished uploading at about 01:09 on 25 December and was missed at 02:46, because the search filtered on creation date and Drive dates a file from when its upload began.
+- The two edited exports above were watched on 24 December but not listed by name, so another check counted them as unwatched.
 
 - An early working note called the "_ai" files enhanced. They are Brendan's 10 fps conversions.
 - An early count of 17 clips was wrong. One was a duplicate upload.
