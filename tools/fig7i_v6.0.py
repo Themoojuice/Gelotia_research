@@ -8,7 +8,7 @@ f,ax=plt.subplots(figsize=(10.4,3)); f.subplots_adjust(left=.13,right=.99,top=.8
 for y,(n,s) in enumerate(rows):
     for a,b,c in s: ax.barh(y*1.15,b-a,left=a,height=.42,color=c or 'white',hatch=None if c else '///',edgecolor='white' if c else '#999',lw=1.5)
 L='#33708f'
-for y,a,b,t in ((1,0,2.7,'one leg vertical in the picture'),(1,6.3,11.6,''),(2,0,51,'leg I forward, raised')):
+for y,a,b,t in ((1,0,2.7,'one leg lifted over the back'),(1,6.3,11.6,''),(2,0,51,'leg I forward, raised')):
     ax.plot([a,b],[y*1.15+.29]*2,color=L,lw=2.5,solid_capstyle='butt')
     ax.text(a+.3,y*1.15+.34,t,color=L,va='top',fontsize=9)
 ax.set_yticks([0,1.15,2.3],[r[0] for r in rows]); ax.set_ylim(2.95,-.35); ax.set_xlim(0,52); ax.tick_params(axis='y',length=0)
