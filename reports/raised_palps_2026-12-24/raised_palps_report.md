@@ -4,6 +4,8 @@
 
 **Corrected in this update.** The first version said I had found no other jumping spider with raised palps, and gave *Brettus* as the only other spartaeine filmed. Both were wrong. Males of at least two jumping spiders, *Cosmophasis umbratica* and *Orsima ichneumon*, hold the palps almost vertical when fighting other males, and *Neobrettus tibialis* was also filmed courting and mating. The update adds a section on the first legs.
 
+**Corrected in the third pass (25 December).** I had suggested, at about 30%, that Harry's pose was mainly a threat, possibly at his own reflection. I wrote that without checking it against what Brendan had already confirmed, or against who else was in the clips. It does not hold up; see [Who was Harry displaying to?](#who-was-harry-displaying-to) That pass also covers the male clips I had not looked at, adds one more display clip, and withdraws the "cut" in clip 881.
+
 ## Answers
 
 **1. Does any other spider raise its palps above its eyes and hold them there, as male *Gelotia* does?** Yes. Courting males of several *Pardosa* wolf spiders (Lycosidae) do. So do males of two jumping spiders outside the Spartaeinae, but in fights with other males, not in courtship. Within the Spartaeinae I found no match.
@@ -24,7 +26,7 @@
 
 ## The pose being matched
 
-From Harry's frames: palp shafts vertical, dark bulbs above the top of the carapace and so above the anterior median eyes, held still. See [Fig. 6A](https://github.com/Themoojuice/gelotia_research/blob/main/drafts/v5.0/fig/f06a.jpg) and [Video S2](https://github.com/Themoojuice/gelotia_research/blob/main/drafts/v5.4/vid/sv02_maleH_875.mp4). Draft v5.9 gives both palps up for 2 s, then 4.5 s, and one palp up for 15 s, in one clip, and both up for the last 5 s of another.
+From Harry's frames: palp shafts vertical, dark bulbs above the top of the carapace and so above the anterior median eyes, held still. See [Fig. 6A](https://github.com/Themoojuice/gelotia_research/blob/main/drafts/v5.0/fig/f06a.jpg) and [Video S2](https://github.com/Themoojuice/gelotia_research/blob/main/drafts/v5.4/vid/sv02_maleH_875.mp4). Draft v5.9 gives both palps up for 2 s, then 4.5 s, and one palp up for 15 s, in one clip, and both up for the last 5 s of another (at least 7 s in all, see clip 881 below).
 
 In other frames, such as [Fig. 7A](https://github.com/Themoojuice/gelotia_research/blob/main/drafts/v5.0/fig/f07a.jpg), the palps sit in front of the face and cover the eyes. The display therefore includes both positions, and the paper should name them separately.
 
@@ -68,13 +70,13 @@ Brendan suggested this on 24 December. **Partly, and in one clip.**
 ![Harry, clip 881, with both palps up](harry_clip881_legs_and_palps.jpg)
 
 - With both palps up, one front leg is straight and level, off the branch, while a leg on the other side stands near vertical (about 75°).
-- The level leg holds for about 0.4 s from the start of the clip, then sinks. Harry may have held it longer before the clip begins. After the cut it is still extended, pointing slightly down and towards the camera, for about 5 s.
-- The vertical leg stays up for at least 2.5 s before the cut and is still up afterwards.
+- The level leg holds for about 0.4 s from the start of the clip, then sinks. Harry may have held it longer before the clip begins. From 0:06.5, when the picture is sharp again, a front leg on that side is still extended, pointing slightly down and towards the camera, for about 5 s.
+- The vertical leg stays up for at least 2.5 s and is still up from 0:06.5 to the end. Between the two the camera loses focus. Draft v5.9 calls this a cut and I repeated it; stepping through the frames I see a focus hunt with no jump in the picture (largest frame-to-frame change score 0.025 out of 1). If so, he held that leg up for about 11 s.
 - So both species combine raised palps with straight, lifted legs. *P. saltans* spreads the pair evenly; Harry's are uneven, one level and one up.
 
 Leg identity: the level one is a first leg (moderate confidence; it is the foremost on that side). The vertical one could be a first or second leg, because its base is hidden behind the carapace. The draft calls it a first leg.
 
-**It does not always go with raised palps.** I sampled ten male clips as still frames:
+**It does not always go with raised palps.** I sampled ten male clips as still frames, then the rest (second table):
 
 | Clip | Palps | First legs |
 |---|---|---|
@@ -91,6 +93,30 @@ Leg identity: the level one is a first leg (moderate confidence; it is the forem
 
 Confidence that a male *Gelotia* can hold a front leg straight out with both palps up: about 90%, limited by one clip of one captive male. Confidence that it is a regular part of the display: about 35%, because the longest display (875) lacks it. No female is in frame in 881.
 
+**The other male clips.** Sampled at 0.5 to 4 frames per second, so a flick of the palps shorter than about a second could be missed.
+
+| Clip | Palps | First legs |
+|---|---|---|
+| [IMG_0906, Harry, 26 Oct 2026, 08:17](https://drive.google.com/file/d/1bwYtn2LLs_-hUr90M-CH-YlQZpNRNFyf/view) | **Both raised at 0:00.3-0:00.8 and held until focus is lost at 0:05.** Far bulb above the carapace, near one level with its top | Bent, on the branch |
+| [IMG_0909, Harry and Sally2, 08:25](https://drive.google.com/file/d/1GK2QsWtNdla2-EBrsIHC9TOvzbyR4Dfj/view) | Not raised in the few seconds he is in focus | Bent |
+| [IMG_0914, Harry, then Sally2's lunge, 08:31](https://drive.google.com/file/d/1D8JlkN0r-NQJHEMAQfsmwq7nX-Lhr7zU/view) | Down | Bent |
+| [949, Steve, then Sally2](https://drive.google.com/file/d/1AdHPzk0DV-Hw489M-cZi-pdh_4p96FfV/view) | Forward and apart, not up | Bent |
+| [IMG_1739](https://drive.google.com/file/d/1ZwiIVfbb4n2_ikji0bwFlr5wMv2V24pC/view), [1740](https://drive.google.com/file/d/19yzys8gSL-Z96Om76tpljJYiqIMC6Ste/view), [1741](https://drive.google.com/file/d/1Sz9B5sfrHkYjLO9jtd3xdQS-MAeesvXN/view), probably Ron | Low; feeding in the last two | Bent |
+| [IMG_1940](https://drive.google.com/file/d/1nHo29nGJdX5ccIrRWdXSLKZJzDOiXF6R/view), [1941](https://drive.google.com/file/d/1QB0_-O3wqBEMlEqGZ1qNg8gwHLh1vcKJ/view), Ron, with Sally2 on her nest | Forward; seen from below on the glass in 1940, so height cannot be judged | One reached forward, nearly straight, while walking on the glass |
+| [290904, probably Ron, drinking](https://drive.google.com/file/d/1BRfag8nS-WIr2_cn86IdvSsyIJgAsuhD/view) | Seen from below; height cannot be judged | Out of frame, or grooming |
+| [279022, male, name uncertain](https://drive.google.com/file/d/1VJ0rHrPE6cnAy84HxK0eohzHNIpHYQz_/view) | Pumped alternately, below the eyes | Bent, or stepping |
+| 27 August 2024, on a hand, [a](https://drive.google.com/file/d/134Le29RmK1QHpgyt96UoH6Y8AwTf5fj6/view) and [b](https://drive.google.com/file/d/1mws7R_7N55TOnWgtrjzqk75NdwHNZW-2/view) | Low | One lifted high at about 0:21 in b, probably reaching for the next foothold |
+| 27 December 2024, [a](https://drive.google.com/file/d/1IBHD8rq_HFSKpmsyOAiz4Cgvf7m1XI4h/view) and [b](https://drive.google.com/file/d/1txfF_EvHo9e390EK3vyBR3v8VLaP1DA7/view) | Low | Walking |
+| 29 December 2024, [a](https://drive.google.com/file/d/1OU55p8vZfvjQQDgMJxi80IfNB60W3K2o/view) and [b, edited copy](https://drive.google.com/file/d/1YlVPGhck-PnlnAzbO8EXqlEa0nbr22h_/view) | Low, swung in and out | Bent |
+| 1 January 2025, [subadult](https://drive.google.com/file/d/1l7GdOC1Jp6FPvxae4LJZNQECqAqliz0V/view) and [the raised-palp male a minute later](https://drive.google.com/file/d/1yTn5pg6ZRAzPJm2KTZfh8uas1LIsQPYs/view) | Low | Bent, or walking |
+| [6 January 2025](https://drive.google.com/file/d/1iS7n4xlyH0NGXdf7vPdatofN8Yw5IGEx/view) and [6 June 2026, second clip](https://drive.google.com/file/d/1-4LIsSqyr4LpQmBHe_4CC6gFUTefoalK/view) | Low | Bent, or walking |
+| 23 December 2026, morning, tree 3 male: [10:41](https://drive.google.com/file/d/1L8dvnFnpIWU26DKlBMu7dasO1ZMiQH6p/view), [10:43](https://drive.google.com/file/d/1q0bKZPDRrdU2-IuesQTIzdqFufVHjcHi/view), [10:44:25](https://drive.google.com/file/d/1-JexlHk44fHXhjE90iYqoy7z6jYN-Qub/view), [10:44:54](https://drive.google.com/file/d/11hKjBBkE3OiKnOuyKN1GBPIypoWhyGPE/view) | Low or forward | Bent; reaching while walking |
+| 23 December, on the nest: [18:29](https://drive.google.com/file/d/1WAOqf3w5Rf6IBi7EP1Kk8a3HL5_YyH6A/view) and [18:41](https://drive.google.com/file/d/1yr1kKzvud9JiznOsvGNmFHZfctGc4vcY/view) | 18:29: moving, not raised (below). 18:41: no raise seen | 18:41: one leg stretched straight out over the sheet, at least 0:02-0:06; which leg, and whether it is display or stance, is unclear |
+
+He is too small in the frame to judge in five more clips from 23 December (10:36, 17:56, 18:03, 18:05 and 18:36). Not reached: one subadult clip with no Drive file (lv_0_20250930074006), and the 23 December clips not yet uploaded.
+
+So a straight front leg together with raised palps still rests on clip 881 alone. IMG_0906, like 875, has the palps up and the legs bent. That lowers my confidence that straight legs are a regular part of the display from 35% to about 25%.
+
 **Who else combines the two?**
 
 - *P. saltans* and *P. alacris*: yes, in courtship. In *P. alacris* the first legs are held high while the palps turn (Töpfer-Hofmann et al. 2000: 262).
@@ -98,7 +124,33 @@ Confidence that a male *Gelotia* can hold a front leg straight out with both pal
 - *Euryattus* sp., Queensland: legs and palps both about 45° up and out to the side, rare, just before embracing (Jackson 1985).
 - Spartaeines: courting *Portia labiata* and *P. schultzi* males combine erect first legs with the "raised" palp posture (Jackson & Hallas 1986a, Table 14), but that is the folded one below the eyes. Courting *Neobrettus* males extend the first legs forward with the palps spread, not raised. I found none that does both as Harry does.
 
-**A hypothesis to test.** In the two jumping spiders with near-vertical palps, the pose belongs to fights between males. Harry's could therefore be a threat rather than courtship, possibly at his own reflection in the enclosure. The wild male of 14 November had no female in frame either. A clip of a male facing a female, and one facing a male or a mirror, would separate the two. This is my speculation (about 30% that it is mainly a threat).
+## Who was Harry displaying to?
+
+**To Sally2, in three of his five display clips (875, 879, 881) and probably a fourth (IMG_0906).** The reflection idea now stands at about 5% as the main explanation, down from the 30% I gave to threat in general.
+
+| Clip | Sally2 | Reflecting wall in his line of sight |
+|---|---|---|
+| [875](https://drive.google.com/file/d/1Nuq0GgHDswxlLHm-PwrLtc5hylS9lUIU/view) | **Yes.** Brendan confirmed on 7 December that Fig. 6A-C shows Harry from behind, courting Sally2; 6A and 6B match this clip. A second animal is also on film: an out-of-focus shape with a bent leg moves along the far side of the branch ahead of him, 0:01-0:05, while both his palps are up or one is briefly lowered | None visible; the background is too blurred to exclude one |
+| [881](https://drive.google.com/file/d/1IaarakQ5PFXRNG_dHFv8MtRw6vaQntjd/view) | **Yes, by Brendan's account** (Fig. 6C is this clip). Not in frame | None visible in front of him. The camera is looking through a droplet-covered wall |
+| [879](https://drive.google.com/file/d/1AnpeVn_rnSjbllW4mvQBbmuo87XGo6zS/view) | **Yes.** A paler spider is in frame at 0:15-0:22 and 0:39-0:40. Following the camera's pan, she is on the side he faces, about 2 to 3 of his body lengths away, foot to foot. She faces him at 0:21 | He stands on a clear surface that shows a faint image beneath him, not in front |
+| [IMG_0906](https://drive.google.com/file/d/1bwYtn2LLs_-hUr90M-CH-YlQZpNRNFyf/view) | Not in frame. [IMG_0909](https://drive.google.com/file/d/1GK2QsWtNdla2-EBrsIHC9TOvzbyR4Dfj/view), eight minutes later, pans from her to him in what looks like the same enclosure | None visible; dry plant matter in front |
+| [927](https://drive.google.com/file/d/1bLWF4XWcM3th3WPwzjrH5w3WAzVd0wAe/view) | **No.** Alone, by Brendan's account of 8 December; holding a fly | Reflective floor below him. The one clip where a reflection stays possible (about 20%) |
+
+![Clip 875, second animal behind the branch](harry_clip875_second_spider.jpg)
+
+![Clip 879, the other spider and Harry facing its way](harry_clip879_facing_other_spider.jpg)
+
+- **875:** about 90% that the moving shape is an animal, because it moves while the branch does not. About 80% that it is Sally2; blur is the only doubt, and it fits Brendan's account. Draft v5.9 says she is not in frame in 875. That should change.
+- **879:** about 85% that the paler spider is Sally2, from the two-animal enclosure and her colour. The distance assumes both are on the same surface and the zoom did not change.
+- **IMG_0906 is a display clip nobody had logged as one.** He hangs under the branch; the frames below are turned the right way up. It was filmed at 08:17 on 26 October, the morning after the recorded mating and 13 minutes before Sally2 lunged at him in [IMG_0914](https://drive.google.com/file/d/1D8JlkN0r-NQJHEMAQfsmwq7nX-Lhr7zU/view).
+
+![IMG_0906, palps going up and held](harry_IMG0906_palps_up.jpg)
+
+**Wild males, where there is no glass.** The males of [14 November 2026](https://drive.google.com/file/d/1zDessXFWsnDny6HC8Rxpw-ovJ3bQKebZ/view) and [1 January 2025](https://drive.google.com/file/d/14RtBImpbsZdgr_lnoJy_35zxMdCjbS0O/view) held their palps up on bark. Each had a female photographed or filmed on the same tree within minutes. So the pose does not need a reflection.
+
+**The male under the silk, [18:29 on 23 December](https://drive.google.com/file/d/1WAOqf3w5Rf6IBi7EP1Kk8a3HL5_YyH6A/view), is not doing the same thing.** In 3 s he extends and folds his dark palps one after the other, forward and down in front of the chelicerae. In none of the frames I sampled (about 7 a second) do they rise above the carapace. The first legs are bent. It shows a male waving his palps at a nest with no glass, but it is not the raised pose, and it is too short to say what it is for.
+
+**What is left of the threat idea.** The pose is given towards a female, but a male facing a female who may eat him could be appeasing or warning her as well as courting. Film cannot separate those yet. My estimate that threat is the main function is about 10%; the limit is that no clip shows a male *Gelotia* facing another male.
 
 ## Spartaeine courtship and mating on record
 
@@ -115,13 +167,13 @@ Confidence that a male *Gelotia* can hold a front leg straight out with both pal
 
 Draft v5.9, Discussion, "How males find sedentary females". Replace the sentence beginning "Palps raised above the carapace and held there":
 
-> Raised, motionless palps are not unique to *Gelotia* among spiders. Courting males of the wolf spiders *Pardosa saltans* and *P. baehrorum* raise both palps until they stand erect above the head (Töpfer-Hofmann et al. 2000: figs 7-12), and *P. saltans* does so with its first legs stretched out to the sides. In jumping spiders, males of *Cosmophasis umbratica* (Lim & Li 2004) and *Orsima ichneumon* (Wee et al. 2017) hold the palps almost vertical while fighting other males. I have found no published description, photograph or film of the posture in another spartaeine; the "raised" palps of *Portia* are folded, with the tips pointing down beside the chelicerae (Jackson & Hallas 1986a: fig. 30). In one clip male H also held a front leg straight and level while both palps were raised, but in his longest display the legs stayed bent.
+> Raised, motionless palps are not unique to *Gelotia* among spiders. Courting males of the wolf spiders *Pardosa saltans* and *P. baehrorum* raise both palps until they stand erect above the head (Töpfer-Hofmann et al. 2000: figs 7-12), and *P. saltans* does so with its first legs stretched out to the sides. In jumping spiders, males of *Cosmophasis umbratica* (Lim & Li 2004) and *Orsima ichneumon* (Wee et al. 2017) hold the palps almost vertical while fighting other males. I have found no published description, photograph or film of the posture in another spartaeine; the "raised" palps of *Portia* are folded, with the tips pointing down beside the chelicerae (Jackson & Hallas 1986a: fig. 30). When male H did this in captivity a female was with him, by observation and in part on film. In one clip he also held a front leg straight and level while both palps were raised, but in his longest display the legs stayed bent.
 
 If the paper describes the footage as new, use:
 
 > Courtship and mating have been filmed in at least two other spartaeines, *Brettus cingulatus* (Pai & Hill 2020) and *Neobrettus tibialis* (Hou et al. 2026); to my knowledge these are the first such recordings for *Gelotia*.
 
-**Correction to v5.9.** It says the raised palps "have a near-equivalent in *Portia*". Having seen the figure, I would drop that.
+**Corrections to v5.9.** "Female C is not in frame in 875" should become "a second spider, probably female C, moves behind a branch in 875". The "cut" in clip 881 looks like a loss of focus. The sentence on displaying to his reflection should apply to clip 927 only, if it is kept. The draft also says the raised palps "have a near-equivalent in *Portia*". Having seen the figure, I would drop that too.
 
 ## How widely I searched
 
@@ -135,7 +187,8 @@ This cannot prove the pose is absent elsewhere. A still photograph catches a few
 ## Gaps and errors
 
 - My first pass missed the jumping spider fights because I searched for courtship. Male contests in other species have still not been searched properly.
-- Five more male clips were not checked for leg position: 27 (two clips) and 29 December 2024, 27 August 2024, and the 26 October 2026 lunge.
+- The reflection idea was posted before I had checked who was present in each clip.
+- On my earlier pass I missed the second animal in clip 875 and never opened IMG_0906, which the clip log marks only as out of focus.
 - Lim & Li, Wee et al., Li et al., Nelson & Jackson and Hou et al. were read through a page summariser. Check wording and page numbers against the PDFs before citing.
 
 - Some *Cyrba* thumbnails did not load. Most of the roughly 6,800 spartaeine records have no sex annotation and were not screened.
