@@ -72,6 +72,8 @@ Jackson, R. R. & Hallas, S. E. A. (1986b). Predatory versatility and intraspecif
 
 Jackson, R. R. & Pollard, S. D. (1996). Predatory behavior of jumping spiders. *Annual Review of Entomology* 41: 287–308. doi:10.1146/annurev.en.41.010196.001443
 
+Lim, M. L. M. & Li, D. (2004). Courtship and male–male agonistic behaviour of *Cosmophasis umbratica* Simon, an ornate jumping spider (Araneae: Salticidae) from Singapore. *Raffles Bulletin of Zoology* 52(2): 435–448. doi:10.5281/zenodo.13244299
+
 Maddison, W. P. (2015). A phylogenetic classification of jumping spiders (Araneae: Salticidae). *Journal of Arachnology* 43(3): 231–292. doi:10.1636/arac-43-03-231-292
 
 Manjunath, S., Hill, D. E. & Iyer, N. (2022). Brood cannibalism by *Brettus cingulatus* (Araneae: Salticidae: Spartaeini). *Peckhamia* 272.1: 1–11. doi:10.5281/zenodo.7171498
@@ -113,6 +115,8 @@ Takács-Vágó, H., Szűts, T. & Szabó, K. (2026). New data on jumping spiders 
 Töpfer-Hofmann, G., Cordes, D. & von Helversen, O. (2000). Cryptic species and behavioural isolation in the *Pardosa lugubris* group (Araneae, Lycosidae), with description of two new species. *Bulletin of the British Arachnological Society* 11(7): 257–274.
 
 Wanless, F. R. (1984). A review of the spider subfamily Spartaeinae nom. n. (Araneae: Salticidae) with descriptions of six new genera. *Bulletin of the British Museum (Natural History), Zoology* 46(2): 135–205. doi:10.5962/bhl.part.15964
+
+Wee, R. H. X., Norma-Rashid, Y., Li, D. & Painting, C. J. (2017). Courtship and male–male interaction behaviour of *Orsima ichneumon* (Simon, 1901), an ant-mimicking jumper spider (Arachnida: Salticidae). *Raffles Bulletin of Zoology* 65: 426–439. doi:10.5281/zenodo.5357528
 
 Whyte, R. & Anderson, G. (2017). *A Field Guide to Spiders of Australia*. CSIRO Publishing, Clayton South <sup class="aq" id="q237"><a href="#qq237">Q237</a></sup>.
 

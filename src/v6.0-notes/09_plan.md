@@ -70,6 +70,11 @@ Every change with its evidence and confidence is in `review/v6.0_correction_ledg
 - **Replacement clutches in *Stegodyphus lineatus*:** 11.6 days, not 18.5.
 - **“Photographs taken on 44 days”** could not be reproduced from the files and is now “several dozen days”.
 - **Every older reference checked against its source** (`review/v6.0_reference_check.md`). All exist; about ten sentences were corrected, among them how *Holcolaetis* guards its eggs and which spartaeines have been filmed courting.
+- **Fig. 7I.** The palp timeline was wrong. Male H held both palps up for about 11 s without a break, not 2 s and 4.5 s, and clip 881 has a loss of focus, not a cut.
+- **Fig. 6H is not prey.** The object hung in the silk at the same spot from 8 to 19 December.
+- **The planthopper wax came after the female beside it**, between 1 and 3 December, and was probably an egg mass.
+- **Raised palps in two more jumping spiders**, *Cosmophasis umbratica* and *Orsima ichneumon*, in fights between males.
+- **Dated record:** eight clips of December added, two tree 4 nests untangled, a swollen female high on tree 2 on 22 December, and male H’s display of 26 October, 08:17.
 - Clip counts (144), record days (97; 16 with adult males) and Figs 23–25.
 
 </div>
