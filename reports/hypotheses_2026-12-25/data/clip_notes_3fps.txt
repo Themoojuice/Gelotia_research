@@ -1,0 +1,92 @@
+3fps start-to-end notes
+20240829_082142 orange ant enters 0:15.3 last frame only; no reaction in film
+20241222_112834 on nest: turns ~90+ deg 0:06-0:18, then still. nothing else in frame
+20241222_112956 body still, turns head/front ~40 deg 0:20-0:24
+20241225_152817 on nest edge: turns ~100 deg 0:08-0:20 then still
+20241225_152927 on nest: turns ~180 deg over 0:03-0:27 (left > up > right). nothing visible in frame
+20250106_165348 walking female on moss, palps moving, no silk lines
+20251225_171340,171449 on nest still, 0 turns; a line runs left of her
+20251228_103857,103938,104037 off nest walking, insect(ant) at 0:26-0:48 of 103938 a body length+ away, she faces it 0:30-0:37 then turns away; back to nest: empty nest shown 0:11-0:16 of 104037
+20251228_104134,104230,104311 on nest: 0 body turns; carapace swivels ~30 deg at 0:05 in 104311; line over her back
+20260109_181824 still 0 turns
+20251220_104600/738/812 dark mass at chelicerae, still, carapace turns to camera ~0:00-0:20 of 812
+20261129_132156 (93 s; sheets 1 of 5 seen) eating Jacksonoides, prey abdomen points away; 20261202_152614 eating another jumping spider (big gold-rimmed eyes, dark raptorial front leg), prey face points away from her: hold differs 1 v 1, no head/tail rule
+20261203_172733 Molly clutch through wall: eggs round, no movement 28 s
+20261208_191537 knob girl on sheet: still, 0 turns
+20261210_192807 on sheet: still, 0 turns; tan round object next to abdomen, white tuft behind her; nest unplaced
+20261211_183856 : spider beside big white silk mass with stick (tree 4 nest 2); starts head-down-left?, creeps/turns ~60 deg from 0:10
+20261211_184059 tree4 nest2 gravid female beside white silk mass: body still 52 s; palps cycle repeatedly, first leg/palp re-placed 0:45; 0 turns
+20261214_175533 CAPTURE: Gelotia faces pale spider on glass ~1-1.5 BL away, waits 0:00-0:14.7, strikes ~0:14.9, then holds it to 0:31
+20261215_070412/070517 spiderling walking on acrylic
+strike detail: start 0:14.83 (frame 2 of strip), contact frame 4 (33 ms), both off the wall by frame 5, back at/below start by frame 7-8 (~90 ms after start) = jump, seize, drop; already in log. ends slightly below start: consistent w fall ~60 ms (free fall 17 mm) or dragline
+20261215_070432/070550/070743 indoor spiderling; 070550 at 0:09-0:14.7 it hangs on/handles one taut silk line with first legs and palps, then climbs down it: young use lines as handrails. not a nest line
+20261217_182316 swollen female under fine line, white tuft just below her face; from 0:08 she turns/raises to face out ~60 deg, tuft stays in place on line: FOR fixed debris (check nest)
+20261217_182656 swollen female on bare mossy bark, turns ~80 deg 0:01-0:12 slowly; no prey seen
+17 Dec photos 182211-182820: swollen female, chain of white tufts hanging in lines: at 18:22:11 below her head, 18:22:20 by abdomen, 18:28:13 over carapace. tuft hangs in the lines, she moves past it (clip 182316 shows it live)
+17 Dec 181848-181957: hanging brown spindle again = tree 4 nest 1 object
+17 Dec 181848-181957 bark matched to tree4 nest1 (35 then 1404/264/98 pts); not in S1 table
+20261217_183305 very young female on old eaten-clutch sheet tree 2: still 19 s (site reuse for)
+20261219_153148 6 s, female 2 s then blur. 0 info
+20261219_135813 spiderling on driftwood; stop-turn-go, no prey
+20261219_154319 female with whitish patch on rear of abdomen walks down branch 0:19-0:28; compare with crusted female 17 Dec 1822/1827
+20261222_190648 torch walk, no spiders
+IMG_0914 two animals (log is right, I first missed it): 0:16.0-0:16.3 pale female replaces the darker male on his exact spot; she then turns, 0:35-0:46 opens palps over chelicerae repeatedly = mouthpart cleaning
+IMG_1739 (sheets 1-3) male-like? on driftwood, turns slow; no second animal
+IMG_1740, 1741 spider holding dark prey mass head-down on wood, still 19+34 s: prey dangling at mouth
+IMG_1858, 1859 Sally2 on fresh sheet on rock: 0 turns
+IMG_1739 one male, one palp held out 1:00-1:06
+IMG_1860 Sally2 fresh sheet 27 Nov: 93 s, body stays head-up, shifts ~30 deg; at 0:17-0:27 and 0:49-0:58 head swings to rock and palps/chelicerae work at the sheet edge
+IMG_1864: turns ~180 deg (up>left>down) 0:01-0:21, then head-down working at sheet edge with palps to end
+IMG_1866-1: 84 s; turns ~150 deg in stages (down 0:00 > left 0:28 > up-left 0:48, faces camera 1:02-1:23), palps down at sheet edge; eggs visible through sheet; no other animal
+IMG_1872: leaves sheet to rim 0:00-0:16, back over sheet, works way round ~180+ deg 0:17-0:35; palps/chelicerae at surface
+IMG_1874: turns ~90 deg 0:00-0:12 round the edge, then still
+IMG_1876 (169 s): walks an almost complete circuit of the sheet rim: top edge 0:00, left 0:10-0:35, turns head-down 0:36, underside view over rim 0:42-1:15 facing sheet, moves off below 1:24-2:16, returns 2:18, on rim 2:28-2:47. Eggs show as a pale ball in loose white silk. Palps down on surface most of it. No other animal. = tending/working the rim, turning total > 360
+IMG_1872_03, 1874_02: still.
+SUM Sally2 27 Nov: 6 of 8 clips turn, no trigger visible in any
+IMG_1940, 1941 Sally2 on sheet, head at rim facing out-left, male in same box on wall/wood: she makes 0 turns in both; male pauses, jumps off 0:30 in 1941
+1000272875 male palps raised at 0:00, lowered gradually by ~0:20, then walks off
+1000272881 male palps up whole clip, one first leg up
+1000272949 male 0:00-0:04, then pale female 0:06-0:17 holds first two legs of one side out straight together, lowers at 0:15
+1000272879 male palps held up 0:00-1:01.7 (every time he is in frame), two first legs reaching; female in frame 0:16-0:22
+1000272927 palps forward/low 0:00-0:13, flicked up ~0:13.7-0:14, then sink slowly to ~0:41 : FAST UP, SLOW DOWN? 875 also sinks over 20 s. measure
+927: NO FLY = own chelicerae (93%), same in 879 at 4,33,59 s. Palp: one rise ~1 s from 13.5 (-0.6 to +1.6 eye spacings), slow sink 14.6-40 (1.67 to 0.94), rests on carapace by ~44-51; tracker drifts after 40, dropped from csv. draft "raised again" not seen
+875: palps up at 0, sink to eye level ~20-22 s = second case of slow sink (by eye). 2 clips same male
+279022 male: palps pumped 0:02-0:08, walks
+lv_0_20241228 spiderling along lines 0:01-0:16; Sally on nest 0:17-0:24 still, 0 turns
+20261219_152037 swollen female walking/pausing, palps spread+close ~ every 3 s from 0:20-0:50 (~0.3 Hz)
+IMG_1312 male palps ~ every 3.3 s (0.30 Hz), 0:00-0:31, alone; no slow sink
+303843, 303844 spiderling on wood: keeps swivelling; no prey
+SECOND PASS rest: 20240827_192136/192151 on finger/hand walks, jumps; 20241227_093709/093800 male on bark walking, stops 0:08-0:27, turns head-down; 20241229_110202 male, still 0:24-0:60, palps swing; 20250101_115720 pale female on enclosure wall 21 s: palps lifted alternately ~all clip, legs still; 20250101_120221 female on edge of clear wall: first legs reach up in turn from 0:10-0:33 (reaching, not held)
+20261219_135720 spiderling, stops at wood edge facing out 0:20-0:34, no prey; r1,r2 spiderling + Molly clutch clips: nothing new
+20250101_123244 pale female corner of box, palps wide; jumps 0:08.5
+20250101_142305 female(wild) 74 s: sits by a hole 0:00-0:12, walks, settles head-down in moss 0:20-0:57 palps moving, walks on
+20250101_143850 Sally's spot (pale bark w dark pit): turns ~60 deg up>right-down 0:00-0:26. 143921: turns down-left>left>up>up-right ~200 deg over 57 s, nothing in frame. 144121: left>up>left ~90 back. => 3 more turning clips, no trigger visible (check on-sheet?)
+20250101_144240/144408/144446 grey-green mottled spider w white abdomen patches, long legs, walks steadily on trunk; 144408 first legs arched forward over... = male w legs arched
+20250101_144922 grey mottled Gelotia? 70 s beside white silk/web: turns ~270 in place (left 0:00 > up-left 0:16 > left 0:33 > camera 0:43-0:51 > down 0:56 > right toward white silk 1:02-1:09, first leg reaches to silk 1:08). CHECK web interaction
+20250101_145253 brown female on pale bark: 0-20 s dark thing at mouth?; walks down over holes 0:21-0:45
+20250101_145538/145629 male, first legs arched, palps forward; walks/pauses; still 0:22-0:39, 1:02-1:14
+20250714_153930 pale swollen female walks; 154014 48 s climbs, turns slowly; 154139 still by twig 0:00-0:25, legs in 0:26-0:36; 154241 still 11 s; 154303 still
+144922 = chevron female standing IN another spider's tangle web 70 s, legs on lines, turns ~200+ toward silk, foreleg reaches onto white silk at 1:09. no owner seen, no prey. web entry (log knew web, not in draft?)
+143850/143921/144121 = tan female on BARE bark, no nest: turns 60, 200, 90 deg on the spot => turning on the spot is NOT special to nests (against H4 brood-guard reading)
+145253: dark thing = chelicerae not prey
+20250714_154404/154501/154613/154645/154705/154756 pale female motionless 9-46 s stretches on moss, legs around knob; 154645 first leg raised & waving 0:03-0:08
+20260606_104032/104137 male on pale bark; jump-turn 0:05.3; 104137 mostly still 47 s, turns slowly ~90
+20261004_120345 pale female in crack; jump/turn 0:10.7 then still 25 s; 120435 still, turns ~90 slowly 0:09-0:16, jumps 0:23, 0:28; palps wave 0:35-0:45; 120537 palps in front opening/closing around chelicerae, slow walk
+20261004_120646, 120842, 120939, 121006 same pale female: 120842 & 120939 still w palps splaying; 121006 (89 s) 0:35-1:12+ palps in turn drawn across the open chelicerae, first leg lifted 0:39-0:47 = grooming bout ~40 s
+20261220_182852 0:00-1:14 walkthrough, 20261222_190721 0:00-0:18 seen; 20261004_121006 end: she creeps; 20261220_153156 not Gelotia
+DEBRIS BIG: low tree1 (LXc.jpg): tuft + small speck same bark place 26 Nov (BARE, before sheet), 29 Nov, 2,5,11 Dec (sheet), 17 (sheet gone), 19 (no spider), 22 Dec. links 97-214 inliers. => debris predates and outlasts nest; not placed for eggs. S1b (SBc.jpg): clumps there 8 Jan 2025 before sheet, still 25 Jan on sheet edge; 26 Jan partly silked over
+T42 weak: curved strand 17,19 Dec only. H1: no separate debris near head. Y2: white bit above nest (behind tail) 17,19,20,22 Dec fixed; not there 11 Dec
+20261129_132156 full 93 s: feeding female head-down; carapace swings ~45 deg to right over the clip, palps work prey; no abandonment
+20261114_180517 full: "second animal" at 0:38+ = his own shadow. one leg vertical 0:10-0:12, 0:33. No female.
+20261117_173816 full: pale female walks, palps splay/close 0:42-0:48 ~every 1 s; pauses.
+20261129_132156: PREY IS TURNED in jaws: underside up 0:24, side 0:36-0:46, prey's carapace outward 0:50, abdomen hanging down 1:25 (c/pr.jpg). Log said held throughout. NEW obs. => "prey held differently" clips = just moments of a turning prey
+20261208_191537 tail: still
+20261220_182852 full: tree3 nest empty 1:36-1:47, female on it 3:23-3:39 (known). nothing new
+20261222_190721 full: tree2 spot spider 0:49-0:57; long-legged second; tree3 female on nest; tree4 n1, n2. orange beetle/roach 1:09; huntsman 4:07. nothing new
+20261223_103201 full; 103638 empty nest tree3; 104125 male walk + first leg wave; 175321 full: LOW TREE1 hollow female on pale sheet? 0:07-0:24 CHECK new sheet vs 22 Dec bare
+BIG: low tree1 hollow: bare+swollen female 22 Dec 19:07; fresh sheet 23 Dec 10:32 (no spider clearly visible, white lump + branched bits on lines); female on it 17:53. bark 62/54/125 inliers. not in draft.
+20261223_180302/180525/182933/184149 full (takeover report covers). IMG_0906 male palps up 5 s; IMG_0909 female still w first legs on bark, male separately under pale ridge 0:23-0:34
+175321 speech (small.en, moderate): 0:00 "this is Tree One Site One. Let's see how she's doing" 0:11 "Still got that weird thing in front of her face"
+MacroCut297892 female on old white sheet w hatched young? 12 Dec, still 19 s. 301012 spiderling on glass. 303889 = ANT/dark-cheliceraed insect? long clip = small jumper w dark twin parts (not Gelotia adult). 305146/7/165/166/549 = orange salticid x4, black beetle-like salticid: not Gelotia
+lv_0_20241219 x2 male, first legs waved/raised in turn walking; lv_0_20250101 male 70 s palps up/down alternating, low; lv_0_20251113 pale-palped female?; lv_0_20251230 edit of 28 Dec. UV clip = not id'd here
+103201 0:45-0:66 speech garbled: "Tree one site one ... is doing good. Still nobody's there" (two passes, low conf). no spider seen by me at 0:51-0:57
