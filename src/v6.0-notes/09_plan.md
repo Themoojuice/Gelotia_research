@@ -64,7 +64,7 @@ Every change with its evidence and confidence is in `review/v6.0_correction_ledg
 
 **Corrected**
 
-- **“First” for courtship.** A photograph by R. R. Jackson, dated 2004, is captioned as *Gelotia* courtship. It is now cited, with the limits of what it shows: two spiders in contact, no raised palps, and apparently another species. The claim covers published descriptions, and film of display and mating.
+- **“First” for courtship.** A photograph by R. R. Jackson, dated 2004, is captioned as *Gelotia* courtship. It is now cited, with the limits of what it shows: two spiders in contact, no raised palps, and apparently another species. The claim covers published descriptions, and film of display; the mating was photographed, not filmed.
 - **Female A’s raised legs, 25 December 2025.** Withdrawn after a frame-by-frame check; Video S6 now shows female C, who raised the first and second legs of one side.
 - **Raised palps.** Two *Pardosa* wolf spiders raise both palps above the head. The comparison with *Portia* as a near-equivalent is withdrawn.
 - **Replacement clutches in *Stegodyphus lineatus*:** 11.6 days, not 18.5.
