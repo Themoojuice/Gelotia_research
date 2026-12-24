@@ -2,15 +2,43 @@
 
 GPS -16.8995, +145.7081 (file metadata of the 18:11 to 18:41 clips). Times are AEST, from file names plus position in the clip.
 
-## Verdict
+## Status
 
-The footage earns a figure and its own passage in the main paper. It does not support the "eggs held hostage" version. It shows a male approach a resident female on her nest, the nest standing empty with her beside it, and then a male sitting in her place.
+Interim. Brendan confirmed on 24 December that seven clips make up the encounter. Five are here. Clips 6 (0:56) and 7 (3:54, `20261223_182032.mp4`) were not on Drive at 23:20 on 24 December. They fall between 18:15 and 18:29, when the male got onto the nest, so everything below about the eviction, displays and contact applies only to the clips seen so far.
 
-- **Eggs:** none visible in any frame. This nest's young had already moulted on 12 December, only cast skins showed on 19 December, and the sheet had the same openings at 10:34 and 18:14 on the 23rd. Confidence that there was no new clutch: about 80%. The doubt is 720p detail and whatever lies under the dense part of the sheet. Brendan's remark on film at 18:02 was that she had re-laid.
-- **Egg damage or eating:** not shown. The exposed silk looks the same at 18:14 and 18:42, but the centre is hidden under the male and there is no later view of the empty nest.
-- **Contact:** none on film. The closest approach is about 2 body lengths at 18:06:10. Unfilmed gaps remain.
-- **Not on film:** the eviction, the two displays, her winning, his departure. These rest on Brendan's eyewitness account. The gaps are 18:07 to 18:11, 18:15 to 18:29, and after 18:42.
-- **Date:** the footage is from 23 December, although the message describing it on the 24th said "today".
+| His number | File | Length | On Drive |
+|---|---|---|---|
+| 1 | 20261223_175627 | 6:31 | Yes. The tree 3 nest is in shot from 5:39 |
+| 2 | 20261223_180302 | 2:12 | Yes |
+| 3 | 20261223_180525 | 1:53 | Yes |
+| 4 | 20261223_181134 | 1:31 | Yes |
+| 5 | 20261223_181320 | 1:55 | Yes |
+| 6 | not known | 0:56 | No |
+| 7 | 20261223_182032 | 3:54 | Uploading |
+
+His gallery also shows clips of 1:09, 0:41 and 0:50 filmed between 18:31 and 18:41, and seven later ones (0:58, 2:43, 0:41, 2:05, 2:12, 0:54, 0:55). None is on Drive yet. The later ones may show the ending.
+
+## Verdict so far
+
+The clips support a figure and a passage in the main paper. Whether it becomes a highlight depends on clips 6 and 7. The film so far shows a male approach a resident female on her nest, the nest standing empty with her beside it, and then a male in her place.
+
+- **Eggs:** unresolved. See the next section.
+- **Egg damage or eating:** not seen so far. The centre of the sheet is hidden under the male and there is no later view of the empty nest.
+- **Contact:** none in the clips seen. The closest approach is about 2 body lengths at 18:06:10.
+- **Still to be seen:** the eviction, his dance, her winning, his departure. These rest on Brendan's eyewitness account for now.
+
+## Were there eggs? Unresolved
+
+What Brendan said on film, clip 175627 at 5:42 to 6:01 (18:02:09 to 18:02:28): "Interesting, very interesting, look at that. She's re-laid. That was holier than the bloody Pope's nightgown this morning. And oh shit, the male is still fucking here." Two speech models agree on the sense; exact wording is moderate confidence.
+
+| For a new clutch | Against |
+|---|---|
+| He saw the nest directly, morning and evening, and judged that she had re-laid | Moulted young were in this nest on 12 December, and only cast skins showed on 19 December |
+| The female was back on the sheet, stayed there while the male approached, and turned to face him | The crescent edge, the gap and the lower oval opening are in the same places at 10:34 and 18:14 on the 23rd |
+| Eggs under dense silk would not show at 720p | No egg can be made out in any frame |
+| | A full abdomen at 18:31 fits a female that has not just laid, though it also fits one that has fed |
+
+My lean is that there was no new clutch, at about 75%. That is judgement from soft frames, not a finding. The sharper look of the silk at 18:14 cannot be used either way, because the morning frames are softer. No still photograph of this nest from 20 to 24 December is on Drive; the comparison uses video from 22 December 19:09 and 23 December 10:34, 18:14 and 18:36 (`nest_22-23_dec_registered.jpg`).
 
 ## Timeline
 
@@ -32,13 +60,15 @@ The footage earns a figure and its own passage in the main paper. It does not su
 
 ## Is it a highlight?
 
-My judgement is yes as a figure and boxed observation, and no as the paper's headline. The angles are good: both spiders in one frame, the empty nest, and the male in her position in 4K. The headline needs either the eviction or ending on film, or proof of a fresh clutch.
+Not decided. The angles are good: both spiders in one frame, the empty nest, and the male in her position in 4K. The missing part is the takeover itself, and clips 6 and 7 cover that gap.
 
-Clips for the supplementary video, in order: 180302 at 0:14-1:15; 180525 at 0:13-0:50; 181320 at 0:18-0:46; 182933 whole; 183143 whole; 183644 at 0:04-0:11; 184149 whole.
+## Palp movement: a correction
 
-## Displays
+The first version of this report said that neither spider showed rhythmic movement. That was wrong. It came from an automatic motion score that camera shake swamped. Looking at every frame shows it plainly (`palp_movement.jpg`).
 
-Motion in the steadier nest passages was compared with bark in the same frames. Neither spider showed rhythmic movement above camera shake. The female turns, spreads her palps and shifts her forebody, which is compatible with threat but does not prove it. A display could be missed in the shakier passages.
+- **Female.** She raises and lowers her pale palps, left and right out of step, in bouts broken by complete stillness. In clip 180302 the bouts are at about 0:12-0:17, 0:20-0:25, 0:36-0:48, 0:49-0:54 and 1:06-1:17, with still periods at 0:17.6-0:20.2, 0:25-0:35 and 0:54-1:00. In 180525 they continue after the male has run, at about 0:49-1:04 and 1:10-1:28. The rate is roughly 1 to 2.5 strokes per second and is not regular.
+- **Male.** Under the silk at 18:29:33 he extends and folds his dark palps, one after the other, about two and a half cycles in 3 seconds.
+- **Meaning.** Palp waving is confirmed. Calling it threat or courtship is not. Brooding females here also move their palps when no male is near, at 0.36 and 0.47 Hz in two females timed earlier, so hers is faster than that, on a comparison of two animals.
 
 ## Precedents
 
@@ -64,15 +94,26 @@ Novelty, as judgement:
 
 - The nest is the tree 3 nest under the planthopper wax, by the wax, the bark and matched points against the photographs of 12 and 19 December. High confidence.
 - The female is "orange girl" by location only. Moderate confidence; nothing on film marks her individually.
-- The male has dark bulbous palps with one pale segment. *Jacksonoides* was considered and rejected for the clips on the nest. It is not fully excluded for the spider at 18:13:23 (181320, 0:03-0:14). No mark shows that the morning and evening males are one animal.
+- The male has dark bulbous palps with one pale segment. *Jacksonoides* was considered and rejected for the clips on the nest. It is not fully excluded for the spider at 18:13:23 (181320, 0:03-0:14). Brendan recognised the evening male by his markings as the one near the nest that morning. The gap is 7 h 26 min by file time (10:36:38 to 18:02:33), longer than the 5 hours he recalled. In the frames the two agree in pattern: two pale streaks along a dark carapace, dark palps with one pale segment, banded legs (`male_markings_comparison.jpg`). That is the ordinary male pattern, and I found no scar or odd mark unique to one animal, so the match rests on his recognition. Moderate confidence.
 
 ## Coverage
 
-- 16 original clips, 21 min 50 s in total; the 10 evening clips run 17 min 02 s.
-- Every clip was covered from start to end as sampled frames, from one every 4 seconds up to 5 per second. The rate for each clip is in `takeover_clip_index.csv`. Not every frame was looked at by eye.
-- Two edited midday exports (MacroCut 13:26 and 13:32) were only skimmed, at one frame every 4 seconds.
-- Four morning photographs were not opened: 104339, 104341, 104343 and 104344.
-- No clip dated 24 December, or after 18:42 on the 23rd, was on Drive at 23:00 on 24 December.
+16 original clips, 21 min 50 s; the 10 evening clips run 17 min 02 s.
+
+| Clip | Every frame | The rest |
+|---|---|---|
+| 175627 | 5:39-6:31 at every second frame (15 per second) | 2 per second |
+| 180302 | 0:12-1:17, cropped to both spiders | 3 per second to 1:32, then 2 per second |
+| 180525 | 0:00-1:33, cropped to the nest and male | 2 per second |
+| 181134 | None | 2 per second |
+| 181320 | None | Nest passage 3 per second, rest 2 per second |
+| 182933 | All | |
+| 183143 | All | |
+| 183644 | 0:03-0:12, cropped to the nest | 3 per second |
+| 184149 | 0:00-0:22.7, cropped to the nest | |
+| 175321 | None | 2 per second |
+
+At 2 to 3 frames per second a movement shorter than about half a second could be missed. Every-frame viewing was of reduced crops, so very small leg or palp movements could still be missed. Morning clips were covered at 1 to 2 frames per second or slower, and the two edited midday exports at 2 per second. The morning photographs (104030, 104039, 104339, 104341, 104343, 104344) were opened: a male on the trunk edge in four, and nothing useful for the nest.
 
 ## Corrections made along the way
 
@@ -80,6 +121,10 @@ Novelty, as judgement:
 - An early count of 17 clips was wrong. One was a duplicate upload.
 - The software transcript invented speech in several silent clips. Those lines were removed.
 
+- "Probably no new clutch" was given too much weight in the first version. It is now unresolved.
+- The first version said there was no rhythmic palp movement. There is.
+- The first version treated the unfilmed parts as absent. Two of the seven encounter clips had not been uploaded.
+
 ## Files
 
-`takeover_clip_index.csv`, `takeover_triage.csv`, `takeover_bouts.csv`, `takeover_figure.jpg`, `nest_state_comparison.jpg`, `v5.9_insert_nest_takeover.md`
+`takeover_clip_index.csv`, `takeover_triage.csv`, `takeover_bouts.csv`, `takeover_figure.jpg`, `nest_state_comparison.jpg`, `nest_22-23_dec_registered.jpg`, `palp_movement.jpg`, `male_markings_comparison.jpg`, `v5.9_insert_nest_takeover.md`
