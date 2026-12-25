@@ -79,6 +79,7 @@ Every change with its evidence and confidence is in `review/v6.0_correction_ledg
 - **54 older clips checked** (`review/v6.0_video_match_batch3_2026-12-25.md`; two of them, close views of a male exported on 23 December, were seen in a separate check, and their filming date is not known). Male Ron and female C are never in one frame on 29 November; the “30 December 2025” clips are edits of footage from 28 December or probably so; clip 879 shows both palps up for at least 6.6 s.
 - **Male H’s legs and palps in clip 881** are described against his body, one leg straight out in front and one lifted over his back, because which way up the clip was filmed is not known (Figs 7C, H, I; Table 3; Video S3). For the same reason he is no longer said to hang beneath the branch in IMG_0906.
 - **Two of my answers, 25 December:** I judged from the silk that the tree 3 female had laid again and saw no eggs; what became of female C’s clutch in the log is unknown.
+- **Video 20261208_191537 (8 December, 19:15)** shows female J on nest Y, not female K at the knob.
 - **Fig. 6H is not prey.** The object hung in the silk at the same spot from 8 to 19 December.
 - **The planthopper wax came after the female beside it**, between 1 and 3 December, and was probably an egg mass.
 - **Raised palps in two more jumping spiders**, *Cosmophasis umbratica* and *Orsima ichneumon*, in fights between males.
