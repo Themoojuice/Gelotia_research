@@ -25,9 +25,9 @@ The film shows a male Gelotia occupy a resident female's nest for 21 minutes, wi
 |---|---|
 | She was on the nest and he approached | Yes, 18:02 to 18:06 |
 | He drove her off | Not seen. She was still on the nest at 18:07:18 and off it by 18:13:44 |
-| He got onto the nest | The act is not filmed. The nest was bare at 18:21:27 with her on the lichen to its left at 18:20:59, and he was on it at 18:22:33, a gap of 66 s |
+| He got onto the nest | The act is not filmed. The nest was bare at 18:21:27 with a spider, probably her, on the lichen to its left at 18:20:59, and he was on it at 18:22:33, a gap of 66 s |
 | He took up her position under the overhead threads | Yes, in macro, 18:32 to 18:43 |
-| His dance | Partly. He turns repeatedly on the silk at 18:22 to 18:24. He is still in the later macros. Function not established |
+| His dance | Partly. He turns repeatedly on the silk at 18:22 to 18:24, and through one full circle at 18:32:35 to 18:32:44. He is still in the later macros. Function not established |
 | Her threat dance | Not in these clips. She waves her palps at 18:03 to 18:06 |
 | She won | Her return is filmed, 18:44:36 to 18:44:41. How she got him off falls in the 34 s between 18:43:48 and 18:44:22 and rests on his narration |
 | He left | Yes, walking off on the trunk, 18:45 to 18:47 |
@@ -44,7 +44,8 @@ What Brendan said on film, clip 175627 at 5:42 to 6:01 (18:02:09 to 18:02:28): "
 
 | For a new clutch | Against |
 |---|---|
-| He saw the nest directly, morning and evening, and judged from its look that she had re-laid. He did not see eggs | Moulted young were in this nest on 12 December, and only cast skins showed on 19 December |
+| He saw the nest directly, morning and evening, and judged from its look that she had re-laid. He did not see eggs | Dark, setose young were in this nest on 12 December and had probably moulted by 19 December, when only cast skins showed |
+| | A very small jumping spider, probably a *Gelotia* spiderling, was just below the nest at 18:42:50. If it came from here, the last brood was dispersing |
 | The female was back on the sheet, stayed there while the male approached, and turned to face him | The crescent edge, the gap and the lower oval opening are in the same places at 10:34 and 18:14 on the 23rd |
 | Eggs under dense silk would not show at 720p | No egg can be made out in any frame |
 | | A full abdomen at 18:31 fits a female that has not just laid, though it also fits one that has fed |
@@ -64,7 +65,7 @@ My lean is that there was no new clutch, at about 80%. It was 75% while his rema
 | 18:06:11 | Male runs down the trunk | 180525, 0:45-0:47 | High |
 | 18:07:18 | Female still on nest | 180525, 1:53 | High |
 | 18:13:44 | Nest empty, female on the bark above it | 181320, 0:18-0:46 | High |
-| 18:20:54-18:20:59 | Female still on lichen left of the nest | 182032, 0:22-0:27 | High for female, moderate for the same one |
+| 18:20:54-18:20:59 | Spider, probably the female, on lichen left of the nest | 182032, 0:22-0:27 | High for a spider, moderate-high for the female: sex cannot be read, but the one at the same spot at 18:23:01 (182233, 0:28) is filmed while the male is on the nest, and Brendan calls it the female |
 | 18:21:03-18:21:27 | Nest bare | 182032, 0:31-0:55 | High |
 | 18:22:33-18:23:09 | Male on nest, turning | 182233, 0:00-0:36 | High |
 | 18:23:11-18:23:51 | Male on bark at the upper left, nest bare | 182233, 0:38-1:18 | High |
@@ -74,10 +75,12 @@ My lean is that there was no new clutch, at about 80%. It was 75% while his rema
 | 18:29:33 | Male on the sheet beneath the overhead threads | 182933 | High for male, moderate-high for this nest |
 | 18:31:43 | Female on bark, full abdomen | 183143 | High for female, moderate for the same one |
 | 18:32:32-18:33:41 | Male on nest, female on bark, male on nest, in one unbroken shot | 183232 | High |
+| 18:32:35-18:32:44 | Male turns through a full circle on the silk; out of frame for about 1 s of it | 183232, 0:03-0:12 | High |
 | 18:36:48 | Male on nest | 183644, 0:04-0:11 | Moderate-high |
 | 18:38:33-18:41:06 | Male on nest in both clips | 183833, 184016 | High |
 | 18:41:49-18:42:12 | Male on nest throughout | 184149 | High |
-| 18:43:12-18:43:48 | Male on nest, female face-on beside it, male on nest, in one unbroken shot | 184250, 0:22-0:58 | High |
+| 18:42:50-18:43:09 | Very small jumping spider on moss just below the nest; the same shot runs up to the male | 184250, 0:00-0:19 | High for a jumping spider, about 70% for *Gelotia* |
+| 18:43:10-18:43:48 | Male on nest, female face-on beside it, male on nest, in one unbroken shot | 184250, 0:20-0:58 | High |
 | 18:44:22-18:44:31 | Brendan says she made a play for it and got the ground back | 184422, 0:00-0:09 | Moderate (software transcript) |
 | 18:44:36-18:44:41 | Female steps from the left edge to the middle of the nest | 184422, 0:14-0:19 | High for the movement, moderate-high for female |
 | 18:45:03-18:47:05 | Male walking and pausing on the trunk | 184422, 0:41-2:43 | High for male at 18:46:08-18:46:28 |
@@ -98,8 +101,9 @@ The first version of this report said that neither spider showed rhythmic moveme
 
 - **Female.** She raises and lowers her pale palps, left and right out of step, in bouts broken by complete stillness. In clip 180302 the bouts are at about 0:12-0:17, 0:20-0:25, 0:36-0:48, 0:49-0:54 and 1:06-1:17, with still periods at 0:17.6-0:20.2, 0:25-0:35 and 0:54-1:00. In 180525 they continue after the male has run, at about 0:49-1:04 and 1:10-1:28. The rate is roughly 1 to 2.5 strokes per second and is not regular.
 - **Male.** Under the silk at 18:29:33 he extends and folds his dark palps, one after the other, about two and a half cycles in 3 seconds.
+- **Male, 18:32.** In 183232 at 0:03-0:12 he turns through a full circle on the silk and ends facing as he began.
 - **Male, later.** In the macros viewed at 5 to 7.5 frames per second (183232 at 0:41-0:57, 183833 at 0:07-0:16 and 0:25-0:31, 184250 at 0:43-0:58) he holds still, palps forward and front legs drawn up.
-- **Male turning.** In 182233 he turns on the sheet to face several directions at 0:00-0:27 and 1:24-1:57. This may be what Brendan saw as his dance. Turning to lay silk or to search the sheet would look the same at this distance.
+- **Male turning.** In 182233 he turns on the sheet to face several directions at 0:00-0:27 and 1:24-1:57. This and the circle at 18:32 may be what Brendan saw as his dance. Turning to lay silk or to search the sheet would look the same at this distance.
 - **Meaning.** Palp waving is confirmed. Calling it threat or courtship is not. Brooding females here also move their palps when no male is near, at 0.36 and 0.47 Hz in two females timed earlier, so hers is faster than that, on a comparison of two animals.
 
 ## Precedents
@@ -146,7 +150,7 @@ Novelty, as judgement:
 | 175321 | None | 2 per second |
 | 182032 | None | 1 per 1.5 s, plus 9 full-size frames |
 | 182233 | None. Every frame was aligned to one reference, then sampled | 3 per second throughout; 5 per second at 0:00-0:27, 1:24-1:57 and 2:27-3:00 |
-| 183232 | None | 1.5 per second; 5 per second at 0:41-0:57 |
+| 183232 | None | 1.5 per second; 5 per second at 0:00-0:14 and 0:41-0:57 |
 | 183833 | None | 1 per second; 7.5 per second at 0:07-0:16 and 0:25-0:31 |
 | 184016 | None | 0.8 per second |
 | 184250 | None | 1 per second to 0:20, then 2; 5 per second at 0:43-0:58 |
@@ -168,7 +172,15 @@ Both were viewed at 2 frames per second. No female is in either. Their metadata 
 
 Spider_on_nest_close_up, Full_clip_steadied_evened_out and MacroCut_1000307687 are cuts of 180302. MacroCut_1000307723_reddit is a macro of the male on the nest, probably cut from 183232 by its colour and framing; it was not matched frame by frame. They add nothing beyond the originals.
 
+## The small spider below the nest
+
+Found by the draft check for v6.0, which was right. This report had logged it as a "small dark insect". It is a jumping spider: dark, square-fronted carapace with a white mark on the midline toward the rear, translucent legs with dark bands, and a mottled brown abdomen with a pale patch. It matches the captive *Gelotia* spiderling of Fig. 14L in all but the browner abdomen. It moves its legs and shifts its body but stays put for 19 s.
+
+*Gelotia* spiderling: about 70%. The doubt is *Jacksonoides*, which lives on the same bark. The project has no confirmed photograph of a *Jacksonoides* spiderling, so it cannot be excluded by comparison. That it came from this nest is not shown. It is probably the "nymph" Brendan mentions at 18:47:34.
+
 ## Corrections made along the way
+
+- From the draft check of 25 December: the small spider was called an insect; the male was logged as still at 18:32:32 to 18:32:45 when he turned a full circle; the spider on the lichen at 18:20:54 was given high confidence as a female, though its sex cannot be read; and the young were said to have moulted by 12 December, when they were at the dark, setose stage and moulted later, probably by the 19th. All four are corrected here.
 
 - The checklist said on 25 December that the spider in clip 7 was arriving from the left. It is the male, already on the nest when the clip opens; he steps off to the left and climbs back.
 - It also said the nest was empty at 18:44:36. Enlarged, her legs are already on its left edge.
