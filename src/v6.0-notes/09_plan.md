@@ -57,7 +57,7 @@ Every change with its evidence and confidence is in `review/v6.0_correction_ledg
 
 **Added**
 
-- **A male on a female’s nest, 23 December 2026** (section 11, Fig. 27, Video S10, a Discussion passage). Provisional until two more clips are seen.
+- **A male on a female’s nest, 23 December 2026** (section 11, Fig. 27, Video S10, a Discussion passage). All 24 clips of that day have now been watched. The male held the nest for about 21 minutes and the female took it back. Panel letters of Fig. 27 have changed, and Video S10 is longer. The film also shows a very small spider, probably a spiderling, just below the nest.
 - **Repeated clutches, stored sperm and what a male can gain** (Discussion): an exploratory daily risk of losing a clutch, remating, what a female could see of the palps, and a paragraph marked as speculation.
 - **22 December 2026:** females on three nests by torchlight, a swollen female at the lost low nest on tree 1, and female C’s sheet found holed and empty.
 - Fifteen references, among them a *ZooKeys* paper of 8 December 2026 that touches *Gelotia*; it names no new species.

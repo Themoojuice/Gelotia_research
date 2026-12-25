@@ -1,44 +1,55 @@
 # Male on a female's nest, tree 3, Site 1, 23 December 2026
 
-GPS -16.8995, +145.7081 (file metadata of the 18:11 to 18:41 clips). Times are AEST, from file names plus position in the clip.
+GPS -16.8995, +145.7081 (file metadata of the 18:11 to 18:47 clips). Times are AEST, from file names plus position in the clip.
 
 ## Status
 
-Interim. Brendan confirmed on 24 December that seven clips make up the encounter. Five are here. Clips 6 (0:56) and 7 (3:54, `20261223_182032.mp4`) were not on Drive at 23:20 on 24 December. They fall between 18:15 and 18:29, when the male got onto the nest, so everything below about the eviction, displays and contact applies only to the clips seen so far.
+All 24 original clips dated 23 December 2026 have now been watched from start to end, including the eight Brendan copied to his PC on 25 December (18:20 to 18:48). Still missing: nine photographs taken between 18:56 and 19:10 (20261223_185639 to _191001) and two stacks (spood-stack-20261223-200020 and -200241). They could show the nest after the encounter.
 
-| His number | File | Length | On Drive |
+| His number | File | Start | Length |
 |---|---|---|---|
-| 1 | 20261223_175627 | 6:31 | Yes. The tree 3 nest is in shot from 5:39 |
-| 2 | 20261223_180302 | 2:12 | Yes |
-| 3 | 20261223_180525 | 1:53 | Yes |
-| 4 | 20261223_181134 | 1:31 | Yes |
-| 5 | 20261223_181320 | 1:55 | Yes |
-| 6 | not known | 0:56 | No |
-| 7 | 20261223_182032 | 3:54 | Uploading |
+| 1 | 20261223_175627 | 17:56:27 (nest from 5:39) | 6:31 |
+| 2 | 20261223_180302 | 18:03:02 | 2:12 |
+| 3 | 20261223_180525 | 18:05:25 | 1:53 |
+| 4 | 20261223_181134 | 18:11:34 | 1:31 |
+| 5 | 20261223_181320 | 18:13:20 | 1:55 |
+| 6 | 20261223_182032 | 18:20:32 | 0:56 |
+| 7 | 20261223_182233 | 18:22:33 | 3:54 |
+| later | 182933, 183143, 183232, 183644, 183833, 184016, 184149, 184250, 184422, 184719 | 18:29 to 18:48 | 8:01 together |
 
-His gallery also shows clips of 1:09, 0:41 and 0:50 filmed between 18:31 and 18:41, and seven later ones (0:58, 2:43, 0:41, 2:05, 2:12, 0:54, 0:55). None is on Drive yet. The later ones may show the ending.
+## Verdict: yes, a highlight
 
-## Verdict so far
+The film shows a male Gelotia occupy a resident female's nest for 21 minutes, with her beside it, and then shows her back on it and him walking away. Three moments fall between clips: her leaving, his getting on, and his being displaced.
 
-The clips support a figure and a passage in the main paper. Whether it becomes a highlight depends on clips 6 and 7. The film so far shows a male approach a resident female on her nest, the nest standing empty with her beside it, and then a male in her place.
+| Element of Brendan's account | On film? |
+|---|---|
+| She was on the nest and he approached | Yes, 18:02 to 18:06 |
+| He drove her off | Not seen. She was still on the nest at 18:07:18 and off it by 18:13:44 |
+| He got onto the nest | The act is not filmed. The nest was bare at 18:21:27 with her on the lichen to its left at 18:20:59, and he was on it at 18:22:33, a gap of 66 s |
+| He took up her position under the overhead threads | Yes, in macro, 18:32 to 18:43 |
+| His dance | Partly. He turns repeatedly on the silk at 18:22 to 18:24. He is still in the later macros. Function not established |
+| Her threat dance | Not in these clips. She waves her palps at 18:03 to 18:06 |
+| She won | Her return is filmed, 18:44:36 to 18:44:41. How she got him off falls in the 34 s between 18:43:48 and 18:44:22 and rests on his narration |
+| He left | Yes, walking off on the trunk, 18:45 to 18:47 |
+| Eggs | None made out. See below |
+| Contact, mating, feeding | None seen in any clip |
 
-- **Eggs:** unresolved. See the next section.
-- **Egg damage or eating:** not seen so far. The centre of the sheet is hidden under the male and there is no later view of the empty nest.
-- **Contact:** none in the clips seen. The closest approach is about 2 body lengths at 18:06:10.
-- **Still to be seen:** the eviction, his dance, her winning, his departure. These rest on Brendan's eyewitness account for now.
+For the paper I would call this "nest occupation by a male". "Hostage" and "infanticide" both need eggs, and the film does not show any.
 
-## Were there eggs? Unresolved
+## Were there eggs? Unresolved, and nobody saw any
+
+Brendan confirmed on 25 December that he judged she had laid again and did not see eggs. His account and the film therefore agree on what was observed: a female back on a sheet that looked denser than in the morning. Whether eggs lay under it is still open. "Took the eggs hostage" in his first message was his reading of the scene, not a sighting of eggs.
 
 What Brendan said on film, clip 175627 at 5:42 to 6:01 (18:02:09 to 18:02:28): "Interesting, very interesting, look at that. She's re-laid. That was holier than the bloody Pope's nightgown this morning. And oh shit, the male is still fucking here." Two speech models agree on the sense; exact wording is moderate confidence.
 
 | For a new clutch | Against |
 |---|---|
-| He saw the nest directly, morning and evening, and judged that she had re-laid | Moulted young were in this nest on 12 December, and only cast skins showed on 19 December |
+| He saw the nest directly, morning and evening, and judged from its look that she had re-laid. He did not see eggs | Moulted young were in this nest on 12 December, and only cast skins showed on 19 December |
 | The female was back on the sheet, stayed there while the male approached, and turned to face him | The crescent edge, the gap and the lower oval opening are in the same places at 10:34 and 18:14 on the 23rd |
 | Eggs under dense silk would not show at 720p | No egg can be made out in any frame |
 | | A full abdomen at 18:31 fits a female that has not just laid, though it also fits one that has fed |
 
-My lean is that there was no new clutch, at about 75%. That is judgement from soft frames, not a finding. The sharper look of the silk at 18:14 cannot be used either way, because the morning frames are softer. No still photograph of this nest from 20 to 24 December is on Drive; the comparison uses video from 22 December 19:09 and 23 December 10:34, 18:14 and 18:36 (`nest_22-23_dec_registered.jpg`).
+My lean is that there was no new clutch, at about 80%. It was 75% while his remark could still have meant a sighting. That is judgement from soft frames, not a finding. A denser sheet can also mean she had added silk without laying. The later clips were searched for eggs directly. Clip 7 shows the bare sheet in 4K for about 40 s at 18:23:11 and 27 s at 18:24:33, and the macros 183232 and 184250 show its lower half. No egg can be made out, and the crescent edge and lower gap are unchanged. Under that gap is a pale object with thin leg-like rays that did not move between 18:32:34 and 18:43:47. It is probably a cast skin (about 70%, limited by focus); a dead or resting spiderling is possible. This does not exclude eggs under the dense upper part of the sheet. My lean stays at about 80%, because dense silk would hide eggs in 4K too. The sharper look of the silk at 18:14 cannot be used either way, because the morning frames are softer. No still photograph of this nest from 20 to 24 December is on Drive; the comparison uses video from 22 December 19:09 and 23 December 10:34, 18:14 and 18:36 (`nest_22-23_dec_registered.jpg`).
 
 ## Timeline
 
@@ -53,14 +64,33 @@ My lean is that there was no new clutch, at about 75%. That is judgement from so
 | 18:06:11 | Male runs down the trunk | 180525, 0:45-0:47 | High |
 | 18:07:18 | Female still on nest | 180525, 1:53 | High |
 | 18:13:44 | Nest empty, female on the bark above it | 181320, 0:18-0:46 | High |
+| 18:20:54-18:20:59 | Female still on lichen left of the nest | 182032, 0:22-0:27 | High for female, moderate for the same one |
+| 18:21:03-18:21:27 | Nest bare | 182032, 0:31-0:55 | High |
+| 18:22:33-18:23:09 | Male on nest, turning | 182233, 0:00-0:36 | High |
+| 18:23:11-18:23:51 | Male on bark at the upper left, nest bare | 182233, 0:38-1:18 | High |
+| 18:23:51-18:24:30 | Male back on nest, turning | 182233, 1:18-1:57 | High |
+| 18:24:33-18:25:00 | Male at the upper left again, nest bare | 182233, 2:00-2:27 | High |
+| 18:25:00-18:26:27 | Male on nest to the end of the clip | 182233, 2:27-3:54 | High |
 | 18:29:33 | Male on the sheet beneath the overhead threads | 182933 | High for male, moderate-high for this nest |
 | 18:31:43 | Female on bark, full abdomen | 183143 | High for female, moderate for the same one |
+| 18:32:32-18:33:41 | Male on nest, female on bark, male on nest, in one unbroken shot | 183232 | High |
 | 18:36:48 | Male on nest | 183644, 0:04-0:11 | Moderate-high |
+| 18:38:33-18:41:06 | Male on nest in both clips | 183833, 184016 | High |
 | 18:41:49-18:42:12 | Male on nest throughout | 184149 | High |
+| 18:43:12-18:43:48 | Male on nest, female face-on beside it, male on nest, in one unbroken shot | 184250, 0:22-0:58 | High |
+| 18:44:22-18:44:31 | Brendan says she made a play for it and got the ground back | 184422, 0:00-0:09 | Moderate (software transcript) |
+| 18:44:36-18:44:41 | Female steps from the left edge to the middle of the nest | 184422, 0:14-0:19 | High for the movement, moderate-high for female |
+| 18:45:03-18:47:05 | Male walking and pausing on the trunk | 184422, 0:41-2:43 | High for male at 18:46:08-18:46:28 |
+| 18:47:19 | Brendan says the male just left, upwards | 184719, 0:00-0:10 | High |
+| 18:47:30-18:47:58 | One spider settled on the nest | 184719, 0:11-0:39 | Moderate for the female |
 
-## Is it a highlight?
+He was first filmed on the nest at 18:22:33 and last at 18:43:48, a span of 21 min 15 s that includes two spells of about 40 s and 27 s on the bark beside it. The gaps between clips were not filmed.
 
-Not decided. The angles are good: both spiders in one frame, the empty nest, and the male in her position in 4K. The missing part is the takeover itself, and clips 6 and 7 cover that gap.
+## What holds it back
+
+- Three moments fall between clips: her leaving (between 18:07:18 and 18:13:44), his getting on (66 s) and his coming off (34 s).
+- One event, one pair, and the female is known by location only.
+- Whether there were eggs is open, and with it the reason he was there. Courtship at a nest, waiting for her and an attempt on a clutch all remain possible.
 
 ## Palp movement: a correction
 
@@ -68,6 +98,8 @@ The first version of this report said that neither spider showed rhythmic moveme
 
 - **Female.** She raises and lowers her pale palps, left and right out of step, in bouts broken by complete stillness. In clip 180302 the bouts are at about 0:12-0:17, 0:20-0:25, 0:36-0:48, 0:49-0:54 and 1:06-1:17, with still periods at 0:17.6-0:20.2, 0:25-0:35 and 0:54-1:00. In 180525 they continue after the male has run, at about 0:49-1:04 and 1:10-1:28. The rate is roughly 1 to 2.5 strokes per second and is not regular.
 - **Male.** Under the silk at 18:29:33 he extends and folds his dark palps, one after the other, about two and a half cycles in 3 seconds.
+- **Male, later.** In the macros viewed at 5 to 7.5 frames per second (183232 at 0:41-0:57, 183833 at 0:07-0:16 and 0:25-0:31, 184250 at 0:43-0:58) he holds still, palps forward and front legs drawn up.
+- **Male turning.** In 182233 he turns on the sheet to face several directions at 0:00-0:27 and 1:24-1:57. This may be what Brendan saw as his dance. Turning to lay silk or to search the sheet would look the same at this distance.
 - **Meaning.** Palp waving is confirmed. Calling it threat or courtship is not. Brooding females here also move their palps when no male is near, at 0.36 and 0.47 Hz in two females timed earlier, so hers is faster than that, on a comparison of two animals.
 
 ## Precedents
@@ -98,7 +130,7 @@ Novelty, as judgement:
 
 ## Coverage
 
-16 original clips, 21 min 50 s; the 10 evening clips run 17 min 02 s.
+24 original clips, 33 min 45 s; the 18 evening clips run 28 min 56 s. Not every frame was viewed. The rates were:
 
 | Clip | Every frame | The rest |
 |---|---|---|
@@ -112,10 +144,39 @@ Novelty, as judgement:
 | 183644 | 0:03-0:12, cropped to the nest | 3 per second |
 | 184149 | 0:00-0:22.7, cropped to the nest | |
 | 175321 | None | 2 per second |
+| 182032 | None | 1 per 1.5 s, plus 9 full-size frames |
+| 182233 | None. Every frame was aligned to one reference, then sampled | 3 per second throughout; 5 per second at 0:00-0:27, 1:24-1:57 and 2:27-3:00 |
+| 183232 | None | 1.5 per second; 5 per second at 0:41-0:57 |
+| 183833 | None | 1 per second; 7.5 per second at 0:07-0:16 and 0:25-0:31 |
+| 184016 | None | 0.8 per second |
+| 184250 | None | 1 per second to 0:20, then 2; 5 per second at 0:43-0:58 |
+| 184422 | 0:14-0:19, cropped to the nest | 5 per second at 0:13-0:25; 1.25 at 1:38-2:06; 0.9 elsewhere |
+| 184719 | None | 1 per second |
 
-At 2 to 3 frames per second a movement shorter than about half a second could be missed. Every-frame viewing was of reduced crops, so very small leg or palp movements could still be missed. Morning clips were covered at 1 to 2 frames per second or slower, and the two edited midday exports at 2 per second. The morning photographs (104030, 104039, 104339, 104341, 104343, 104344) were opened: a male on the trunk edge in four, and nothing useful for the nest.
+At 2 to 3 frames per second a movement shorter than about half a second could be missed, and at 1 per second or slower anything shorter than a second or two. Every-frame viewing was of reduced crops, so very small leg or palp movements could still be missed. Morning clips were covered at 1 to 2 frames per second or slower, and the two edited midday exports at 2 per second. The morning photographs (104030, 104039, 104339, 104341, 104343, 104344) were opened: a male on the trunk edge in four, and nothing useful for the nest.
+
+## Two edited exports from 23 December
+
+| File | Length | Exported | What it shows |
+|---|---|---|---|
+| [MacroCut_1000307540](https://drive.google.com/file/d/1f7SlIB02JdBnQ1SFUxq2nTs9TDBaWkD1/view) | 1:27 | 13:26:31 | Male *Gelotia* in macro on red-brown bark. From about 1:15 to the end he is beside or on silk, with a pale silk patch under him at 1:24 to 1:27 |
+| [MacroCut_1000307483](https://drive.google.com/file/d/1Pj2sK8h98lEADBypnrXdu8hjzON2ecW1/view) | 0:49 | 13:32:33 | Male *Gelotia* in macro on mossy bark, warm colour grade, no nest seen |
+
+Both were viewed at 2 frames per second. No female is in either. Their metadata gives the export time only, so the filming date is not known. Both were exported more than four hours before the evening encounter and cannot show it. Frame matching found no convincing source among the five morning clips from 10:36 to 10:44. They may come from originals that have not been found. The silk in the first is not matched to the tree 3 nest, and the male is not matched to the evening male.
+
+## The four edits of 24 December
+
+Spider_on_nest_close_up, Full_clip_steadied_evened_out and MacroCut_1000307687 are cuts of 180302. MacroCut_1000307723_reddit is a macro of the male on the nest, probably cut from 183232 by its colour and framing; it was not matched frame by frame. They add nothing beyond the originals.
 
 ## Corrections made along the way
+
+- The checklist said on 25 December that the spider in clip 7 was arriving from the left. It is the male, already on the nest when the clip opens; he steps off to the left and climbs back.
+- It also said the nest was empty at 18:44:36. Enlarged, her legs are already on its left edge.
+- It gave the gap before he was on the nest as about 80 seconds. It is 66 seconds, because the bare nest is in view again at the end of clip 6.
+
+- `20261223_182032.mp4` was called clip 7 until 16:05 on 25 December. It is clip 6. Brendan's phone folder shows it last modified at 18:21, 653,323 KB, which fits 0:56, and shows a separate `20261223_182233.mp4` last modified at 18:26, 2,752,888 KB, which fits 3:54. Lengths are to be confirmed from the files.
+- `20261223_182032.mp4` finished uploading at about 01:09 on 25 December and was missed at 02:46, because the search filtered on creation date and Drive dates a file from when its upload began.
+- The two edited exports above were watched on 24 December but not listed by name, so another check counted them as unwatched.
 
 - An early working note called the "_ai" files enhanced. They are Brendan's 10 fps conversions.
 - An early count of 17 clips was wrong. One was a duplicate upload.
@@ -123,7 +184,7 @@ At 2 to 3 frames per second a movement shorter than about half a second could be
 
 - "Probably no new clutch" was given too much weight in the first version. It is now unresolved.
 - The first version said there was no rhythmic palp movement. There is.
-- The first version treated the unfilmed parts as absent. Two of the seven encounter clips had not been uploaded.
+- The first version treated the unfilmed parts as absent. Two of the seven encounter clips had not been uploaded, and the return and departure were in clips nobody had yet copied.
 
 ## Files
 
