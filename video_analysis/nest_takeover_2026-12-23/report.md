@@ -170,7 +170,7 @@ Both were viewed at 2 frames per second. No female is in either. Their metadata 
 
 ## The four edits of 24 December
 
-Spider_on_nest_close_up, Full_clip_steadied_evened_out and MacroCut_1000307687 are cuts of 180302. MacroCut_1000307723_reddit is a macro of the male on the nest, probably cut from 183232 by its colour and framing; it was not matched frame by frame. They add nothing beyond the originals.
+Spider_on_nest_close_up, Full_clip_steadied_evened_out and MacroCut_1000307687 are cuts of 180302. Those three add nothing beyond the originals. MacroCut_1000307723_reddit is different: one unbroken 55 s macro of the male on the nest. An earlier version of this report said it was probably cut from 183232. That was wrong: it matches no frame of any original here, so the export may be the only copy.
 
 ## The small spider below the nest
 
@@ -201,3 +201,7 @@ Found by the draft check for v6.0, which was right. This report had logged it as
 ## Files
 
 `takeover_clip_index.csv`, `takeover_triage.csv`, `takeover_bouts.csv`, `takeover_figure.jpg`, `nest_state_comparison.jpg`, `nest_22-23_dec_registered.jpg`, `palp_movement.jpg`, `male_markings_comparison.jpg`, `v5.9_insert_nest_takeover.md`
+
+## Aftermath (added 25 December 2026)
+
+By 17:12 on 25 December the nest was in scraps and the female was not seen. What destroyed it was not filmed. The female was already missing her right hind leg, and has shown only seven legs since 25 November, so the male did not take it. See [the 25 December report](../christmas_day_2026-12-25/report.md).
