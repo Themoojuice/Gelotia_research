@@ -188,8 +188,8 @@ Every accepted observation from this study, oldest first. “Notes” are my tim
 | 6 Dec 2026, 22:13–22:20 | Female M | Clutch, day 12, evening: dark-bodied postembryos with legs; translucent tubular structures among them <sup class="aq" id="q307"><a href="#qq307">Q307</a></sup> | 20261206_221310 to _222053 (50) |
 | 7 Dec 2026, 23:49–23:51 | Female M | Clutch, day 13: young already dark and setose, legs banded (19 photographs through the wall) | 20261207_234940 to _235142 (19) |
 | 8 Dec 2026, 00:12 | Female M | Clutch, day 14: young dark and densely setose, legs banded, moving in the silk while she sits on them, filmed through the acrylic (Fig. 14K; Video S9) | Video MacroCut_1000296227 (29 s; 4K, 60 fps) |
-| 8 Dec 2026, 19:02–19:03 | Female J (nest Y) | On her sheet below the tuft of planthopper wax (Fig. 9C) | 20261208_190218, _190224, _190338 |
-| 8 Dec 2026, 19:06–19:15 | Female K | In a cavity beneath a moss-covered knob of bark on tree 3, behind a silk curtain (Fig. 9A) | 20261208_190637 to _191108; video 20261208_191537 |
+| 8 Dec 2026, 19:02–19:03; 19:15 | Female J (nest Y) | On her sheet below the tuft of planthopper wax (Fig. 9C); still there at 19:15, in the same posture as at 19:03 (22 s of video; earlier drafts listed it under female K) | 20261208_190218, _190224, _190338; video [20261208_191537](https://drive.google.com/file/d/1FSRe2ytEIzdC7c_-2sH885MGTM8fRCqb/view) |
+| 8 Dec 2026, 19:06–19:11 | Female K | In a cavity beneath a moss-covered knob of bark on tree 3, behind a silk curtain (Fig. 9A) | 20261208_190637 to _191108 |
 | 8 Dec 2026, 19:30–19:31 | Female, tree 4, nest 1 | On a white sheet on open bark | 20261208_193007 to _193104 (4) |
 | 10 Dec 2026, 19:01 | Female D (nest X) | On her sheet | 20261210_190152 |
 | 10 Dec 2026, 19:08–19:09 | Female K | Same place; a dense white mass of silk now on the underside of the knob above her (Fig. 9B) | 20261210_190854 to _190904 (4) |

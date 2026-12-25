@@ -476,12 +476,12 @@ No adult; egg clutch about 25 to 30 eggs. Captive, clear acrylic wall, home. 202
 
 ### 20261208_191537.mp4
 
-Adult female (1). Wild, night, dense white silk under a mossy bark overhang. 2026-12-08 19:15:37 (Samsung file name (local time, AEST)). [Watch on Drive](https://drive.google.com/file/d/1IQvdUWS6et1j_1ltwDLb1NvP0KUOx2gr/view)
+Adult female (1). Wild, night, dense white silk sheet beside a bark ridge. 2026-12-08 19:15:37 (Samsung file name (local time, AEST)). [Watch on Drive](https://drive.google.com/file/d/1IQvdUWS6et1j_1ltwDLb1NvP0KUOx2gr/view)
 
 - 00:00 to 00:22: guards, motionless in the silk
 - 00:15 to 00:20: eyes and pale palps in focus
 
-**Use:** Figure still at 00:18 (overhang nest). **Animal:** Female K (overhang nest, tree 3 rear) (Moderate-high (K)). **Caveat:** Match by time with K photographs and overhang; tree from the 20 Dec walkthrough. **Draft:** Fig 9A; S1 8 Dec 2026.
+**Use:** Figure still at 00:18 (tree 3 wax nest). **Animal:** Female of the planthopper-wax nest, tree 3 (High for the nest). **Caveat:** Corrected 25 Dec: first placed at the knob by time alone; it matches photograph 20261208_190338. **Draft:** S1 8 Dec 2026.
 
 ### 20261210_192807.mp4
 
