@@ -1,6 +1,6 @@
 # New footage of 25 December 2026: what it shows and where it goes
 
-Thirteen phone clips from 25 December (about 22 min) and one macro export from 23 December (MacroCut_1000307723). Every clip was covered start to end by sampled frames, not at every frame; `clip_log.csv` gives times, GPS and coverage. The 25 December clips were not found on Drive that evening. The 1:57 clip Brendan saved separately had not reached the folder by 20:16.
+Thirteen phone clips from 25 December (about 22 min) and one macro export from 23 December (MacroCut_1000307723). Every clip was covered start to end by sampled frames, not at every frame; `clip_log.csv` gives times, GPS and coverage. Correction, 26 December: the evening check said none of the 25 December clips were on Drive. That was wrong for 170736 and 171556, which had been there since 17:25. The 1:57 clip Brendan saved separately had not reached the folder by 20:16.
 
 ## 1. Tree 3 nest: gone (fig/tree3_nest_before_after.jpg)
 
@@ -68,4 +68,6 @@ Frames were aligned on the bark so that hand shake neither hides nor fakes movem
 
 - **23 December, 183232, 183833 and 184719.** Rechecked from the originals on Drive, at 5, 5 and 3.3 frames per second. The male holds his place on the sheet, the female stays still on the bark, and the spider on the nest at 18:47 does not leave it. No new behaviour, no egg and no other animal seen.
 
-Still to do, all only on the laptop: closer passes of 174032, 174649 and 174903 from 25 December, and of 184016, 184250 and 184422 from 23 December.
+- **23 December, 184016 and 184250.** Rechecked on 26 December from the originals on Drive. 184016 at 5 frames per second to 0:20 and 3.3 after that; 184250 at 5, except two blurred pans. In 184016 the male stays on the sheet for the whole clip. In 184250 he and the female hold their places. The very small jumping spider turns on the spot on the moss, mostly at 0:09-0:13, and does not leave. Its identification is unchanged (*Gelotia* about 70%). No contact and no egg seen.
+
+Not done: closer passes of 174032, 174649 and 174903 from 25 December, and of 184422 from 23 December. On 26 December at 08:30 they were not found on Drive and the laptop was offline. All four have been watched start to end at about 1 frame per second or more. `20261225_200746.mp4` (created on Drive at 20:11 on 25 December) has not been opened: the download was refused.

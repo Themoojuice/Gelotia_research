@@ -152,8 +152,8 @@ Novelty, as judgement:
 | 182233 | None. Every frame was aligned to one reference, then sampled | 5 per second throughout (completed 25 December, evening) |
 | 183232 | None | 5 per second whenever a spider is in shot; 1 per second elsewhere (rechecked 25 December, evening) |
 | 183833 | None | 5 per second, except 1 per second at 0:16-0:21; 7.5 per second at 0:07-0:16 and 0:25-0:31 (rechecked 25 December, evening) |
-| 184016 | None | 0.8 per second |
-| 184250 | None | 1 per second to 0:20, then 2; 5 per second at 0:43-0:58 |
+| 184016 | None | Original from Drive, 26 December: 5 per second to 0:20, then 3.3 |
+| 184250 | None | Original from Drive, 26 December: 5 per second, except the blurred pans at 0:19-0:20 and 0:38-0:42 (1 per second) |
 | 184422 | 0:14-0:19, cropped to the nest | 5 per second at 0:13-0:25; 1.25 at 1:38-2:06; 0.9 elsewhere |
 | 184719 | None | 3.3 per second at 0:11-0:38, cropped to the nest; 1 per second elsewhere (rechecked 25 December, evening) |
 
@@ -174,7 +174,7 @@ Spider_on_nest_close_up, Full_clip_steadied_evened_out and MacroCut_1000307687 a
 
 ## The small spider below the nest
 
-Found by the draft check for v6.0, which was right. This report had logged it as a "small dark insect". It is a jumping spider: dark, square-fronted carapace with a white mark on the midline toward the rear, translucent legs with dark bands, and a mottled brown abdomen with a pale patch. It matches the captive *Gelotia* spiderling of Fig. 14L in all but the browner abdomen. It moves its legs and shifts its body but stays put for 19 s.
+Found by the draft check for v6.0, which was right. This report had logged it as a "small dark insect". It is a jumping spider: dark, square-fronted carapace with a white mark on the midline toward the rear, translucent legs with dark bands, and a mottled brown abdomen with a pale patch. It matches the captive *Gelotia* spiderling of Fig. 14L in all but the browner abdomen. It moves its legs and turns on the spot, mostly between 0:09 and 0:13, but does not leave the moss edge in 19 s.
 
 *Gelotia* spiderling: about 70%. The doubt is *Jacksonoides*, which lives on the same bark. The project has no confirmed photograph of a *Jacksonoides* spiderling, so it cannot be excluded by comparison. That it came from this nest is not shown. It is probably the "nymph" Brendan mentions at 18:47:34.
 
