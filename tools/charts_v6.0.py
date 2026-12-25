@@ -103,26 +103,26 @@ f.legend(handles=[Line2D([],[],marker='o',ls='',color=K,ms=8,label='wild'),Line2
 save(f,'f22_seasonal.jpg')
 
 # Fig 25
-L=['D1 · tree 1, low','E1 · tree 1, high','G1 · tree 2, high','D2 · tree 1, low, same hollow (nest X)','J1 · tree 3 (nest Y)','K1 · tree 3, under a knob','Tree 4, nest 1','Tree 4, nest 2','R1 · Redlynch','M1 · female M (indoors)','C1 · female C (indoors)']
+L=['D1 · tree 1, low','E1 · tree 1, high','G1 · tree 2, lower site','D2 · tree 1, low, same hollow (nest X)','J1 · tree 3 (nest Y)','K1 · tree 3, under a knob','Tree 4, nest 1','Tree 4, nest 2','R1 · Redlynch','M1 · female M (indoors)','C1 · female C (indoors)']
 f,ax=plt.subplots(figsize=(9.8,6.1)); f.subplots_adjust(left=.265,right=.985,top=.97,bottom=.17)
-frame(ax,L,d(10,24,0),d(12,26,0),7,d(10,26,0)); ax.set_ylim(10.6,-1.3)
-end=d(12,23,18)
+frame(ax,L,d(10,24,0),d(12,27,0),7,d(10,26,0)); ax.set_ylim(10.6,-1.3)
+end=d(12,25,18)
 def at(*x): return [d(m,q,18) for m,q in x]
 ax.scatter([d(10,25,16),d(10,31,12),d(11,14,18),d(12,23,18)],[-.85]*4,marker='D',s=45,color=O,zorder=5); ax.text(d(11,15,18),-.85,'adult males (tree 1, then nest Y)',va='center',fontsize=10)
 win(ax,0,d(10,30,0),d(10,31,12),G); bar(ax,0,d(10,31,12),d(11,2),G); dots(ax,0,at((10,30)),G); cross(ax,0,d(11,2)); ax.text(d(11,3,12),0,'bitten open by 31 Oct',va='center',fontsize=10)
 win(ax,1,d(11,18,0),d(11,20,18),G); bar(ax,1,d(11,20,18),d(12,2,16),G); dots(ax,1,at((11,24),(11,25),(11,26)),G); dots(ax,1,[d(11,29,13),d(11,30,18),d(12,1,18)],G,True); cross(ax,1,d(12,2,16)); ax.text(d(12,4),1,'torn open by ants, 2 Dec',va='center',fontsize=10)
 bar(ax,2,d(11,24,12),d(11,26,18),G,.4); dots(ax,2,at((11,24),(11,25)),G); dots(ax,2,at((11,26)),G,True); dotted(ax,2,d(11,26,20),d(12,3),G); cross(ax,2,d(12,3,12)); ax.text(d(12,5),2,'eaten, date not known',va='center',fontsize=10)
-win(ax,3,d(11,26,18),d(11,29,13),G); bar(ax,3,d(11,29,13),d(12,15,19),G); dots(ax,3,at((11,29),(11,30),(12,1),(12,2),(12,3),(12,5),(12,10),(12,11),(12,14),(12,15)),G); cross(ax,3,d(12,17,18))
-win(ax,4,d(11,26,19),d(11,30,18),G); bar(ax,4,d(11,30,18),end,G); dots(ax,4,at((11,30),(12,1),(12,2),(12,3),(12,5),(12,8),(12,10),(12,11),(12,14),(12,15),(12,17),(12,20),(12,22)),G); dots(ax,4,[d(12,19,8)],G,True)
+win(ax,3,d(11,26,18),d(11,29,13),G); bar(ax,3,d(11,29,13),d(12,15,19),G); dots(ax,3,at((11,29),(11,30),(12,1),(12,2),(12,3),(12,5),(12,10),(12,11),(12,14),(12,15)),G); cross(ax,3,d(12,17,18)); bar(ax,3,d(12,23,10),end,G,.4); dots(ax,3,[d(12,23,18),d(12,25,17)],G); ax.text(end,2.7,'new sheet, 23 Dec ',ha='right',va='center',fontsize=9.5)
+win(ax,4,d(11,26,19),d(11,30,18),G); bar(ax,4,d(11,30,18),d(12,23,19),G); dotted(ax,4,d(12,23,19),d(12,25,17),G); cross(ax,4,d(12,25,17)); dots(ax,4,at((11,30),(12,1),(12,2),(12,3),(12,5),(12,8),(12,10),(12,11),(12,14),(12,15),(12,17),(12,20),(12,22)),G); dots(ax,4,[d(12,19,8)],G,True)
 def tri(y,x,t,ha='center',dy=-.3): ax.scatter([x],[y-.3],marker='v',s=48,color=B,zorder=6); ax.text(x+T(days=.6) if ha=='left' else x,y-.34 if ha=='left' else y-.47,t,fontsize=9.5,ha=ha,va='center' if ha=='left' else 'bottom',color=K)
 tri(4,d(12,12,14),'dark young'); tri(4,d(12,19,15),'skins only')
 bar(ax,5,d(12,10,19),d(12,12,8),G,.4); dots(ax,5,at((12,8),(12,10),(12,11)),G); cross(ax,5,d(12,12,14)); ax.text(d(12,7),5,'bark knob fell, 11–12 Dec',va='center',ha='right',fontsize=10)
-bar(ax,6,d(12,8,19),end,G,.4); dots(ax,6,at((12,8),(12,11),(12,17),(12,19),(12,20),(12,22)),G)
-win(ax,7,d(12,14,19),d(12,15,19),G); bar(ax,7,d(12,15,19),end,G); dots(ax,7,at((12,15),(12,17),(12,19),(12,20),(12,22)),G)
+bar(ax,6,d(12,8,19),d(12,11,19),G,.4); win(ax,6,d(12,11,19),d(12,13,12),G); bar(ax,6,d(12,13,12),end,G); dots(ax,6,at((12,8),(12,11),(12,17),(12,19),(12,20),(12,22),(12,25)),G); ax.scatter([d(12,25,17)],[5.7],marker='v',s=48,color=B,zorder=6); ax.text(d(12,25,0),5.62,'dark young',fontsize=9.5,ha='right',va='center',color=K)
+win(ax,7,d(12,14,19),d(12,15,19),G); bar(ax,7,d(12,15,19),end,G); dots(ax,7,at((12,15),(12,17),(12,19),(12,20),(12,22),(12,25)),G)
 bar(ax,8,d(11,21,18),d(11,22,18),G,.4); dots(ax,8,at((11,22)),G); dotted(ax,8,d(11,23,0),d(11,28),G); ax.text(d(11,29),8,'not checked since',va='center',fontsize=10)
 bar(ax,9,d(11,24,12),d(12,15,7),O); dotted(ax,9,d(12,15,8),end,O); dots(ax,9,at((12,2),(12,6),(12,8)),O); tri(9,d(12,3,18),'hatching, day 9'); tri(9,d(12,15,7),'first free spiderling, day 21')
 bar(ax,10,d(11,26,22),d(11,29,18),O); dots(ax,10,at((11,27),(11,29)),O); dotted(ax,10,d(11,29,20),d(12,22,18),O); ax.text(d(12,2),10.34,'sheet holed and empty on 22 Dec',va='center',fontsize=10)
-ax.axvline(end,color=M,ls=(0,(4,3)),lw=1.1,zorder=1); ax.text(end,-1.1,'data to 23 Dec ',ha='right',fontsize=9.5,color=M)
+ax.axvline(end,color=M,ls=(0,(4,3)),lw=1.1,zorder=1); ax.text(end,-1.1,'data to 25 Dec ',ha='right',fontsize=9.5,color=M)
 f.legend(handles=[Patch(color=G,label='clutch, wild'),Patch(color=O,label='clutch, indoors'),Patch(color=G,alpha=.4,label='guarded; laying date unknown'),Patch(fc='white',ec=M,hatch='////',label='laying window'),
 Line2D([],[],marker='o',ls='',color=K,ms=7,label='female on nest'),Line2D([],[],marker='o',ls='',mfc='white',mew=1.6,color=K,ms=7,label='female absent, nest present'),Line2D([],[],marker='X',ls='',ms=9,color=R,label='lost'),Line2D([],[],marker='v',ls='',ms=8,color=B,label='young seen'),Line2D([],[],ls=(0,(1.5,2)),color=M,lw=2,label='not checked, or fate open')],loc='lower center',ncol=5,frameon=False,fontsize=9.5,bbox_to_anchor=(.5,0),columnspacing=1.3,handletextpad=.5)
 save(f,'f23_season2627.png')

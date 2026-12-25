@@ -246,6 +246,12 @@ Every accepted observation from this study, oldest first. “Notes” are my tim
 | 23 Dec 2026, 18:22–18:43 | Adult male on nest Y; a female off it | On the sheet from 18:22:33, off it twice for about 40 and 27 s, and on it in every later clip that shows the nest, to 18:43:48; a full turn on the silk at 18:32:35. A female with a full abdomen on bark at 18:31:43, and beside the nest at 18:32:57 and 18:43:21 (Fig. 27F–H, J; Video S10) | Videos 20261223_182233, _182933, _183143, [_183232](https://drive.google.com/file/d/19iQX20WbOWxpa4FXswNe4ulXt7xZXtdq/view), _183644, _183833, _184016, [_184149](https://drive.google.com/file/d/1yr1kKzvud9JiznOsvGNmFHZfctGc4vcY/view), _184250 |
 | 23 Dec 2026, 18:42:50–18:43:08 | Very small jumping spider, probably a *Gelotia* spiderling | On mossy bark just below nest Y (Fig. 27I; Video S10) | Video 20261223_184250 (0:00–0:18) |
 | 23 Dec 2026, 18:44–18:47 | Female of nest Y; adult male | She climbs back onto the nest at 18:44:36–18:44:41; he walks away on the trunk to 18:47:05; a spider settled on the nest at 18:47:58 (Fig. 27K, L; Video S10) | Videos 20261223_184422, _184719 |
+| 23 Dec 2026, evening (time not recorded) | Adult male on nest Y | On the sheet throughout, in one unbroken view | MacroCut_1000307723 (55 s; an export; its sound matches no clip of that day and its original has not been found) |
+| 25 Dec 2026, 17:08 | Nest X, tree 1, low; a female | On the white sheet; no eggs visible | Video 20261225_170736 (0:57–1:03) |
+| 25 Dec 2026, 17:10–17:47 | Tree 4, nest 1: female and young | The sheet torn; the female at its upper edge; below her at least eight dark young with pale-banded legs, and a pale amber body; no movement seen in the young (Fig. 22M; Video S11) | Videos 20261225_170953 (1:05–1:39), _173613, _173712, _174032 (0:45–1:15), _174649 |
+| 25 Dec 2026, 17:10; 17:38 | Tree 4, nest 2: female | On an intact, fluffy sheet | Videos 20261225_170953 (0:49–0:54), _173828 |
+| 25 Dec 2026, 17:11–17:50 | Nest Y | In scraps; no spider, eggs or young (Fig. 27N) | Videos 20261225_170953 (1:55–2:18), _171556 (1:52–2:08), _174903 (1:08–1:20) |
+| 25 Dec 2026, 17:14; 17:51 | Tree 2, lower site; a large female | On bare bark; no sheet | Videos 20261225_170953 (4:20–4:55), _174903 (1:51–2:06) |
 
 </div>
 
@@ -359,6 +365,7 @@ Panels carried over from v4.13 keep their sources, renumbered; new panels are li
 | 22J | spood-stack-20261219-164335.jpg | 19 Dec 2026, afternoon (stack made 16:43) | Site 1, tree 3 | Focus-stacked; cropped; resized |
 | 22K | 20261217_184734.jpg | 17 Dec 2026, 18:47 | Site 1, tree 1 | Cropped; resized |
 | 22L | 20261211 (18:47) and 20261219 (15:11) photographs; frames from videos 20261222_190721, 20261223_103201 and 20261223_175321 | 11–23 Dec 2026 | Site 1, tree 1 | Aligned by matched bark marks; cropped; dates, times and a common grid drawn on |
+| 22M | Video 20261225_174032, 17:41:19 | 25 Dec 2026 | Site 1, tree 4 | Single video frame (4K); cropped |
 | 27A | Video 20261223_175627, 18:02:19 | 23 Dec 2026 | Site 1, tree 3 | Single video frame (720p); cropped; enlarged |
 | 27B | Video 20261223_180525, 18:06:10 | 23 Dec 2026 | Site 1, tree 3 | Single video frame (720p); cropped; enlarged |
 | 27C | Video 20261223_181320, 18:14:02 | 23 Dec 2026 | Site 1, tree 3 | Single video frame (720p); cropped; enlarged |
@@ -371,6 +378,8 @@ Panels carried over from v4.13 keep their sources, renumbered; new panels are li
 | 27J | Video 20261223_184250, 18:43:25 | 23 Dec 2026 | Site 1, tree 3 | Single video frame (4K); cropped |
 | 27K | Video 20261223_184422, 18:44:45 | 23 Dec 2026 | Site 1, tree 3 | Single video frame (4K); cropped |
 | 27L | Video 20261223_184422, 18:46:15 | 23 Dec 2026 | Site 1, tree 3 | Single video frame (4K); cropped |
+| 27M | Video 20261223_184719, 18:47:53 | 23 Dec 2026 | Site 1, tree 3 | Single video frame (4K); cropped |
+| 27N | Video 20261225_171556, 17:17:52 | 25 Dec 2026 | Site 1, tree 3 | Single video frame (4K); cropped |
 | S2A | 20261030_183021.jpg | 30 Oct 2026, 18:30 | Site 1 | Cropped to the eye region; rotated 180° |
 | S2B | 20261114_175941.jpg | 14 Nov 2026, 17:59 | Site 1 | Cropped to the eye region; rotated 180° |
 | S2C | 20261215_185915.jpg | 15 Dec 2026, 18:59 | Site 1 | Cropped to the eye region |
@@ -551,6 +560,7 @@ Short clips cut from the original videos and re-encoded at 720 pixels without so
 <figure class="vid" id="videos8"><video controls muted loop playsinline preload="metadata" poster="vid/sv08_female_eggsac_night_20251230.jpg"><source src="vid/sv08_female_eggsac_night_20251230.mp4" type="video/mp4"></video><figcaption><b>Video S8.</b> Female A on and beside a fluffy silk sheet at her nest site, tree 1 of Site 1, 28 December 2025, 10:41 (CapCut edit exported on 30 December, darkened; earlier drafts took it for a night record).</figcaption></figure>
 <figure class="vid" id="videos9"><video controls muted loop playsinline preload="metadata" poster="vid/sv09_femaleM_young_20261208.jpg"><source src="vid/sv09_femaleM_young_20261208.mp4" type="video/mp4"></video><figcaption><b>Video S9.</b> Female M’s young on day 14, 8 December 2026, 00:12, filmed through the enclosure wall while she sits on them: dark, setose and moving (12 s from 14 s into the clip; Fig. 14K).</figcaption></figure>
 <figure class="vid" id="videos10"><video controls muted loop playsinline preload="metadata" poster="vid/sv10_takeover_20261223.jpg"><source src="vid/sv10_takeover_20261223.mp4" type="video/mp4"></video><figcaption><b>Video S10.</b> A male at and on the nest of a resident female (nest Y), tree 3 of Site 1, 23 December 2026. First 12 s: the female on her sheet (left), the male to the right; he turns and runs down the trunk (18:06:01–18:06:13). Four shorter pieces follow, each after a cut and not all in order of time: a male on the sheet in her place (18:41:52, 6 s); the male turning through a full circle on the silk (18:32:34, 8 s, partly out of focus); a very small spider, probably a spiderling, on the bark, the camera then moving up to the male on the nest (18:43:03, 13 s); and the female climbing back onto the nest from its left edge (18:44:37, 8 s). The first and last parts are cropped, the first from 720p video.</figcaption></figure>
+<figure class="vid" id="videos11"><video controls muted loop playsinline preload="metadata" poster="vid/sv11_tree4_young_20261225.jpg"><source src="vid/sv11_tree4_young_20261225.mp4" type="video/mp4"></video><figcaption><b>Video S11.</b> Young at nest 1 on tree 4, Site 1, 25 December 2026, 17:41 (12 s from 45 s into clip 20261225_174032; cropped). The movement is the camera’s; no spiderling is seen to move.</figcaption></figure>
 </div>
 
 ### S11. Telling females D and E apart {#s11}
@@ -560,4 +570,11 @@ Adult females do not moult again, so the pattern of white hairs in the eye regio
 <figure class="fig" id="figs2">
 <div class="grid g1"><div class="p"><img src="fig/fs2_faces.jpg" alt="Six close-ups of the eye region of two female Gelotia, a narrow white V in four and a broad white patch in two"></div></div>
 <figcaption><b>Figure S2.</b> The eye region of the female in female D’s hollow (A–D) and of female E (E–F), Site 1, tree 1, 2026. A, female D on her first nest, 30 October, 18:30, front view; B, the female in the hollow, 14 November, 17:59, front view (Fig. 10F); C, the female on the sheet of nest X, 15 December, 18:59, front view; D, the female on nest X from above, 29 November, 13:35; E, female E at her site, 18 November, 17:59, enormously gravid, front view from above; F, female E guarding her eggs, 24 November, 18:25, front view. Cropped from camera photographs and rotated so that the anterior median eyes are at the bottom; not to the same scale.</figcaption>
+</figure>
+
+Figure S3 shows the one natural mark that could be followed, the missing leg of female J (Methods).
+
+<figure class="fig" id="figs3">
+<div class="grid g1"><div class="p"><img src="fig/fs3_seven_legs.jpg" alt="Six views of a female Gelotia from above, each with three legs on her right side marked by yellow dots"></div></div>
+<figcaption><b>Figure S3.</b> The female of nest Y (female J), tree 3 of Site 1, 26 November – 23 December 2026, with three legs on her right (yellow dots) and four on her left. A, 26 November, 18:41 (focus-stacked); B, 30 November, 18:15; C, 8 December, 19:03; D, 15 December, 19:00; E, 17 December, evening (focus-stacked); the legs of her left side are partly out of focus; F, 23 December, 18:33, off the nest while the male was on it: the arrow marks the stump of the right fourth leg. The dots and arrow are added. Cropped; not to the same scale or orientation.</figcaption>
 </figure>

@@ -17,7 +17,7 @@
 
 | When | What | Done when |
 |---|---|---|
-| Now – 20 Jan 2027 | **Collect.** The two tree 4 nests, nest Y and D’s hollow every 2–3 days, with a frontal photograph of every female; female M’s brood and female C’s clutch daily; keep the logger running | Every 2026–27 clutch has an outcome or a last-seen date |
+| Now – 20 Jan 2027 | **Collect.** The two tree 4 nests, the bark around the lost nest Y and D’s hollow every 2–3 days, with a frontal photograph of every female; female M’s brood and female C’s clutch daily; keep the logger running | Every 2026–27 clutch has an outcome or a last-seen date |
 | By 20 Jan 2027 | **Freeze the data** | S1, Table 4 and Fig. 25 final |
 | In parallel | **Identity.** Palps in standard views; a female for the epigyne; write to the Queensland Museum about vouchers; choose a taxonomist | Identity paragraph written, or the decision to submit as *Gelotia* sp. |
 | 20 Jan – 28 Feb | **Write.** Answer the author queries; cut the main text by about a third; scale bars; site-precision decision | No open queries |
@@ -58,6 +58,7 @@ Every change with its evidence and confidence is in `review/v6.0_correction_ledg
 **Added**
 
 - **A male on a female’s nest, 23 December 2026** (section 11, Fig. 27, Video S10, a Discussion passage). All 24 clips of that day have now been watched. The male held the nest for about 21 minutes and the female took it back. Panel letters of Fig. 27 have changed, and Video S10 is longer. The film also shows a very small spider, probably a spiderling, just below the nest.
+- **25 December 2026:** the nest that the male had occupied was in scraps, cause unknown (Fig. 27M, N); its female is shown to have had seven legs since November (Fig. S3); and a second wild brood was filmed with its mother on tree 4 (Fig. 22M, Video S11), which moves that laying to about 11–13 December.
 - **Repeated clutches, stored sperm and what a male can gain** (Discussion): an exploratory daily risk of losing a clutch, remating, what a female could see of the palps, and a paragraph marked as speculation.
 - **22 December 2026:** females on three nests by torchlight, a swollen female at the lost low nest on tree 1, and female C’s sheet found holed and empty.
 - Fifteen references, among them a *ZooKeys* paper of 8 December 2026 that touches *Gelotia*; it names no new species.
