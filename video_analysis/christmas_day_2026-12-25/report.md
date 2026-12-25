@@ -66,4 +66,6 @@ Frames were aligned on the bark so that hand shake neither hides nor fakes movem
 - **Low tree 1 female.** Abdomen shrunken and wrinkled, so she has very probably laid (about 90%). No egg is visible; she covers the sheet (fig/tree1_low_female.jpg).
 - **23 December, 20261223_182233.** Rechecked at 5 frames per second, 0:27-1:24, 1:57-2:27 and 3:00-3:45. No egg on the bare sheet and no other animal on it.
 
-Still to do: closer passes of 174032, 174649 and 174903, and of the later 23 December clips viewed at 2 frames per second or slower (183232, 183833, 184016, 184250, 184422, 184719).
+- **23 December, 183232, 183833 and 184719.** Rechecked from the originals on Drive, at 5, 5 and 3.3 frames per second. The male holds his place on the sheet, the female stays still on the bark, and the spider on the nest at 18:47 does not leave it. No new behaviour, no egg and no other animal seen.
+
+Still to do, all only on the laptop: closer passes of 174032, 174649 and 174903 from 25 December, and of 184016, 184250 and 184422 from 23 December.

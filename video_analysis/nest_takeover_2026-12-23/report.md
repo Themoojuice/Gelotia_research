@@ -149,13 +149,13 @@ Novelty, as judgement:
 | 184149 | 0:00-0:22.7, cropped to the nest | |
 | 175321 | None | 2 per second |
 | 182032 | None | 1 per 1.5 s, plus 9 full-size frames |
-| 182233 | None. Every frame was aligned to one reference, then sampled | 3 per second throughout; 5 per second at 0:00-0:27, 1:24-1:57 and 2:27-3:00 |
-| 183232 | None | 1.5 per second; 5 per second at 0:00-0:14 and 0:41-0:57 |
-| 183833 | None | 1 per second; 7.5 per second at 0:07-0:16 and 0:25-0:31 |
+| 182233 | None. Every frame was aligned to one reference, then sampled | 5 per second throughout (completed 25 December, evening) |
+| 183232 | None | 5 per second whenever a spider is in shot; 1 per second elsewhere (rechecked 25 December, evening) |
+| 183833 | None | 5 per second, except 1 per second at 0:16-0:21; 7.5 per second at 0:07-0:16 and 0:25-0:31 (rechecked 25 December, evening) |
 | 184016 | None | 0.8 per second |
 | 184250 | None | 1 per second to 0:20, then 2; 5 per second at 0:43-0:58 |
 | 184422 | 0:14-0:19, cropped to the nest | 5 per second at 0:13-0:25; 1.25 at 1:38-2:06; 0.9 elsewhere |
-| 184719 | None | 1 per second |
+| 184719 | None | 3.3 per second at 0:11-0:38, cropped to the nest; 1 per second elsewhere (rechecked 25 December, evening) |
 
 At 2 to 3 frames per second a movement shorter than about half a second could be missed, and at 1 per second or slower anything shorter than a second or two. Every-frame viewing was of reduced crops, so very small leg or palp movements could still be missed. Morning clips were covered at 1 to 2 frames per second or slower, and the two edited midday exports at 2 per second. The morning photographs (104030, 104039, 104339, 104341, 104343, 104344) were opened: a male on the trunk edge in four, and nothing useful for the nest.
 
