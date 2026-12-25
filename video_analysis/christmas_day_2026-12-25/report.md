@@ -17,9 +17,9 @@ Thirteen phone clips from 25 December (about 22 min) and one macro export from 2
 
 ## 3. Tree 4 nest 1: a second wild brood under a living mother (fig/tree4_nest1_and_young.jpg)
 
-- **Film.** The sheet, intact on 20 and 22 December, is torn open. The female is alive at its upper edge. Below it lie at least 8 or 9 young, dark with pale banded legs, and one pale amber body.
+- **Film.** The sheet, intact on 20 and 22 December, is torn open. The female is alive at its upper edge. Below it lie 11 young, dark with pale banded legs, and one pale amber body. (First count: 8 or 9.) Two of the 11 sit apart from the group.
 - **Brendan.** "Is that dead babies?"
-- **Inference.** They are spiderlings, not cast skins: plump bodies, legs extended. Probably alive (about 85%); the doubt is that none moved between 17:41 and 17:47. Probably *Gelotia* (about 90%); *Jacksonoides* lives on these trees, and there is no confirmed photograph of its spiderling to compare. The amber body is unresolved.
+- **Inference.** They are spiderlings, not cast skins: plump bodies, legs extended. Probably alive (about 80%, down from 85% after the closer pass); the doubt is that none moved. Probably *Gelotia* (about 90%); *Jacksonoides* lives on these trees, and there is no confirmed photograph of its spiderling to compare. The amber body is unresolved.
 - **Date conflict.** Draft v6.0 has this clutch laid about 15-16 December (observer's belief). That makes the young 9-10 days old, but female M's young hatched on day 9 and looked like this by days 13-14. It was probably laid by about 12 December (about 85%); the doubt is outdoor temperature.
 
 ## 4. Other nests
@@ -54,3 +54,16 @@ Earlier called "probably cut from 183232". That was wrong. It is one unbroken 55
 | S1 site log | Add the nine Site 1 clips in clip_log.csv |
 
 Nothing here changes section 11's account of the 23 December encounter. The four clips from elsewhere are not *Gelotia* and are not for the paper.
+
+## Closer pass, evening of 25 December (in progress)
+
+Frames were aligned on the bark so that hand shake neither hides nor fakes movement. Aligned passages were judged from averaged images, difference maps and sample frames, not by eye on every frame. `clip_log.csv` gives the rates.
+
+- **Tree 4 young.** No movement in five aligned passages of 4 to 14 s. A young one away from the group holds the same pose, leg for leg, at 17:41:43 and 17:47:43 (fig/tree4_lone_young_two_times.jpg). Bodies are plump, with no shrivelling or mould. Resting young in a nest also keep still, so this does not settle whether they are alive. The amber body has colourless, collapsed legs and no dark carapace; it is probably a dead or failed one (about 75%). No separate cast skin was identified (fig/tree4_young_closeup.jpg).
+- **Tree 4 female.** Alert, directly above the young. She faces them at 17:37:12 and faces the other way by 17:37:50. No contact, feeding or attack seen.
+- **Tree 3 nest.** With both dates aligned on the bark (393 matched points), the sheet is gone from the whole centre while the bark, the planthopper wax and a white fleck beside the nest are unchanged (fig/tree3_sheet_aligned.jpg). Frayed silk remains at the lower edge. So the silk was removed without scraping the bark. That does not single out a culprit. A brown oval at the lower edge was already there on 23 December and is not a clue.
+- **Jacksonoides.** One is on film on the back of the same tree, at the broken knob, 17:13 on 25 December (fig/tree3_back_jacksonoides.jpg). The first pass logged Brendan's comment and missed the spider. It is a candidate as good as the others, with no evidence that it touched the nest.
+- **Low tree 1 female.** Abdomen shrunken and wrinkled, so she has very probably laid (about 90%). No egg is visible; she covers the sheet (fig/tree1_low_female.jpg).
+- **23 December, 20261223_182233.** Rechecked at 5 frames per second, 0:27-1:24, 1:57-2:27 and 3:00-3:45. No egg on the bare sheet and no other animal on it.
+
+Still to do: closer passes of 174032, 174649 and 174903, and of the later 23 December clips viewed at 2 frames per second or slower (183232, 183833, 184016, 184250, 184422, 184719).
