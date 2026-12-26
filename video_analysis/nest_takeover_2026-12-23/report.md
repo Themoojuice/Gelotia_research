@@ -205,3 +205,16 @@ Found by the draft check for v6.0, which was right. This report had logged it as
 ## Aftermath (added 25 December 2026)
 
 By 17:12 on 25 December the nest was in scraps and the female was not seen. What destroyed it was not filmed. The female was already missing her right hind leg, and has shown only seven legs since 25 November, so the male did not take it. See [the 25 December report](../christmas_day_2026-12-25/report.md).
+
+## Photographs that reached Drive on 26 December, 06:04
+
+All nine photographs from 20261223_185639 to 20261223_191001 and the stacks 200020 and 200241 are now on Drive, with other photographs from the 23rd.
+
+- **Tree 3 nest, 19:08:22 and 19:08:25 (20261223_190822, 190825).** The sheet is intact and one spider sits on it, 21 min after the last film frame of 18:47:58. Its sex and leg count cannot be read at this scale. A tape measure stands beside the nest: the sheet is about 13 by 12 mm (about 15% uncertainty, because the tape is nearer the camera than the bark) and stands at about 133 cm on the tape. The tape appears to start at the ground (185639, 191001).
+- **Tree 3 nest with the female away, 10:38:54 (spood-stack-20261223-153840, `tree3_bare_sheet_stack_1038.jpg`).** The sharpest view of the bare sheet so far; same crescent edge and oval opening as in the 10:34 and 18:14 frames. Pale leggy remains like cast skins lie under it. No egg is visible in any gap. The sheet was already dense that morning, so the "denser by evening" look is probably light and focus (about 80%). Lean for no new clutch: about 85%, up from 80%. Eggs under the dense upper part are still not excluded.
+- **Male, 10:45:23 to 10:45:26 (104523, 104524, 104526; stacks 133748 and 170007, `male_morning_stack_1045.jpg`).** The best stills of the morning male, on tree 3 by GPS and time.
+- **Male on the nest, 18:37:57 (stack 200020).** Taken during the occupation.
+- **Stack 200241** was photographed on 22 December at 16:37:33, at another site (below). Stack file names carry the processing time.
+
+**A separate lead, 22 December, 16:36 to 16:37.** Stacks 203116 and 200932 show a male with dark palps and a pale segment. Photograph 163739, about 25 s after the second one, shows a pale-palped, female-type spider under silk beside a bark knot. GPS on 163739 is -16.9080, +145.7654, about 6.2 km from Site 1. Probably *Gelotia* (about 75%; *Jacksonoides* not excluded). That the two were on the same trunk is inferred from the time gap, and they are never in one frame. Not in the video log.
+

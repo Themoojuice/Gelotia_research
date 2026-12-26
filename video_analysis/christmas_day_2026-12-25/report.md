@@ -71,3 +71,10 @@ Frames were aligned on the bark so that hand shake neither hides nor fakes movem
 - **23 December, 184016 and 184250.** Rechecked on 26 December from the originals on Drive. 184016 at 5 frames per second to 0:20 and 3.3 after that; 184250 at 5, except two blurred pans. In 184016 the male stays on the sheet for the whole clip. In 184250 he and the female hold their places. The very small jumping spider turns on the spot on the moss, mostly at 0:09-0:13, and does not leave. Its identification is unchanged (*Gelotia* about 70%). No contact and no egg seen.
 
 Not done: closer passes of 174032, 174649 and 174903 from 25 December, and of 184422 from 23 December. On 26 December at 08:30 they were not found on Drive and the laptop was offline. All four have been watched start to end at about 1 frame per second or more. `20261225_200746.mp4` (created on Drive at 20:11 on 25 December) has not been opened: it sits in a folder that is not link-shared, so the download asks for a sign-in. Its subject is unknown.
+
+## When the two sheets were lost
+
+Tape-measure photographs of 23 December show intact sheets on the tree 3 nest at 19:08 (190822, 190825) and on tree 4 nest 1 at 19:09 (190916, 190919; 32 bark points shared with 17 December photograph 183820). Tree 4 nest 2 was intact at 19:09:54 (190954; 222 points shared with 183803). On 25 December the tree 3 sheet was in scraps by 17:12 and tree 4 nest 1 was torn at 17:11, while nest 2 was intact. Both losses therefore fall in the same 46 hours, on two trees. A single cause is possible but not shown: the tree 4 brood had hatched, and a sheet can also be opened when young come out. Figure: `fig/nests_intact_23dec_1908.jpg`.
+
+`20261224_200629.mp4` (24 December, 20:06) shows an orange jumping spider on leaves about 2 km from Site 1. It is not *Gelotia* and does not narrow the window.
+
