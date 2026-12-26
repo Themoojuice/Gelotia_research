@@ -261,7 +261,7 @@ Every accepted observation from this study, oldest first. “Notes” are my tim
 | 26 Dec 2026, 15:53 | Female of nest Y | On bare bark, walking and turning; three legs on her right, four on her left; abdomen full | Video 20261226_155311 (0:40–1:05) |
 | 26 Dec 2026, 16:02–16:04 | Tree 4, nest 1: female and young | Mother over the torn silk; at least 8 dark young, at least 4 on bare bark; one pale body with two pink eye spots, a cast skin or a failed young one | Videos 20261226_160226 (0:03, 0:07, 0:20), _160327 |
 | 26 Dec 2026, 16:06 | Tree 4, probably nest 2; a female | On or beside her sheet (nest matched on bark, moderate) | Video 20261226_160623 |
-| 26 Dec 2026, 16:08 | Adult male, probably tree 3 | Both palps raised through much of the clip; no female in frame | Video 20261226_160823 |
+| 26 Dec 2026, 16:08 | Adult male, probably tree 3 | Palps held forward and apart, not raised (corrected from an earlier reading); no female in frame | Video 20261226_160823 |
 | 26 Dec 2026, 16:28–16:33 | Female of nest Y; adult male | He holds both palps raised, at first about ten body lengths behind her; her legs counted again at 1:30 of the second clip | Videos 20261226_162852, _162947 |
 | 26 Dec 2026, 16:33:35–16:36:32 | The same pair | Palps raised and first legs in a V, five times each; he runs past her, turns and mounts at 2:08; they break apart at 2:55 (Fig. 28; Video S12) | Video 20261226_163333 (177 s, unbroken) |
 | 26 Dec 2026, 16:39:04 | Female, tree 3 | On bark; no male seen near her | Video 20261226_163904 (0:01) |
