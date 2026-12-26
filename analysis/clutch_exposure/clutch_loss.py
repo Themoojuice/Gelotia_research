@@ -2,7 +2,7 @@
 """Exploratory daily loss rate of wild Gelotia clutches (Mayfield method).
 
 Rate = losses / days of exposure, assuming a constant daily hazard. Input:
-clutch_exposure.csv, from Table 4 of draft v5.9. Run: python3 clutch_loss.py
+clutch_exposure.csv, from Table 4 of draft v6.0, to 25 December 2026. Run: python3 clutch_loss.py
 
 low/mid/high_days run from laying; seen_* run from the first sight of the clutch
 and are blank where it was never seen intact. The headline figure uses wild
@@ -127,6 +127,7 @@ def stress_tests(rows, indoor):
         kept = [r for r in rows if not test(r)]
         show(label, *rate(kept, "mid_days")[:2])
 
+    show("low tree 1 brood of Nov 2026 taken as finished, not lost", lost - 1, days)
     without("without knob girl (eggs never seen)", lambda r: r["draft_letter"] == "K")
     without("without knob girl and the two notes-only clutches",
             lambda r: r["draft_letter"] == "K" or r["clutch"].startswith(("4", "5")))

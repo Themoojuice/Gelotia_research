@@ -1,6 +1,6 @@
 # Proposed changes to draft v6.0: implications of the 23 and 25 December footage
 
-25 December 2026. **Not applied.** `src/v6.0` and the draft page are unchanged; these wait for Brendan's answer. They come from `reports/takeover_implications_2026-12-25/implications_report.md` (branch `claude/hypotheses-2026-12-25`), each checked again here.
+25 December 2026. **Applied on 26 December**, after Brendan agreed to items 2, 3 and 4 and answered on item 1: he doubts weather and suspects that the male came back, which section 11 now gives as his suspicion. They come from `reports/takeover_implications_2026-12-25/implications_report.md` (branch `claude/hypotheses-2026-12-25`), each checked again here.
 
 | Change | Verdict |
 |---|---|
@@ -29,7 +29,7 @@
 | | 8 losses | 7 losses |
 |---|---|---|
 | To 20 Dec, 133.3 clutch-days (table as it stands) | 6.0% (2.6-11.8) | 5.3% (2.1-10.8) |
-| To 25 Dec, 146.8 clutch-days (tree 4 nests carried to 25 Dec; nest 1 laid 11-13 Dec) | 5.4% (2.4-10.7) | 4.8% (1.9-9.8) |
+| To 25 Dec, 146.8 clutch-days (tree 4 nests carried to 25 Dec; nest 1 laid 11-13 Dec) | 5.5% (2.4-10.7) | 4.8% (1.9-9.8) |
 | Surviving 21 days, to 25 Dec | 32% | 37% |
 
 The exposure table still has the old laying date for tree 4 nest 1, so the 25 December row should replace the old one. Nest Y is not counted as a lost clutch, because no eggs were seen in the new sheet.
@@ -38,7 +38,7 @@ The exposure table still has the old laying date for tree 4 nest 1, so the 25 De
 
 **Replace** the sentence beginning "Dividing losses by the days" and the one after it:
 
-> Dividing losses by the days on which clutches were at risk (Mayfield 1975) gives an exploratory estimate of about 5.4% a day to 25 December 2026 (8 losses in about 147 clutch-days; exact 95% interval 2.4–10.7%; 4.2–7.4% if every uncertain date is taken at its longest or shortest; `data/clutch_exposure.csv`). One of the eight is open to doubt: female D’s second sheet was 16–21 days old when it went, and female M’s first spiderling was walking free on day 21, so that brood may have finished and left, although no young or cast skins were seen. With seven losses the estimate is about 4.8% a day (1.9–9.8%). At these rates about a third of clutches would survive 21 days, the age at which female M’s first spiderling was walking free.
+> Dividing losses by the days on which clutches were at risk (Mayfield 1975) gives an exploratory estimate of about 5.5% a day to 25 December 2026 (8 losses in about 147 clutch-days; exact 95% interval 2.4–10.7%; 4.2–7.4% if every uncertain date is taken at its longest or shortest; `data/clutch_exposure.csv`). One of the eight is open to doubt: female D’s second sheet was 16–21 days old when it went, and female M’s first spiderling was walking free on day 21, so that brood may have finished and left, although no young or cast skins were seen. With seven losses the estimate is about 4.8% a day (1.9–9.8%). At these rates about a third of clutches would survive 21 days, the age at which female M’s first spiderling was walking free.
 
 Also to change if accepted: "Eight of nine" (Table of comparisons, limitations) gains "or seven, if one brood had already left"; "Of nine wild clutches whose end is known, one produced spiderlings" gains "and a second may have".
 

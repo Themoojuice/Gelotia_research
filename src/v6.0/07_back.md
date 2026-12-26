@@ -72,6 +72,8 @@ Jackson, R. R. & Hallas, S. E. A. (1986b). Predatory versatility and intraspecif
 
 Jackson, R. R. & Pollard, S. D. (1996). Predatory behavior of jumping spiders. *Annual Review of Entomology* 41: 287–308. doi:10.1146/annurev.en.41.010196.001443
 
+John, S. J. (2020). Hunting and brooding behaviour in *Phaeacius* sp. indet. (Araneae: Salticidae: Spartaeini), a new record for the Andaman Islands. *Peckhamia* 213.1: 1–6.
+
 Lim, M. L. M. & Li, D. (2004). Courtship and male–male agonistic behaviour of *Cosmophasis umbratica* Simon, an ornate jumping spider (Araneae: Salticidae) from Singapore. *Raffles Bulletin of Zoology* 52(2): 435–448. doi:10.5281/zenodo.13244299
 
 Maddison, W. P. (2015). A phylogenetic classification of jumping spiders (Araneae: Salticidae). *Journal of Arachnology* 43(3): 231–292. doi:10.1636/arac-43-03-231-292

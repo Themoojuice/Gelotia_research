@@ -58,7 +58,7 @@ Every change with its evidence and confidence is in `review/v6.0_correction_ledg
 **Added**
 
 - **A male on a female’s nest, 23 December 2026** (section 11, Fig. 27, Video S10, a Discussion passage). All 24 clips of that day have now been watched. The male held the nest for about 21 minutes and the female took it back. Panel letters of Fig. 27 have changed, and Video S10 is longer. The film also shows a very small spider, probably a spiderling, just below the nest.
-- **25 December 2026:** the nest that the male had occupied was in scraps, cause unknown (Fig. 27M, N); its female is shown to have had seven legs since November (Fig. S3); and a second wild brood was filmed with its mother on tree 4 (Fig. 22M, Video S11), which moves that laying to about 11–13 December.
+- **25 December 2026:** the nest that the male had occupied was in scraps, cause not filmed, weather unlikely, the male suspected by the author (Figs 27M, N, S4); its female is shown to have had seven legs since November (Fig. S3); and a second wild brood was filmed with its mother on tree 4 (Fig. 22M, Video S11), which moves that laying to about 11–13 December.
 - **Repeated clutches, stored sperm and what a male can gain** (Discussion): an exploratory daily risk of losing a clutch, remating, what a female could see of the palps, and a paragraph marked as speculation.
 - **22 December 2026:** females on three nests by torchlight, a swollen female at the lost low nest on tree 1, and female C’s sheet found holed and empty.
 - Fifteen references, among them a *ZooKeys* paper of 8 December 2026 that touches *Gelotia*; it names no new species.

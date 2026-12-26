@@ -251,6 +251,7 @@ Every accepted observation from this study, oldest first. “Notes” are my tim
 | 25 Dec 2026, 17:10–17:47 | Tree 4, nest 1: female and young | The sheet torn; the female at its upper edge; below her at least eight dark young with pale-banded legs, and a pale amber body; no movement seen in the young (Fig. 22M; Video S11) | Videos 20261225_170953 (1:05–1:39), _173613, _173712, _174032 (0:45–1:15), _174649 |
 | 25 Dec 2026, 17:10; 17:38 | Tree 4, nest 2: female | On an intact, fluffy sheet | Videos 20261225_170953 (0:49–0:54), _173828 |
 | 25 Dec 2026, 17:11–17:50 | Nest Y | In scraps; no spider, eggs or young (Fig. 27N) | Videos 20261225_170953 (1:55–2:18), _171556 (1:52–2:08), _174903 (1:08–1:20) |
+| 25 Dec 2026, 17:12–17:13 | *Jacksonoides* on tree 3 | On the back of the trunk, at the broken knob of female K’s site; named by the observer as he filmed | Video 20261225_170953 (3:05–3:15) |
 | 25 Dec 2026, 17:14; 17:51 | Tree 2, lower site; a large female | On bare bark; no sheet | Videos 20261225_170953 (4:20–4:55), _174903 (1:51–2:06) |
 
 </div>
@@ -380,6 +381,7 @@ Panels carried over from v4.13 keep their sources, renumbered; new panels are li
 | 27L | Video 20261223_184422, 18:46:15 | 23 Dec 2026 | Site 1, tree 3 | Single video frame (4K); cropped |
 | 27M | Video 20261223_184719, 18:47:53 | 23 Dec 2026 | Site 1, tree 3 | Single video frame (4K); cropped |
 | 27N | Video 20261225_171556, 17:17:52 | 25 Dec 2026 | Site 1, tree 3 | Single video frame (4K); cropped |
+| S4 | Videos 20261223_182233, about 18:24, and 20261225_170953, about 17:12 | 23 and 25 Dec 2026 | Site 1, tree 3 | Video frames; B turned and scaled to A on marks in the bark; cropped; circles added |
 | S2A | 20261030_183021.jpg | 30 Oct 2026, 18:30 | Site 1 | Cropped to the eye region; rotated 180° |
 | S2B | 20261114_175941.jpg | 14 Nov 2026, 17:59 | Site 1 | Cropped to the eye region; rotated 180° |
 | S2C | 20261215_185915.jpg | 15 Dec 2026, 18:59 | Site 1 | Cropped to the eye region |
@@ -578,3 +580,12 @@ Figure S3 shows the one natural mark that could be followed, the missing leg of 
 <div class="grid g1"><div class="p"><img src="fig/fs3_seven_legs.jpg" alt="Six views of a female Gelotia from above, each with three legs on her right side marked by yellow dots"></div></div>
 <figcaption><b>Figure S3.</b> The female of nest Y (female J), tree 3 of Site 1, 26 November – 23 December 2026, with three legs on her right (yellow dots) and four on her left. A, 26 November, 18:41 (focus-stacked); B, 30 November, 18:15; C, 8 December, 19:03; D, 15 December, 19:00; E, 17 December, evening (focus-stacked); the legs of her left side are partly out of focus; F, 23 December, 18:33, off the nest while the male was on it: the arrow marks the stump of the right fourth leg. The dots and arrow are added. Cropped; not to the same scale or orientation.</figcaption>
 </figure>
+
+Figure S4 shows what was lost with nest Y and what was not (section 11).
+
+<figure class="fig" id="figs4">
+<div class="grid g1"><div class="p"><img src="fig/fs4_nestY_before_after.jpg" alt="The same patch of bark on two dates: a white sheet of silk on the left, bare bark with scraps of silk on the right, a white speck circled in both"></div></div>
+<figcaption><b>Figure S4.</b> Nest Y before and after its loss, turned and scaled to the same bark. A, 23 December 2026, about 18:24, with the male probably just off the upper left edge of the sheet; B, 25 December, about 17:12. The circles, added, mark the same white speck, probably wax; the planthopper’s wax is at the top of both. Frames from phone video, cropped.</figcaption>
+</figure>
+
+Weather between those dates is from the half-hourly automatic reports of Cairns Airport ([`data/cairns_airport_metar_2026-12-08_to_25.csv`](../../data/cairns_airport_metar_2026-12-08_to_25.csv); Iowa Environmental Mesonet archive), which give no usable rain amounts.
