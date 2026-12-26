@@ -1,0 +1,361 @@
+"""Build the v6.2 trial rewrite: src/v6.2/*.md -> drafts/v6.2/index.html (needs pandoc)."""
+import html
+import re
+import shutil
+import subprocess
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SRC, OUT = ROOT / "src/v6.2", ROOT / "drafts/v6.2"
+V60 = "https://claude.ai/artifact/BRv7siLszwrpVvDHr3GeaE"
+TITLE = "She stays put"
+
+
+def md(text):
+    r = subprocess.run(["pandoc", "-f", "markdown-implicit_figures", "-t", "html"], input=text,
+                       capture_output=True, text=True, check=True)
+    return r.stdout.strip()
+
+
+def inline(text):
+    return re.sub(r"^<p>|</p>$", "", md(text))
+
+
+number = 0
+
+
+def fig(caption, items, cols=None, cls="wide", ratio=None):
+    """items: (file, label) pairs; .mp4 files become players with the poster beside them."""
+    global number
+    number += 1
+    cells = []
+    for f, label in items:
+        lab = f'<span class="t">{label}</span>' if label else ""
+        if f.endswith(".mp4"):
+            p = f[:-4]
+            cells.append(f'<div><video controls muted playsinline preload="none" poster="vid/{p}.jpg" src="vid/{f}" '
+                         f'aria-label="{html.escape(label or "Video clip")}"></video>{lab}</div>')
+        else:
+            cells.append(f'<div><img loading="lazy" src="fig/{f}.jpg" alt="{html.escape(label or "Figure " + str(number))}">{lab}</div>')
+    n = cols or len(items)
+    g = "g" + (" solo" if n == 1 else "") + (" fill" if ratio else "")
+    style = f"--n:{n}" + (f";--r:{ratio}" if ratio else "")
+    return (f'<figure class="{cls}"><div class="{g}" style="{style}">{"".join(cells)}</div>'
+            f"<figcaption><b>Figure {number}.</b> {inline(caption)}</figcaption></figure>")
+
+
+# ---------------------------------------------------------------- cast
+CAST = [
+    ("sally", "Sally", "Tree 1, at the fork. Two seasons in one spot, or so I believe."),
+    ("minty", "Minty", "Taken indoors for one clutch, 2024. About 44 young."),
+    ("low", "The low female", "Tree 1, near the ground. Three sheets in one hollow in two months."),
+    ("high", "The high female", "Tree 1, head height. Vanished from an untouched nest."),
+    ("knob", "The knob girl", "Tree 3. Nested under a lump of bark that fell off."),
+    ("orange", "The orange girl", "Tree 3, the other side. Seven legs."),
+    ("dash", "The male with the dash", "Tree 3. No name, one small black mark."),
+    ("molly", "Molly", "From outside Cairns Hospital. Laid her eggs on a window."),
+    ("sally2", "Sally2", "From Sally’s tree, possibly her daughter. Mated with Harry. Ate Harry."),
+    ("harry", "Harry", "Captive, October 2026. See Sally2."),
+]
+
+
+def cast():
+    cells = "".join(f'<div><img src="fig/cast_{k}.jpg" alt="{n}" loading="lazy"><b>{n}</b>{t}</div>' for k, n, t in CAST)
+    return (f'<div class="wide cast">{cells}</div><p class="kw">Not pictured: Steve and Ron, two more captive males; '
+            "the tree 2 female; and the two females side by side on tree 4.</p>")
+
+
+# ---------------------------------------------------------------- season chart, days counted from 28 October 2026
+SPAN = 61
+
+
+def day(month, d):
+    return {10: d - 28, 11: d + 3, 12: d + 33}[month]
+
+
+def season():
+    B, H, D, Y = "", "h", "d", "y"
+    rows = [
+        ("Low female, tree 1", [(H, day(10, 30.7), day(10, 31.5)), (H, day(11, 26.8), day(11, 29.6)), (B, day(11, 29.6), day(12, 16)), (D, day(12, 23.4), SPAN - 2)],
+         [("×", day(10, 31.7)), ("×", day(12, 16.8))], "Bitten open within a day. Torn off, 15–17 December. A third sheet by 23 December, eggs not seen."),
+        ("High female, tree 1", [(H, day(11, 18), day(11, 20)), (B, day(11, 20), day(12, 2.6))], [("×", day(12, 2.8))],
+         "She was gone from 29 November. Ants opened it on 2 December."),
+        ("Tree 2 female", [(B, day(11, 24.7), day(11, 26.7)), (D, day(11, 26.7), day(12, 4))], [("×", day(12, 4.6))],
+         "Found with eggs. Eaten some time after 26 November, date not noted."),
+        ("Orange girl, tree 3", [(H, day(11, 26.7), day(11, 30.7)), (B, day(11, 30.7), day(12, 12.6)), (Y, day(12, 12.6), day(12, 19.6)), (D, day(12, 19.6), day(12, 25))],
+         [("♂", day(12, 23.7)), ("♂", day(12, 26.6))], "Young seen 12 December, only skins by the 19th. A male on the nest 23 December, scraps by the 25th, mounted on the 26th."),
+        ("Knob girl, tree 3", [(B, day(12, 9), day(12, 12))], [("×", day(12, 12.5))], "White silk by 10 December, eggs not seen. The knob fell 11–12 December."),
+        ("Tree 4, first nest", [(H, day(12, 11), day(12, 13)), (B, day(12, 13), day(12, 25.7)), (Y, day(12, 25.7), day(12, 26.7))], [],
+         "At least 12 dark young on 25 December."),
+        ("Tree 4, second nest", [(H, day(12, 14.8), day(12, 15.8)), (B, day(12, 15.8), day(12, 25.7))], [], "Laid 14–15 December. Still guarded on the 25th."),
+        ("Molly, indoors", [(B, day(11, 24), day(12, 3.7)), (Y, day(12, 3.7), day(12, 15.3))], [], "Hatching on day 9. First spiderling free on day 21."),
+        ("Sally2, indoors", [(B, day(11, 26.9), day(11, 29.7)), (D, day(11, 29.7), day(12, 22))], [], "Laid the night of 26 November. A ragged, empty-looking sheet by 22 December."),
+    ]
+    pc = lambda v: f"{100 * v / SPAN:.2f}%"
+    out = []
+    for name, bars, marks, note in rows:
+        b = "".join(f'<i class="{c}" style="left:{pc(a)};width:{pc(z - a)}"></i>' for c, a, z in bars)
+        m = "".join(f'<s class="{"m" if t == "♂" else ""}" style="left:{pc(x)}">{t}</s>' for t, x in marks)
+        out.append(f'<div class="row"><b>{name}</b><div class="tr">{b}{m}</div><small>{note}</small></div>')
+    ticks = "".join(f'<span style="left:{pc(day(m, d))}">{t}</span>' for m, d, t in
+                    [(10, 28, "28 Oct"), (11, 11, "11 Nov"), (11, 25, "25 Nov"), (12, 9, "9 Dec")])
+    global number
+    number += 1
+    return (f'<figure class="wide ch"><div class="ax2"><span></span><div class="ax">{ticks}</div></div>{"".join(out)}'
+            '<div class="keyrow"><span><i style="background:repeating-linear-gradient(135deg,var(--her) 0 3px,transparent 3px 6px)"></i>laid some time in here</span>'
+            '<span><i></i>eggs in the nest</span><span><i style="background:var(--ink)"></i>hatched young in the nest</span>'
+            '<span><i style="background:none;border:1.5px dashed var(--her)"></i>contents unknown</span><span><b>×</b> nest lost</span>'
+            '<span><b style="color:var(--him)">♂</b> male with her or on her nest</span></div>'
+            f"<figcaption><b>Figure {number}.</b> One season on four trees, 28 October to 26 December 2026, with the two captives below. "
+            "Vertical lines are a week apart. Every × here is a nest; whether each still held eggs is in the notes.</figcaption></figure>")
+
+
+# ---------------------------------------------------------------- Boxing Day charts
+def gap():
+    global number
+    number += 1
+    return ('<figure class="wide"><svg id="gap" role="img" aria-label="Distance between the pair on Boxing Day, from about 13 body lengths at 3:40 pm '
+            'to contact at 4:35 pm, with no shared frame between 3:48 and 4:21"></svg>'
+            f"<figcaption><b>Figure {number}.</b> The gap between them on Boxing Day, in her body lengths. The scale is stretched near zero, "
+            "so equal steps are equal multiples. Bars show the range where there is one. The first point of the climb is soft: "
+            "with his length as the ruler it is well over 100.</figcaption></figure>")
+
+
+def posture():
+    seq = [("", 14, "14"), ("v", 3, ""), ("", 15, "15"), ("v", 9, "9"), ("", 29, "29"), ("v", 11, "11"), ("", 10, "10"), ("v", 12, "12"),
+           ("", 6, "6"), ("v", 18, "18"), ("r", 1.5, ""), ("mm", 47, "mounted, 47 s")]
+    bars = "".join(f'<i class="{c}" style="flex:{n} 1 0">{t}</i>' for c, n, t in seq)
+    return (f'<div class="post" role="img" aria-label="Sequence of postures in seconds: palps up 14, V 3, palps 15, V 9, palps 29, V 11, palps 10, V 12, palps 6, V 18, run, mounted 47">{bars}</div>'
+            '<div class="keyrow ch"><span><i style="background:var(--him)"></i>palps up</span><span><i style="background:#f3e6cf"></i>legs in a V</span>'
+            '<span><i style="background:#8d6b9c"></i>the run</span><span>numbers are seconds</span></div>')
+
+
+# ---------------------------------------------------------------- figures
+def blocks():
+    b = {}
+    b["CAST"] = cast()
+    b["SEASON"] = season()
+    b["FIG_XMAS"] = fig("Christmas 2024 on tree 1. Spiderlings on the bark, Sally on the empty sac, and the last cluster two days later.",
+                        [("xmas_0", "25 December, 3:11 pm"), ("xmas_1", "3:44 pm"), ("xmas_2", "4:10 pm"), ("xmas_3", "27 December, 9:36 am")], 4, ratio="16/11")
+    b["FIG_SALLY"] = fig("One spot of bark, one week, December 2025. Heavy with eggs; laid, and thinner; robbed; heavy again.",
+                         [("sally_0", "1 December"), ("sally_1", "2 December"), ("sally_2", "6 December"), ("sally_3", "8 December, by torchlight")], 4, ratio="16/11")
+    b["FIG_NESTS"] = fig("What a nest is. Left, the high female on her sheet, 26 November 2026. Next, the same sheet three days later without her, eggs showing as pale discs beneath the silk. Right, the second female of tree 4 on two evenings running. The violet light is an ultraviolet lamp.",
+                         [("nest_sheet", "On the sheet"), ("nest_eggs", "Under it"), ("lay_before", "14 December, 7:18 pm"), ("lay_after", "15 December, 7:02 pm")], 4, ratio="1")
+    b["STRIP"] = fig("Molly’s clutch from behind, through the wall she laid it on. The scratches are in the acrylic.",
+                     [("m_5", "Day 5: eggs"), ("m_7", "Day 7: something inside"), ("m_9", "Day 9: hatching"), ("m_11", "Day 11: grey young, folded legs"),
+                      ("m_14", "Day 14: dark and furry"), ("m_21", "Day 21: out")], 3, ratio="4/3") + \
+        fig("Midnight on day 14. The young are moving their legs in the silk while Molly sits on top of them.", [("molly_young.mp4", "")], 1, cls="")
+    b["LOSSES"] = ('<div class="wide stats"><div><b>16</b>wild clutches on record, three seasons</div><div><b>9</b>whose end I know, to 22 December 2026</div>'
+                   '<div><b>8</b>lost, one of them open to doubt</div><div><b>1</b>known to have produced spiderlings</div></div>') + \
+        fig("Four ways it ends. The bark in the last pair was photographed before and after.",
+            [("loss_gecko", "Bitten open, 31 October"), ("loss_ants", "Opened by ants, 2 December"), ("loss_torn", "Torn to scraps, 17 December"),
+             ("loss_knob", "The knob, 10 December"), ("loss_knob_after", "No knob, 17 December")], 5, ratio="1")
+    b["FIG_PREY"] = fig("Dinner. In the middle, the face of a young male *Jacksonoides* while he is being eaten; the female is just out of frame above. Right, a second before a strike and five seconds after it.",
+                        [("prey_hopper", "Leafhopper, January 2025"), ("prey_face", "*Jacksonoides*, 2 December 2026".replace("*", "")), ("prey_strike", "Captive, 14 December 2026")], 3, ratio="4/3") + \
+        fig("A wild female with a *Jacksonoides*, 29 November 2026. She holds it with the front of its body in her jaws.", [("prey.mp4", "")], 1, cls="")
+    b["FIG_MALES"] = fig("Pieces of a routine. Harry with both palps up; Harry on Sally2’s back, facing her tail, while she holds a fly whose red eye is at lower left; two wild males with no female in frame.",
+                         [("harry_palps", "Harry, October 2026"), ("harry_mating", "25 October 2026"), ("wild_v", "Wild, 19 December 2024"), ("wild_palps", "Wild, 1 January 2025")], 4, ratio="1") + \
+        fig("Harry holds the pose. Both palps stay up for about 11 seconds.", [("harry.mp4", "")], 1, cls="")
+    b["MARKS"] = fig("How to know them. Left, the orange girl on 15 December: yellow dots mark the three legs on her right. Right, the male on Boxing Day: the dash is circled, and there is none on the other side.",
+                     [("marks_orange", "Three legs on the right"), ("marks_dash", "A dash by the right rear eye")], 2, cls="", ratio="1")
+    b["FIG_TAKEOVER"] = fig("The evening of 23 December, frame by frame.",
+                            [("t1802", "6:02 pm. She is on her nest"), ("t1806", "6:06. He is at its right edge"), ("t1822", "6:22. He is on it"),
+                             ("t1832", "6:32. Turning on her silk"), ("t1844", "6:44. She is back"), ("t1846", "6:46. He is leaving")], 3, ratio="4/3") + \
+        fig("The same evening in 36 seconds, cut from separate clips.", [("takeover.mp4", "")], 1)
+    b["FIG_WRECK"] = fig("Forty-seven hours apart, turned to the same bark. The circled speck of wax never moved.",
+                         [("wreck_before", "23 December, about 6:24 pm"), ("wreck_after", "25 December, about 5:12 pm")], 2, ratio="1.1")
+    b["FIG_RUSH"] = fig("3:47:59 pm. She is ringed in blue, he in yellow. The clip runs once at full speed and then again five times slower.",
+                        [("she_charges.mp4", ""), ("rush", "")], 1)
+    b["FIG_WAVE"] = fig("3:56 pm. Pale palps like bottle brushes, opening and closing. No male is in frame, and nothing shows whom it was for, if anyone.",
+                        [("her_waving.mp4", "Ten seconds of it"), ("wave_1", "3:56:13"), ("wave_2", "3:56:21"), ("wave_3", "3:56:39")], 4, ratio="10/11")
+    b["GAP"] = gap()
+    b["FIG_MAP"] = fig("The climb, on a map of the trunk stitched from the film itself. Yellow is him, blue is her.", [("climb", "")], 1, cls="")
+    b["FIG_POSTURES"] = fig("The two postures, seen from directly behind him. The blurred shape ahead of him is her.",
+                            [("palps_up", "Palps up"), ("v", "The V")], 2, cls="bleed").replace("</div><figcaption", "</div>" + f'<div style="max-width:1180px;margin:16px auto 0;padding:0 20px">{posture()}</div>' + "<figcaption")
+    b["FIG_MOUNT"] = fig("4:35:40 pm. He runs past, turns, and is on her. Each picture is a frame from the same unbroken shot.",
+                         [("run", "The run"), ("turn", "The turn, 1.3 seconds later"), ("hold", "Nine seconds later"), ("hold2", "Still there")], 4) + \
+        fig("The courtship and the mounting, cut to 48 seconds. The captions give the time in the full shot.", [("courtship.mp4", "")], 1)
+    b["WRONG"] = wrong()
+    b["NEXT"] = md(NEXT)
+    b["TABLES"] = tables()
+    b["REFS"] = refs()
+    return b
+
+
+WRONG = [
+    ("“She never once faced him.”", "She did, at 3:47 pm on Boxing Day, and then she charged him. The first reading of the same clip said nothing came of that meeting."),
+    ("“Her waving is not on film.”", "It is, four times."),
+    ("“She was alone in the last clip.”", "He was walking away down the trunk. The first log of Boxing Day missed the male in several clips."),
+    ("The male who took her leg.", "I thought he had. It was already missing in November."),
+    ("The two-distance dance.", "I had the males waving legs from far off and palps up close. Harry held his palps still, and I took the stillness for part of the signal. The wild male raised his at both distances, and rocked them."),
+    ("Harry’s fly.", "The shiny red thing in Harry’s face was his own jaws."),
+    ("The moth.", "The prey in the jaws of a tree 4 female hung in the same spot from 8 to 19 December. It was a bit of debris."),
+    ("The orphans that hatched.", "The high female’s abandoned eggs seemed to have hatched without her. The photograph was of the orange girl’s nest."),
+    ("The silk above the nest.", "It was planthopper wax."),
+    ("Tree 2.", "Two trees were both called “tree 2” in my notes until I filmed myself walking round them and saying the names aloud."),
+    ("January 2025.", "Two clutches, and a male beside Sally on the silk. The dated photographs show one clutch, and never the two of them together."),
+    ("The male of Christmas Eve 2024.", "He was a <i>Jacksonoides</i>."),
+    ("September.", "I believed it was the peak month for males. There are two September records. Neither is a male."),
+]
+
+
+def wrong():
+    return '<dl class="err">' + "".join(f"<div><dt>{a}</dt><dd>{c}</dd></div>" for a, c in WRONG) + "</dl>"
+
+
+NEXT = """
+**The first nest on tree 4** was laid between about 11 and 13 December. If its young keep Molly’s timetable, there should be moulted skins by about 27 to 29 December and spiderlings walking free by about 1 to 3 January. A few were already on bare bark on the 26th, so they may be early.
+
+**The low hollow on tree 1** has a third white sheet and a female who has very probably laid under it. If she has, that is three clutches in one hollow in under two months, and the first two are gone.
+
+**The orange girl** is somewhere on tree 3 with no nest. When and where she lays should be counted from 4:35 pm on 26 December. My guess, written down at 11:12 that night before anyone had looked, was that she would lay where they mated and have done it by morning. My AI assistant put the chance at 15%. Laying soon would not prove much either way, since a female whose nest has gone lays again soon in any case.
+"""
+
+# ---------------------------------------------------------------- tables
+A1 = """Name|Who|Letter in v6.0
+Sally|Wild female, tree 1 at the fork, November 2024 to April 2026|A
+Minty|Female, 3.8 km east of Site 1, kept November to December 2024, released near Site 1 with her young|B
+Sally2|Female, collected from Sally’s tree 18 October 2026, captive|C
+Low female|Wild female, tree 1, low, from 30 October 2026|D (her second nest was “nest X”)
+High female|Wild female, tree 1, about head height, 18 to 26 November 2026|E
+Tree 2 female|Wild female, tree 2, 24 to 25 November 2026|G
+Orange girl|Wild female, tree 3, from 25 November 2026, seven legs|J (“nest Y”)
+Knob girl|Wild female, tree 3, opposite face, from 8 December 2026|K
+Tree 4 females|Two wild females on neighbouring nests, from 8 December 2026|Nest 1 and nest 2
+Molly|Female, collected in central Cairns 4 November 2026, captive|M
+Redlynch female|Wild female on fresh eggs, 22 November 2026|R
+Harry|Male, captive, killed 26 October 2026|H
+Steve|Male, captive, from 29 October 2026|S
+Ron|Male, from near the low nest on tree 1, captive by 20 November 2026|Ron
+The male with the dash|Wild male, tree 3, 23 and 26 December 2026|No letter"""
+
+A2 = """Female|Laid|What happened|Evidence
+Sally|About 15–17 Nov 2024|Emerged 25 Dec 2024, about 40 young|Laying from memory; emergence photographed
+Sally|1–6 Jan 2025|Unknown; she had left by 17 Jan|Photographs, notes
+Second female, 55 m away|9–25 Jan 2025|Unknown|Photographs
+Sally|1–2 Dec 2025|Lost 3–6 Dec|Photographs, notes
+Sally|About 9–10 Dec 2025|Lost|Notes and memory only
+Sally|By 25 Dec 2025|Lost|Notes; female and sheet photographed
+Sally|After that, before 13 Jan 2026|Unknown|Inferred from my count
+Low female|30–31 Oct 2026|Bitten open by 31 Oct, gone in days|Photographs; gecko inferred
+Low female|26–29 Nov 2026|Torn off 15–17 Dec|Photographs
+High female|About 18–20 Nov 2026|Deserted by 29 Nov, opened by ants 2 Dec|Photographs; laying from notes
+Tree 2 female|Before 24 Nov 2026|Eaten, date not noted|Photographs; loss from memory
+Redlynch female|By 22 Nov 2026|Unknown|Photograph
+Orange girl|26–30 Nov 2026|Young on 12 Dec, skins on 19 Dec; nest in scraps by 25 Dec|Photographs, film
+Knob girl|By 10 Dec 2026|Lost with the knob, 11–12 Dec|Photographs; eggs not seen
+Tree 4, first nest|About 11–13 Dec 2026|At least 12 young on 25 Dec|Photographs, film; laying inferred
+Tree 4, second nest|14–15 Dec 2026|Guarded on 25 Dec|Photographs, film
+Minty (indoors)|19 Nov 2024|Emerged 25 Dec 2024, day 36, about 44 young|Notes, photographs
+Molly (indoors)|24 Nov 2026|Hatching day 9; first free spiderling day 21|Photographs, film, notes
+Sally2 (indoors)|26 Nov 2026, at night|Unknown; sheet ragged on day 26|Photographs, film, notes"""
+
+A3 = """Prey|Eaten by|When|Evidence
+*Jacksonoides queenslandicus*|Wild female, tree 2 or 3|29 Nov 2026|Photographs, film
+*J. queenslandicus*, subadult male|Wild female, tree 2 or 3|2 Dec 2026|Film
+Large leafhopper|Wild female, 55 m from Site 1|7 Jan 2025|Photographs
+Large fly with banded wings|Wild female, tree 1|25 Jan 2026|Photographs
+Small dark prey, not identified|Sally|20 Dec 2025|Film
+Large leafhopper or cicada|Sally|About 30 Nov 2025|Memory
+Large prey, not identified|Sally|About 8–9 Dec 2025|Memory
+Spiders|Sally|No date|Notes
+Orb-weavers; freshly hatched cicadas|Not recorded|By Sep 2025|Notes
+Leafhoppers and sharpshooters|Not recorded|No date|Notes
+Pale insect, probably a cricket nymph|Minty|18 Nov 2024|Photographs
+Large fly|Sally2, while mating|25 Oct 2026|Photographs, notebook
+Harry|Sally2|26 Oct 2026|Notebook, my account
+Small spider|Sally2|Late Oct 2026|Notebook
+Housefly, about 2 h|Sally2|By 9 Nov 2026|Notebook
+Fruit fly, about 1½ h|Sally2|9 Nov 2026|Notebook
+Fly, 95 min|Sally2|20 Nov 2026|Notebook
+Small pale-legged spider|Probably Sally2|14 Dec 2026|Capture filmed
+Leafhopper|Molly|10 Nov 2026|Notebook
+Housefly, offered|Molly|11 Nov 2026|Notebook
+“Small spood” or small insect|Ron|20 Nov 2026|Notebook
+Small cricket, refused|Steve|31 Oct 2026|Notebook
+Small fly, ignored, then probably eaten overnight|Sally2|9 Nov 2026|Notebook"""
+
+
+def table(title, raw):
+    rows = [r.split("|") for r in raw.strip().splitlines()]
+    it = lambda c: re.sub(r"\*(.+?)\*", r"<i>\1</i>", c)
+    head = "".join(f"<th>{c}</th>" for c in rows[0])
+    body = "".join("<tr>" + "".join(f'<td data-l="{h}">{it(c)}</td>' for h, c in zip(rows[0], r)) + "</tr>" for r in rows[1:])
+    return f'<details><summary>{title}</summary><table class="stack"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></details>'
+
+
+def tables():
+    return (table("Table A1. Who is who, and their letters in the full record", A1) + table("Table A2. Every clutch", A2) +
+            table("Table A3. Every meal", A3) +
+            f'<p>The complete dated record, the list of display postures, the film log, the temperature data and the maps of other observers’ sightings are in <a href="{V60}">draft v6.0</a> and its repository. This version does not repeat them.</p>')
+
+
+def refs():
+    out = []
+    for r in (SRC / "references.txt").read_text().splitlines():
+        r = html.escape(r)
+        for g in ["Brettus cingulatus", "Portia fimbriata", "Portia africana", "P. albimana", "P. fimbriata", "P. labiata", "P. shultzi", "Jacksonoides queenslandica",
+                  "Cosmophasis umbratica", "Paraphidippus aurantia", "Clubiona cambridgei", "Pardosa lugubris", "Orsima ichneumon", "Gelotia", "Parahelpis"]:
+            r = r.replace(g, f"<i>{g}</i>", 1)
+        r = re.sub(r"doi:(10\.\S+?)(?=\.?$|\s)", r'<a href="https://doi.org/\1">doi:\1</a>', r)
+        out.append(f"<p>{r}</p>")
+    return f'<div class="refs">{"".join(out)}</div>'
+
+
+HERO = """
+<header id="top">
+<div class="hero" id="hero"><img src="fig/hero.jpg" alt="Lichen-covered bark, with two camouflaged jumping spiders in it" fetchpriority="high">
+<span class="ring" data-x=".18" data-y=".275"><b>him</b></span><span class="ring" data-x=".717" data-y=".79"><b>her</b></span></div>
+<div class="title"><div>
+<div><h1>She stays put</h1>
+<p class="sub">Nests, losses and one filmed courtship in the life of an Australian spider-eating jumping spider, <i>Gelotia</i> sp. (Araneae: Salticidae: Spartaeinae)</p>
+<p class="by">Brendan Watts, Cairns, Queensland<br>Trial rewrite v6.2, 27 December 2026. <a href="%s" style="color:#ffb27a">Draft v6.0</a> remains the reference version.</p></div>
+<div><p class="tease">There are two jumping spiders in this picture. They are looking at each other.</p>
+<button id="show" type="button">Show me</button>
+<div class="close"><figure><img src="fig/hero_him.jpg" alt="The male, close up">Him, enlarged</figure><figure><img src="fig/hero_her.jpg" alt="The female, close up">Her, enlarged</figure></div>
+<p class="after">A frame of film from tree 3, Boxing Day 2026, 3:47:44 pm. Fifteen seconds later she charged him. Forty-eight minutes later he was on her back.</p></div>
+</div></div></header>
+""" % V60
+
+NAV = [("short", "Short version"), ("trees", "The cast"), ("sally", "Sally"), ("molly", "Molly"), ("losing", "Losing a nest"), ("males", "The males"),
+       ("fourdays", "Four days in December"), ("meaning", "What I make of it"), ("wrong", "Things I had wrong"), ("methods", "Methods"), ("tables", "Tables")]
+
+
+def main():
+    text = blocks_in_order()
+    nav = "".join(f'<a href="#{i}">{t}</a>' for i, t in NAV)
+    page = f"""<!DOCTYPE html>
+<html lang="en-AU"><head><meta charset="utf-8"><title>{TITLE}</title>
+<meta name="claude:search" content="An illustrated natural history paper on Gelotia, an Australian spider-eating jumping spider: nests on four trees, clutches lost and laid again, eggs growing up through a window, and a filmed wild courtship on Boxing Day. Trial rewrite v6.2, told as chapters with photographs, short clips, a season chart and data tables. Bark brown and lichen green, with one dark section.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;0,800;1,400;1,700&family=Alegreya+Sans:ital,wght@0,400;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+{HERO}<nav class="scroll" aria-label="Sections">{nav}</nav><main>{text}</main>
+<footer>Every fact here is meant to match draft v6.0 as it stood early on 27 December 2026. Where the two differ, trust v6.0 and tell me.</footer>
+<script src="page.js"></script></body></html>"""
+    (OUT / "index.html").write_text(page)
+    shutil.copy(SRC / "style.css", OUT / "style.css")
+    shutil.copy(SRC / "page.js", OUT / "page.js")
+    left = re.findall(r"\{\{\w+\}\}", page)
+    missing = [f for f in re.findall(r'(?:src|poster)="((?:fig|vid)/[^"]+)"', page) if not (OUT / f).exists()]
+    used = set(re.findall(r'"((?:fig|vid)/[^"]+)"', page))
+    unused = [str(p.relative_to(OUT)) for d in ("fig", "vid") for p in (OUT / d).iterdir() if str(p.relative_to(OUT)) not in used]
+    print("placeholders left:", left, "| missing files:", missing, "| unused:", unused)
+    print("words:", len(re.sub(r"<[^>]+>", " ", text).split()), "| figures:", number)
+
+
+def blocks_in_order():
+    """Figures are numbered as they appear, so the blocks are made in reading order."""
+    made = blocks()
+    parts = []
+    for f in sorted(SRC.glob("0*.md")):
+        h = md(f.read_text())
+        h = re.sub(r"<p>\{\{(\w+)\}\}</p>", lambda m: made[m[1]], h)
+        cls = ' class="night"' if f.name.startswith("06") else ""
+        parts.append(f"<section{cls}>{h}</section>")
+    return "\n".join(parts)
+
+
+if __name__ == "__main__":
+    main()

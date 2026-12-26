@@ -1,0 +1,38 @@
+## Molly, and what goes on under the sheet {#molly}
+
+A sheet of silk is an excellent way to stop anyone finding out what happens to eggs. Molly got round this for me on 24 November 2026 by laying hers on the clear acrylic wall of her enclosure. From day 3 I could photograph them from behind, through the wall, without disturbing her.
+
+{{STRIP}}
+
+The eggs were plain and pale for five days, showed some structure by day 7, and began to hatch on day 9. What came out was smooth, grey and hairless, its see-through legs folded up against it like a deckchair. By day 13 they were dark and furry with banded legs. By day 16 pale, empty skins lay among them, probably their first moult. All this time Molly sat on top of them. On the morning of day 21, 15 December, one spiderling was walking free.
+
+A few eggs stayed yellow and creased and seem never to have developed. A temperature logger on the roof of the enclosure, about 5 mm from the clutch, averaged 28.1 °C from 28 November to 5 December and swung by about 7 °C a day.
+
+The trees agree with Molly. The orange girl laid between 26 and 30 November. On 12 December, through a gap in her sheet, there were dark young with banded legs. By 19 December the same gap showed only empty skins. At the first nest on tree 4, at least 12 dark young were with their mother on Christmas Day 2026. By Boxing Day some were out on bare bark.
+
+::: {.key}
+**Not every egg is a spider’s.** For a week I photographed a neat clutch of long eggs on Molly’s wall and took it for hers. It hatched into planthoppers. I had given her their mother for dinner. Molly’s real clutch, laid six days later in the corner, I first dismissed as a second, smaller batch of the same.
+:::
+
+## Ways to lose a nest {#losing}
+
+{{LOSSES}}
+
+**Bitten.** The low female on tree 1 was on her nest at dusk on 30 October 2026. By noon the next day it had been bitten open, probably by a gecko, and within days nest and eggs were gone. She was not. By 11 November a gravid female was back in the hollow. Between 26 and 29 November she laid there again. By the evening of 17 December that sheet was down to scraps as well. By the morning of 23 December the same few centimetres of bark had a third white sheet on them.
+
+**Deserted, then found.** The high female on tree 1 guarded her eggs for about a week. On 29 November she was gone and the nest was untouched. She was missing at all five checks over four days. On 2 December green tree ants (*Oecophylla smaragdina*) opened the sheet. I took the eggs indoors; a month after laying they had not hatched. Whether she died or walked out, I cannot say. The ants came after.
+
+**Dropped.** The knob girl had the cleverest site of the season: not a hollow but an overhang, a mossy knob of bark on tree 3 with silk hung across the front like a curtain. Between the evening of 11 December and the next afternoon the knob fell off the tree and took the nest with it.
+
+**Eaten, by whom unknown.** The tree 2 female’s clutch went some time after 26 November. I noted the loss and did not note the date.
+
+**Torn away.** The orange girl’s nest was whole on the evening of 23 December and in scraps by the 25th. Nobody saw what did it. That one gets its own chapter.
+
+### The arithmetic {#arithmetic}
+
+Eight lost out of nine sounds worse than it is, because it leaves out nests still going when I last looked. Dividing the losses by the days on which clutches were at risk (Mayfield 1975) gives about **5.5% a day** to 25 December 2026: 8 losses in about 147 clutch-days, with a 95% interval of 2.4–10.7%. If the low female’s second brood had already hatched and left before its sheet went, the losses are seven and the rate is 4.8%. Either way, about a third of clutches would last the 21 days that Molly’s first spiderling needed. The interval is wide, several clutches belong to the same few females, and this is a starting point, not a rate for the species.
+
+::: {.think}
+### What I think
+If clutches are lost at anything like this rate, a female’s year is decided less by how many eggs she lays than by how quickly she can lay again. That may also be the price of staying put. The hollow that saves her the search is a hollow a predator can learn. The idea makes a prediction: clutches laid where one was recently lost should fail more often than clutches somewhere new.
+:::

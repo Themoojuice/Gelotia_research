@@ -1,0 +1,94 @@
+## Four days in December {#fourdays}
+
+::: {.lede}
+This is about two spiders who can both be recognised on film. She is the **orange girl** of tree 3, who has three legs on her right side instead of four. The same gap shows in every picture since November in which her legs can be counted. He has a short **black dash** just inside his right rear eye, and none on the left.
+:::
+
+{{MARKS}}
+
+### Wednesday 23 December: the nest {#d23}
+
+At 10:34 in the morning her nest is empty. At 10:41 a male is on the bark beside it, with the dash.
+
+At 6:02 pm she is on her sheet, head up, and a male is above her. He makes one quick advance. He goes round to the other side. For the best part of a minute he works along the edge of the nest in short moves with long pauses, and she turns to keep her face to him the whole way, pale palps going up and down. He gets to about two body lengths. A second later he turns and runs down the trunk.
+
+By 6:14 the nest is empty. At 6:22:33 there is a male on it.
+
+He turns on the silk to face one way and then another. He steps off twice and climbs back twice. From 6:29 he is on the sheet each time the nest is in view, and mostly still, head up in the middle, in exactly the place and posture of a guarding female. At 6:32 he turns through a full circle in about eight seconds. Twice the camera swings without a cut from him, on her nest, to her, beside it on the bark, and back to him.
+
+The last frame of him there is at 6:43:48. The next 34 seconds were not filmed. At 6:44:36 her legs are on the left edge, and five seconds later she is in the middle. He is next seen on the trunk, moving off in stops and starts.
+
+He had held it for 21 minutes and 15 seconds, first sighting to last.
+
+{{FIG_TAKEOVER}}
+
+::: {.saw}
+**What I saw and did not film.** He drove her off, climbed in through the threads that hang over the nest, and displayed on it while she displayed back at him from outside.
+:::
+
+Three things are missing: her leaving, his getting on, and how she got him off. No bite, no contact and no mating is visible in any clip. Nor are any eggs. I judged that evening, from the silk, that she had laid again. The sharpest photograph of the bare sheet, taken that morning, shows cast skins and no egg, so a new clutch is unlikely. He held her nest. I cannot say he held her eggs. At 6:42, while he stood on it, a very small jumping spider was on the moss just below. It was probably a *Gelotia* spiderling, and possibly one of hers.
+
+### Christmas Day: the wreck {#d25}
+
+The nest was whole at 7:08 pm on the 23rd, with a spider on it. At 5:11 pm on the 25th it was scraps around bare bark, and she was nowhere to be seen. In between are 46 hours that nobody watched.
+
+{{FIG_WRECK}}
+
+::: {.think}
+### What I think
+He came back and tore it out. I hold that at about 98%, by elimination. He had already taken the nest once and been put off it. He was still on the tree on the 26th. The planthopper’s wax, about 3 cm above, was not touched. There was no weather to blame: the airport had light rain and no wind above 19 km/h. In some three years of near-daily visits I know of nothing else there likely to pull off a whole sheet.
+
+**The case against me.** Nobody saw it. The wax counts against weather, but it does not tell him from a gecko, ants, another spider or the female herself. And a nest on tree 4 was torn in the same 46 hours, where he had no known business, although its young had hatched and may have opened it on the way out. It was the loss of a nest, not a proven loss of eggs, and it is not evidence that males kill young.
+:::
+
+### Boxing Day, 3:39 pm: face to face {#d26a}
+
+She had survived. So had he. They were on the trunk of tree 3, 9 to 17 of her body lengths apart. He settled beside the planthopper wax and hardly moved.
+
+She turned. At 3:40 her body pointed about 62° away from him; at 3:43, about 40°; at 3:47:44, about 16°, each give or take 15. That last frame is the picture at the top of this paper. They are seven or eight body lengths apart and facing each other.
+
+Thirteen seconds later he begins to move in short darts.
+
+She goes for him. She crosses three or four of her own body lengths in about a sixth of a second and stops short. A fifth of a second after she started he bolts, and in the next few frames he is gone.
+
+{{FIG_RUSH}}
+
+Was it a warning or a hunt? She stopped with about four body lengths still between them, which looks like a warning. But she belongs to a species that eats jumping spiders, and he had been darting about in front of her. The film cannot say.
+
+I remember her as never once turning to face him. The film says she did, here, and more than that. My memory is of what came after.
+
+{{FIG_WAVE}}
+
+By 3:53 she was on bare bark with no male in frame, lifting her pale palps now and then. At 3:56 she was spreading and closing them, over and over, and sweeping her front legs. At 3:59 he was back, standing about two body lengths from where she had been at 3:47. She had gone. At 4:10 she was waving again. For more than half an hour, from 3:48 to 4:21, no single frame holds them both.
+
+### Boxing Day, 4:21 pm: the climb {#d26b}
+
+When both turn up in one clip again, she is on lichen high on the trunk, head up, and he is climbing from a long way below. I judged it at about half a metre. She has her back to him, and for a few seconds she waves her palps again. From here until he is on her, in every frame where her direction can be read, she faces away.
+
+{{GAP}}
+
+{{FIG_MAP}}
+
+At 4:24:51 he was about 19 body lengths below her. At 4:28:36, 12. At 4:28:52, at about ten, both his palps were in the air. In the next clip, almost four minutes long, they are up in every view of him that is in focus.
+
+I nearly went home three times.
+
+### Boxing Day, 4:33 pm: two minutes and fifty-seven seconds {#d26c}
+
+The last clip is one unbroken shot. He is directly behind her, within about a body length, and he has two postures.
+
+In the first, the **palps are up**, over the front of his head, front legs raised and bent. The palps rock from side to side together about once a second. In the second, the **palps drop** and the front legs go out dead straight in a wide **V**. He changes from one to the other in a few tenths of a second, and with the V he edges forward. He does each five times. Each V is longer than the last: 3 seconds, 9, 11, 12, 18.
+
+{{FIG_POSTURES}}
+
+She faces away. Where her palps can be seen they are spread and still.
+
+At 2 minutes 7 seconds he runs forward past her left side, turns round, and is on her, facing her tail. It takes about a second and a half. She does not run and she does not strike. A second later her abdomen rolls to bring one flank up to his palps, and stays there.
+
+{{FIG_MOUNT}}
+
+They hold like that for about 47 seconds. Then he jerks, and within about half a second they have burst apart and are gone from the picture. Two and a half minutes later the camera finds them both on the trunk, well apart. He walks away, head down, and shows no display. She stands on the bark above.
+
+::: {.key}
+**Was it a mating?** Very probably. One of his dark palps can be seen free. The other is hidden against her, so I cannot show that it was ever inserted. The mounting from behind, the turn and the roll of her abdomen all match mating in *Portia*, where a single palp stays engaged for a median of 42.5 seconds and a whole mating adds up to a median of 100.5 (Jackson & Hallas 1986a). So this one may have been complete, or cut short.
+:::
