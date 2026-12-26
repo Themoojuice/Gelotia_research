@@ -14,7 +14,7 @@ Drafts of *Life at the nest: site fidelity, repeated clutches, maternal care and
 | `drafts/<version>/` | Built HTML, PDF and figure images for each draft |
 | `data/` | Logger data, media catalogue additions, video analysis, bark matches (`bark_matches_2026-12-22.csv`) and the days behind Fig. 23 (`record_days.csv`), and the author’s iNaturalist records with positions (`inaturalist_own_records.csv`) |
 | `review/` | Sheets for questions that need the author’s eye |
-| `tools/build.py` | `python3 tools/build.py v6.0 "25 December 2026"` rebuilds HTML and PDF (needs pandoc, Node and Playwright) |
+| `tools/build.py` | `python3 tools/build.py v6.0 "26 December 2026"` rebuilds HTML and PDF (needs pandoc, Node and Playwright) |
 
 ## Privacy
 

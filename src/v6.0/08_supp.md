@@ -256,6 +256,15 @@ Every accepted observation from this study, oldest first. “Notes” are my tim
 | 25 Dec 2026, 17:11–17:50 | Nest Y | In scraps; no spider, eggs or young (Fig. 27N) | Videos 20261225_170953 (1:55–2:18), _171556 (1:52–2:08), _174903 (1:08–1:20) |
 | 25 Dec 2026, 17:12–17:13 | *Jacksonoides* on tree 3 | On the back of the trunk, at the broken knob of female K’s site; named by the observer as he filmed | Video 20261225_170953 (3:05–3:15) |
 | 25 Dec 2026, 17:14; 17:51 | Tree 2, lower site; a large female | On bare bark; no sheet | Videos 20261225_170953 (4:20–4:55), _174903 (1:51–2:06) |
+| 26 Dec 2026, 15:35 | Tree 1, low nest; a female | On the intact sheet; no eggs visible | Video 20261226_153445 (about 1:00) |
+| 26 Dec 2026, 15:39–15:47 | Tree 3; a female and an adult male | Nest Y still in scraps, no spider on it; the two on the trunk, at opposite edges of one frame | Videos 20261226_153914, _154212 |
+| 26 Dec 2026, 15:53 | Female of nest Y | On bare bark, walking and turning; three legs on her right, four on her left; abdomen full | Video 20261226_155311 (0:40–1:05) |
+| 26 Dec 2026, 16:02–16:04 | Tree 4, nest 1: female and young | Mother over the torn silk; at least 8 dark young, at least 4 on bare bark; one pale body with two pink eye spots, a cast skin or a failed young one | Videos 20261226_160226 (0:03, 0:07, 0:20), _160327 |
+| 26 Dec 2026, 16:06 | Tree 4, probably nest 2; a female | On or beside her sheet (nest matched on bark, moderate) | Video 20261226_160623 |
+| 26 Dec 2026, 16:08 | Adult male, probably tree 3 | Both palps raised through much of the clip; no female in frame | Video 20261226_160823 |
+| 26 Dec 2026, 16:28–16:33 | Female of nest Y; adult male | He holds both palps raised, at first about ten body lengths behind her; her legs counted again at 1:30 of the second clip | Videos 20261226_162852, _162947 |
+| 26 Dec 2026, 16:33:35–16:36:32 | The same pair | Palps raised and first legs in a V, five times each; he runs past her, turns and mounts at 2:08; they break apart at 2:55 (Fig. 28; Video S12) | Video 20261226_163333 (177 s, unbroken) |
+| 26 Dec 2026, 16:39:04 | Female, tree 3 | On bark; no male seen near her | Video 20261226_163904 (0:01) |
 
 </div>
 
@@ -384,6 +393,8 @@ Panels carried over from v4.13 keep their sources, renumbered; new panels are li
 | 27L | Video 20261223_184422, 18:46:15 | 23 Dec 2026 | Site 1, tree 3 | Single video frame (4K); cropped |
 | 27M | Video 20261223_184719, 18:47:53 | 23 Dec 2026 | Site 1, tree 3 | Single video frame (4K); cropped |
 | 27N | Video 20261225_171556, 17:17:52 | 25 Dec 2026 | Site 1, tree 3 | Single video frame (4K); cropped |
+| 28A–I | Video 20261226_163333 at 21.5, 35, 60, 113, 127.3, 128.6, 137.5, 165 and 175.5 s | 26 Dec 2026, 16:33–16:36 | Site 1, tree 3 | Single video frames (4K), whole, reduced |
+| 28J | The same video, timed on a 1280-pixel copy | 26 Dec 2026 | Site 1, tree 3 | Chart; times in `analysis/courtship_2026-12-26/` |
 | S4 | Videos 20261223_182233, about 18:24, and 20261225_170953, about 17:12 | 23 and 25 Dec 2026 | Site 1, tree 3 | Video frames; B turned and scaled to A on marks in the bark; cropped; circles added |
 | S5 | A, video 20261222_190721 (0:14); B, video 20261225_170736 (1:02); C, video 20261225_174032 (0:22); D, video 20261225_174649 (0:44) | 22 and 25 Dec 2026 | Site 1: A, B, tree 1; C, D, tree 4 | Video frames; cropped; A turned through 180°; C and D aligned on the silk around the young |
 | S6 | A, 20240929_154249.jpg (iNat 244880297); B, 20241224_115443.jpg (iNat 256086143); C, 20261217_183111.jpg; D, stack 20261222-200932; E, 20261222_163739.jpg; F, 20260426_174514.jpg | 29 Sep and 24 Dec 2024; 17 and 22 Dec and 26 Apr 2026 | A, about 0.8 km from S1; B, Redlynch; C, Site 1, tree 2; D, E, L7; F, S1 | Cropped to the head; circles added; E brightened ×1.6 |
@@ -568,6 +579,7 @@ Short clips cut from the original videos and re-encoded at 720 pixels without so
 <figure class="vid" id="videos9"><video controls muted loop playsinline preload="metadata" poster="vid/sv09_femaleM_young_20261208.jpg"><source src="vid/sv09_femaleM_young_20261208.mp4" type="video/mp4"></video><figcaption><b>Video S9.</b> Female M’s young on day 14, 8 December 2026, 00:12, filmed through the enclosure wall while she sits on them: dark, setose and moving (12 s from 14 s into the clip; Fig. 14K).</figcaption></figure>
 <figure class="vid" id="videos10"><video controls muted loop playsinline preload="metadata" poster="vid/sv10_takeover_20261223.jpg"><source src="vid/sv10_takeover_20261223.mp4" type="video/mp4"></video><figcaption><b>Video S10.</b> A male at and on the nest of a resident female (nest Y), tree 3 of Site 1, 23 December 2026. First 12 s: the female on her sheet (left), the male to the right; he turns and runs down the trunk (18:06:01–18:06:13). Four shorter pieces follow, each after a cut and not all in order of time: a male on the sheet in her place (18:41:52, 6 s); the male turning through a full circle on the silk (18:32:34, 8 s, partly out of focus); a very small spider, probably a spiderling, on the bark, the camera then moving up to the male on the nest (18:43:03, 13 s); and the female climbing back onto the nest from its left edge (18:44:37, 8 s). The first and last parts are cropped, the first from 720p video.</figcaption></figure>
 <figure class="vid" id="videos11"><video controls muted loop playsinline preload="metadata" poster="vid/sv11_tree4_young_20261225.jpg"><source src="vid/sv11_tree4_young_20261225.mp4" type="video/mp4"></video><figcaption><b>Video S11.</b> Young at nest 1 on tree 4, Site 1, 25 December 2026, 17:41 (12 s from 45 s into clip 20261225_174032; cropped). The movement is the camera’s; no spiderling is seen to move.</figcaption></figure>
+<figure class="vid" id="videos12"><video controls muted loop playsinline preload="metadata" poster="vid/sv12_courtship_mounting_20261226.jpg"><source src="vid/sv12_courtship_mounting_20261226.mp4" type="video/mp4"></video><figcaption><b>Video S12.</b> A wild male courting and mounting the female of nest Y, tree 3 of Site 1, 26 December 2026, 16:34–16:36. Three pieces of one unbroken shot (video 20261226_163333), in order, labelled with their time from its start: his palps raised and then lowered as the first legs go into a V (66–77 s); he runs past her, turns and mounts, and her abdomen rolls (122–140 s); the pair break apart (170–177 s). Real speed; reduced from 4K; sound removed.</figcaption></figure>
 </div>
 
 ### S11. Telling females D and E apart {#s11}

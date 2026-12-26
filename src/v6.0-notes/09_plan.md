@@ -65,7 +65,7 @@ Every change with its evidence and confidence is in `review/v6.0_correction_ledg
 
 **Corrected**
 
-- **“First” for courtship.** A photograph by R. R. Jackson, dated 2004, is captioned as *Gelotia* courtship. It is now cited, with the limits of what it shows: two spiders in contact, no raised palps, and apparently another species. The claim covers published descriptions, and film of display; the mating was photographed, not filmed.
+- **“First” for courtship.** A photograph by R. R. Jackson, dated 2004, is captioned as *Gelotia* courtship. It is now cited, with the limits of what it shows: two spiders in contact, no raised palps, and apparently another species. The claim covers published descriptions, and film of display and of a wild mounting; the captive mating was photographed, not filmed. A filmed wild mating already exists for another genus of the subfamily, *Brettus* (Pai & Hill 2020), so the claim is for *Gelotia* only.
 - **Female A’s raised legs, 25 December 2025.** Withdrawn after a frame-by-frame check; Video S6 now shows female C, who raised the first and second legs of one side.
 - **Raised palps.** Two *Pardosa* wolf spiders raise both palps above the head. The comparison with *Portia* as a near-equivalent is withdrawn.
 - **Replacement clutches in *Stegodyphus lineatus*:** 11.6 days, not 18.5.
@@ -122,6 +122,8 @@ Every change with its evidence and confidence is in `review/v5.9_correction_ledg
 - **Loss rates:** no rate should be read from the counts.
 
 - **The middle eyes** as the character that separates *Gelotia* from *Jacksonoides* in photographs (Taxonomy, Fig. S6), with Wanless (1988) newly cited; a male and a female or subadult in central Cairns on 22 December 2026 added, so localities are seven and days with an adult male 17 (Fig. 23 redrawn).
+
+- **A wild courtship and mounting, 26 December 2026** (section 4, section 11, Fig. 28, Video S12, four rows of Table 3, Discussion). A male displayed behind the female of nest Y, ran past her, turned and mounted her for about 47 s; insertion cannot be seen, and he is not shown to be the male of 23 December. Data now run to 26 December: 99 record days, 18 with adult males, 193 clips.
 
 **Added for the journal:** a statement on the use of an AI assistant.
 
