@@ -105,7 +105,7 @@ save(f,'f22_seasonal.jpg')
 # Fig 25
 L=['D1 · tree 1, low','E1 · tree 1, high','G1 · tree 2, lower site','D2 · tree 1, low, same hollow (nest X)','J1 · tree 3 (nest Y)','K1 · tree 3, under a knob','Tree 4, nest 1','Tree 4, nest 2','R1 · Redlynch','M1 · female M (indoors)','C1 · female C (indoors)']
 f,ax=plt.subplots(figsize=(9.8,6.1)); f.subplots_adjust(left=.265,right=.985,top=.97,bottom=.17)
-frame(ax,L,d(10,24,0),d(12,28,0),7,d(10,26,0)); ax.set_ylim(10.6,-1.3)
+frame(ax,L,d(10,24,0),d(12,27,20),7,d(10,26,0)); ax.set_ylim(10.6,-1.3)
 end=d(12,26,17)
 def at(*x): return [d(m,q,18) for m,q in x]
 ax.scatter([d(10,25,16),d(10,31,12),d(11,14,18),d(12,23,18),d(12,26,16)],[-.85]*5,marker='D',s=45,color=O,zorder=5); ax.text(d(11,15,18),-.85,'adult males (tree 1, then tree 3)',va='center',fontsize=10)
