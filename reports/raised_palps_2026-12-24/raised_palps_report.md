@@ -1,12 +1,53 @@
 # Raised palps in other spiders, and spartaeine courtship on film
 
-24 December 2026, updated 25 December (Brisbane). Written by Claude. The draft has not been edited.
+24 December 2026, updated 26 December (Brisbane). Written by Claude. The draft has not been edited.
 
 **Corrected in this update.** The first version said I had found no other jumping spider with raised palps, and gave *Brettus* as the only other spartaeine filmed. Both were wrong. Males of at least two jumping spiders, *Cosmophasis umbratica* and *Orsima ichneumon*, hold the palps almost vertical when fighting other males, and *Neobrettus tibialis* was also filmed courting and mating. The update adds a section on the first legs.
 
 **Corrected in the third pass (25 December).** I had suggested, at about 30%, that Harry's pose was mainly a threat, possibly at his own reflection. I wrote that without checking it against what Brendan had already confirmed, or against who else was in the clips. It does not hold up; see [Who was Harry displaying to?](#who-was-harry-displaying-to) That pass also covers the male clips I had not looked at, adds one more display clip, and withdraws the "cut" in clip 881.
 
 **Corrected in the fourth pass (25 December).** I described Harry's legs in clip 881 as "level" and "near vertical" without checking that the clip was the right way up. It shows the same branch as IMG_0906, and one of the two is upside down. I could not establish which, so those words are gone and the legs are now described against his own body. See [Which way up is clip 881?](#which-way-up-is-clip-881)
+
+**Corrected in the fifth pass (26 December).** Brendan's wild courtship clips of 26 December now replace captive clip 881 as the main evidence for the display. Stepping through them changed three things here. The raised palps are not generally held still: in the main clip they rock from side to side about once a second. The straight first legs are a regular part of the display, but mostly while the palps are down, so my "about 25%" and "clip 881 alone" are withdrawn. And both first legs do it, evenly. See [The wild display](#the-wild-display-26-december-2026).
+
+## The wild display, 26 December 2026
+
+Main clip: `20261226_163333`, tree 3, filmed 16:33:33 to 16:36:30, viewed in the stabilised version `MacroCut_1000309424_20261226-1655` (177 s, no cuts, 30 frames a second). The originals are on Brendan's laptop only, in `Gelotia_vids/boxingDay_Amazement`. The clip was viewed throughout at one frame a second, every posture change at 15, and the rush, mounting and break-up at 30. Other clips in the set were viewed at about one frame a second, with short passages of 162947 and 160823 at 10 to 15.
+
+![The two postures](wild_163333_two_postures.jpg)
+
+**He alternates two postures behind a female who faces away.** Five spells of each, then the rush.
+
+| Palps up, first legs raised but bent | Palps down, first legs straight in a V |
+|---|---|
+| 0:00 (already up) to 0:14.4 | 0:14.6 to 0:17.8 |
+| 0:17.9 to 0:32.8 | 0:33 to 0:41.8 |
+| 0:41.9 to 1:11.1 (longest, 29 s) | 1:11.4 to 1:21.8 |
+| 1:22 to 1:31.5 | 1:31.7 to 1:42.2 |
+| 1:42.9 to 1:49.4 (out of focus 1:44 to 1:47) | 1:49.6 to 2:07.0, then he runs |
+
+- **The first legs are off the bark in both postures.** What changes is the bend: sharply elbowed with the palps up, almost straight with them down.
+- **The two overlap only briefly.** The palps rise in about 0.1 to 0.6 s. The legs are still nearly straight for roughly 2 to 3 s after the rise at 0:17.9, about 1 s at 0:41.9 and less than that at 1:22. At 1:42 the legs bent first. When the palps drop, the legs straighten 0.3 to 0.6 s later.
+- **The raised palps rock.** Both tip to one side and back together; seen from behind, the right one drops lower. The median cycle was 1.05 to 1.3 s in the four longest spells (automatic tracking, agreeing with a count by eye in two passages). About 90% confident that it is real palp movement, because the head was held fixed for the measurement.
+
+![One palp rocking sequence](wild_163333_palp_rocking.jpg)
+
+- **He moves forward with each V and back, less far, with each palp raise.** Against a patch of lichen, his head jumped forward by roughly one carapace width when the palps went down at 1:11 and 1:32, and came back part of the way when they went up at 1:22 and 1:42. Overall he gained ground. About 80%: the lichen is behind him and out of focus, so parallax adds error, but the shift comes at the posture change each time.
+
+**Longer range.** In 162852 he already has the palps up about 9 to 11 body lengths from the female, by my own stitching of the camera pan (two routes differ by 12%; the draft thread got 8 to 12). In 162947 he walks and stops with the palps up through almost all of its 3 min 45 s, first legs raised and bent, with no straight V in any sharp frame sampled. There the palps were held still for at least 2.5 s at 0:41 to 0:43. So palps serve at every distance filmed, and the V appears only within about a body length of her. That is the reverse of "legs far, palps close". About 75%: one male, one afternoon.
+
+**Are the palps above the eyes in the wild?** Probably (about 85%). The main clip is filmed from above and behind, so it cannot show height. The oblique views in 162947 and the side views in 162852 show the bulbs clear of the front top edge of the head. In **160823**, listed elsewhere as "palps raised", they are not up: they are held forward and apart, with the chelicerae visible between them. In 155054 they point forward and down.
+
+**Mounting and break-up.**
+
+![Mounting and break-up](wild_163333_mount_and_breakup.jpg)
+
+- 2:07.0 he drops the V and runs past her left side; by 2:07.5 he is turning, and by 2:09 he is over her, facing her rear. About 2 s, not 5.
+- 2:09.5 her abdomen starts to twist on its long axis. It stays twisted to the same side until 2:55.1, about 46 s, with his palps at its exposed edge. That is the position in which jumping spiders mate. The palp tip and the epigyne are never visible, so insertion is still not proved. There is no change of side.
+- 2:55.0 his abdomen jerks. His legs move next, his palps are clear of her by 2:55.2, and her abdomen untwists as they leave. At 2:55.5 both spin and are gone within 0.2 s. **The pair does break apart on film**, as the draft thread says; "still mounted at the end" is wrong. The first visible movement is his, so I lean 65% to him ending it, but she could have shifted underneath him first.
+- She does not visibly strike at any point.
+
+**Against *Pardosa saltans*.** Brendan was right that the male *Gelotia* holds both first legs straight out. The difference is timing: *P. saltans* keeps its legs out while both palps are up, and *Gelotia* mostly takes turns.
 
 ## Answers
 
@@ -28,11 +69,11 @@
 
 ## The pose being matched
 
-"Up" here means towards the spider's own back, not away from the ground. From Harry's frames: palp shafts at right angles to the top of the carapace, dark bulbs above the top of the carapace and so above the anterior median eyes, held still. See [Fig. 6A](https://github.com/Themoojuice/gelotia_research/blob/main/drafts/v5.0/fig/f06a.jpg) and [Video S2](https://github.com/Themoojuice/gelotia_research/blob/main/drafts/v5.4/vid/sv02_maleH_875.mp4). Draft v5.9 gives both palps up for 2 s, then 4.5 s, and one palp up for 15 s, in one clip, and both up for the last 5 s of another (at least 7 s in all, see clip 881 below).
+"Up" here means towards the spider's own back, not away from the ground. From Harry's frames: palp shafts at right angles to the top of the carapace, dark bulbs above the top of the carapace and so above the anterior median eyes. I first wrote "held still" here; the wild male's raised palps rock about once a second. See [Fig. 6A](https://github.com/Themoojuice/gelotia_research/blob/main/drafts/v5.0/fig/f06a.jpg) and [Video S2](https://github.com/Themoojuice/gelotia_research/blob/main/drafts/v5.4/vid/sv02_maleH_875.mp4). Draft v5.9 gives both palps up for 2 s, then 4.5 s, and one palp up for 15 s, in one clip, and both up for the last 5 s of another (at least 7 s in all, see clip 881 below).
 
 In other frames, such as [Fig. 7A](https://github.com/Themoojuice/gelotia_research/blob/main/drafts/v5.0/fig/f07a.jpg), the palps sit in front of the face and cover the eyes. The display therefore includes both positions, and the paper should name them separately.
 
-Walking, waving and grooming do not count. The palp circling Jackson (1990: 476) described in *Gelotia* females is waving.
+Walking, grooming and waving with the palps low do not count. The palp circling Jackson (1990: 476) described in *Gelotia* females is waving.
 
 ## Candidates
 
@@ -63,11 +104,11 @@ Walking, waving and grooming do not count. The palp circling Jackson (1990: 476)
 
 ## The first legs: does *Gelotia* hold them straight out like *Pardosa saltans*?
 
-Brendan suggested this on 24 December. **Partly, and in one clip.**
+Brendan suggested this on 24 December. **Yes, regularly, but mostly while the palps are down.** The evidence is the [wild display of 26 December](#the-wild-display-26-december-2026). The rest of this section is the earlier search of captive and older clips, kept as a record; its confidence figures are superseded.
 
 **What *P. saltans* does.** In the [film](https://www.youtube.com/watch?v=TiWWV86K2wY&t=33s) both first legs are held out to the sides and up, clear of the ground, about 25-30° above horizontal (measured on the frame at 0:33; the camera angle adds perhaps 10° of error). They are already out at 0:24, before the palps rise, and stay out in every frame sampled to at least 0:42, while both palps are up. Töpfer-Hofmann et al. (2000: 260, 262) describe the same thing: first legs stretched out sideways in the start display.
 
-**What Harry does.** Clip 881 is the best match:
+**What Harry does.** Clip 881 (captive) was the best match before 26 December:
 
 ![Harry, clip 881, with both palps up](harry_clip881_legs_and_palps.jpg)
 
@@ -137,7 +178,7 @@ Confidence that a male *Gelotia* can hold a front leg straight out with both pal
 
 He is too small in the frame to judge in five more clips from 23 December (10:36, 17:56, 18:03, 18:05 and 18:36). Not reached: one subadult clip with no Drive file (lv_0_20250930074006), and the 23 December clips not yet uploaded.
 
-So a straight front leg together with raised palps still rests on clip 881 alone. IMG_0906, like 875, has the palps up and the legs bent. That lowers my confidence that straight legs are a regular part of the display from 35% to about 25%.
+Before 26 December, a straight front leg together with raised palps rested on clip 881 alone, and I put straight legs as a regular part of the display at about 25%. **That was too low.** One wild male held both straight in five spells within two minutes. Regular in that male's close display: about 95%. Regular in the species: about 80%, limited by one male in one encounter.
 
 **Who else combines the two?**
 
@@ -183,17 +224,23 @@ So a straight front leg together with raised palps still rests on clip 881 alone
 | *Portia* spp. | None found | Jackson 1982; Jackson & Hallas 1986a. iNaturalist: [courting male, first legs raised](https://www.inaturalist.org/observations/82126271) |
 | *Cyrba* spp. | None found | Jackson & Hallas 1986b; Jackson 1990a; Cerveira & Jackson 2013 |
 | *Phaeacius*, *Cocalus*, *Mintonia*, *Spartaeus*, *Holcolaetis* | None found | For text and drawings, only the project library was searched |
-| *Gelotia* | Brendan's only, including ["Gelotia male being flirtatious"](https://www.youtube.com/watch?v=BPur_Pr7xIU). In 12 frames sampled from that clip, the palps rise to about eye level at most | An earlier project report mentions a "Jackson 2004, *Gelotia* sp., courtship" photograph. **I could not find it.** It needs tracing before the paper claims a first |
+| *Gelotia* | Brendan's only: wild courtship and mounting, tree 3, 26 December 2026 (`20261226_163333`), and captive clips, including ["Gelotia male being flirtatious"](https://www.youtube.com/watch?v=BPur_Pr7xIU). In 12 frames sampled from that clip, the palps rise to about eye level at most | An earlier project report mentions a "Jackson 2004, *Gelotia* sp., courtship" photograph. **I could not find it.** It needs tracing before the paper claims a first |
 
 ## Proposed wording
 
 Draft v5.9, Discussion, "How males find sedentary females". Replace the sentence beginning "Palps raised above the carapace and held there":
 
-> Raised, motionless palps are not unique to *Gelotia* among spiders. Courting males of the wolf spiders *Pardosa saltans* and *P. baehrorum* raise both palps until they stand erect above the head (Töpfer-Hofmann et al. 2000: figs 7-12), and *P. saltans* does so with its first legs stretched out to the sides. In jumping spiders, males of *Cosmophasis umbratica* (Lim & Li 2004) and *Orsima ichneumon* (Wee et al. 2017) hold the palps almost vertical while fighting other males. I have found no published description, photograph or film of the posture in another spartaeine; the "raised" palps of *Portia* are folded, with the tips pointing down beside the chelicerae (Jackson & Hallas 1986a: fig. 30). When male H did this in captivity a female was with him, by observation and in part on film. In one clip he also held a front leg straight out in front, and another leg lifted over his back, while both palps were raised, but in his longest display the legs stayed bent.
+> Raised palps are not unique to *Gelotia* among spiders. Courting males of the wolf spiders *Pardosa saltans* and *P. baehrorum* raise both palps until they stand erect above the head (Töpfer-Hofmann et al. 2000: figs 7-12), and *P. saltans* does so with its first legs stretched out to the sides. In jumping spiders, males of *Cosmophasis umbratica* (Lim & Li 2004) and *Orsima ichneumon* (Wee et al. 2017) hold the palps almost vertical while fighting other males. I have found no published description, photograph or film of the posture in another spartaeine; the "raised" palps of *Portia* are folded, with the tips pointing down beside the chelicerae (Jackson & Hallas 1986a: fig. 30).
+
+And for the Results, from the wild clip:
+
+> On 26 December 2026 a wild male displayed for at least 127 s behind a female who faced away. He alternated two postures, five times each: palps raised and rocking from side to side about once a second, with the first legs lifted and bent (6.5 to 29 s); and palps lowered, with both first legs held straight in a V (3 to 17 s). He then ran past her and mounted within about 2 s, facing her rear. Her abdomen remained twisted to one side for about 46 s, with his palps at its edge, before the pair separated. Palp insertion was not visible.
 
 If the paper describes the footage as new, use:
 
 > Courtship and mating have been filmed in at least two other spartaeines, *Brettus cingulatus* (Pai & Hill 2020) and *Neobrettus tibialis* (Hou et al. 2026); to my knowledge these are the first such recordings for *Gelotia*.
+
+**Corrections to v6.0.** Any "still mounted when filming stopped" should go. "Held still" or "motionless" should not describe the raised palps in general. Clip 160823 should not be cited for raised palps.
 
 **Corrections to v5.9.** "Female C is not in frame in 875" should become "a second spider, probably female C, moves behind a branch in 875". The "cut" in clip 881 looks like a loss of focus. Any description of a leg in 881 as vertical or level should be reworded against his body. The sentence on displaying to his reflection should apply to clip 927 only, if it is kept. The draft also says the raised palps "have a near-equivalent in *Portia*". Having seen the figure, I would drop that too.
 
@@ -208,6 +255,8 @@ This cannot prove the pose is absent elsewhere. A still photograph catches a few
 
 ## Gaps and errors
 
+- 26 December clips: 162947, 162852, 160823 and 155054 were sampled at about one frame a second, not watched at full rate, so rocking at long range has not been timed. Sound was not checked, so vibration is untested.
+- I called the raised palps "held still" and "motionless" from still frames. A one-second rock is easy to miss that way.
 - My first pass missed the jumping spider fights because I searched for courtship. Male contests in other species have still not been searched properly.
 - The reflection idea was posted before I had checked who was present in each clip.
 - I turned IMG_0906 over for the figure and called that the right way up, although I had noticed it shared a branch with 881. I should have tested both then.
