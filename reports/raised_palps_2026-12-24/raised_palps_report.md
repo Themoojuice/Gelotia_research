@@ -30,7 +30,7 @@ Main clip: `20261226_163333`, tree 3, filmed 16:33:33 to 16:36:30, viewed in the
 
 - **The first legs are off the bark in both postures.** What changes is the bend: sharply elbowed with the palps up, almost straight with them down.
 - **The two overlap only briefly.** The palps rise in about 0.1 to 0.6 s. The legs are still nearly straight for roughly 2 to 3 s after the rise at 0:17.9, about 1 s at 0:41.9 and less than that at 1:22. At 1:42 the legs bent first. When the palps drop, the legs straighten 0.3 to 0.6 s later.
-- **The raised palps rock.** Both tip to one side and back together; seen from behind, the right one drops lower. The median cycle was 1.05 to 1.3 s in the four longest spells (automatic tracking, agreeing with a count by eye in two passages). About 90% confident that it is real palp movement, because the head was held fixed for the measurement.
+- **The raised palps rock.** (Timed in 163333. In 162947, further away, they rock in bursts, mostly as he steps or shifts, with still spells of 3 to 4 s between, for example 0:19.2 to 0:23.4; about 80%.) Both tip to one side and back together; seen from behind, the right one drops lower. The median cycle was 1.05 to 1.3 s in the four longest spells (automatic tracking, agreeing with a count by eye in two passages). About 90% confident that it is real palp movement, because the head was held fixed for the measurement.
 
 ![One palp rocking sequence](wild_163333_palp_rocking.jpg)
 
@@ -51,11 +51,33 @@ Main clip: `20261226_163333`, tree 3, filmed 16:33:33 to 16:36:30, viewed in the
 
 ### Sixth pass: the female, the mating and the male leaving
 
-**She faces away throughout.** In every frame of 162852, 162947 and 163333 where her direction can be read before the mount, her head points away from him. Brendan watched the whole approach and says the same. The clips were checked at one frame a second, with 163333 finer and 162947 at four a second from 1:24 to 1:37.
+**She faces away throughout.** In every frame of 162852, 162947 and 163333 where her direction can be read before the mount, her head points away from him. Brendan watched the whole approach and says the same. The clips were checked at one frame a second, with 163333 finer and 162947 at 10 a second or more from 1:24 to 1:37.
 
-**No waving by her is visible in these clips, but most of the time it could not be.** Her pale palps come into view beyond her head late in 163333. From 1:35 to 1:43 and 1:57 to 2:00 they can be measured: spread to both sides, with the gap between them varying by only about 2% within each stretch, while he holds his V. Before that he hides her head or it is out of frame. In 162947 (1:26 to 1:37) she is also still. Brendan saw her waving her palps and legs while facing away; these clips neither show nor contradict it.
+**No waving by her is visible in these clips, but most of the time it could not be.** Her pale palps come into view beyond her head late in 163333. From 1:35 to 1:43 and 1:57 to 2:00 they can be measured: spread to both sides, with the gap between them varying by only about 2% within each stretch, while he holds his V. Before that he hides her head or it is out of frame. In 162947 (1:26 to 1:37) and 162852 (0:16.5 to 0:18.9) her palps are held out in front and still. Those stretches were checked at 10 frames a second or more, and they are the only ones in the two clips where she is clear enough to judge. Brendan saw her waving her palps and legs while facing away; these clips neither show nor contradict it.
 
 ![Her palps](wild_163333_her_palps.jpg)
+
+**Where he stands relative to her tail.** He displayed from behind and to her right, then moved in line with her tail. The table gives his sideways distance from the line of her body, in his own body lengths as they appear on screen (about 700 pixels in 163333). Her abdomen reaches about 0.24 to each side of that line.
+
+| Clip, time | Posture | Sideways offset | Tail tip to his face | Raised palps clear of her abdomen's outline? |
+|---|---|---|---|---|
+| 162852, 0:18 to 0:20 | palps up | about 25° to her right (±15°) | about 9 | yes |
+| 162947, 3:37 | palps up | 1.3 right | 1.4 | yes |
+| 163333, 0:02 | palps up | 0.5 right | 0.8 | yes |
+| 163333, 0:10 | palps up | 0.4 right | 0.5 | partly |
+| 163333, 0:16 | V | 0.4 right | 0.4 | palps down |
+| 163333, 0:20 | palps up | 0.2 right | 0.4 | no |
+| 163333, 0:28 | palps up | 0.3 to 0.4 right | 0.4 | partly |
+| 163333, 0:35 | V | 0.1 right | touching or overlapping on screen | palps down |
+| 163333, 0:43 | palps up | 0.1 to 0.2 left | 0.2 | partly |
+| 163333, 0:55, 1:10.8, 1:31, 1:49 | palps up | 0.1 or less | overlapping on screen | no |
+| 163333, 1:13 to 1:21, 1:33 to 1:41, 1:51 to 2:06 | V | 0.1 or less | overlapping on screen | palps down |
+
+![His position against the line of her body](wild_male_position_vs_her_tail.jpg)
+
+So her abdomen would not have hidden the raised palps during the approach (about 85%), but probably did for most of the time from 0:35 (about 70%). This only partly fits the idea that the V is used close up because it shows past her sides. The V does show there: at 0:35 the leg tips span about 2 body lengths. But the bent legs of the palps-up posture also reach past her, spanning about 1.4 at 0:32.5. Whether she saw any of it is a separate question.
+
+Limits: these are screen distances from a camera above and behind. The distance along her body is shortened by perspective, so an angle read off the picture would be too large. I give sideways offsets instead, good to about 0.1. In 162852 the two are never in one frame; the figure comes from matching bark across a quick pan. In 162947 she and he share the frame only as a blur, at 2:56 to 3:03 and 3:37 to 3:39. Her tail tip is hidden from 0:32 in 163333, so later rows rest on the visible part of her abdomen.
 
 **Nothing reliable announces the rush.** The last V is the longest (17.5 s against 3.2 to 10.5 s). One palp shows further out at the side of his head from about 2:02, but similar views occur in earlier Vs. No contact between his first legs and her was seen before the rush. The first legs show no clear tremor: after removing slow drift, the tips move by under 1% of carapace width in the two later Vs measured, and slightly more in the 0:33 V, where the camera also moves more.
 
@@ -69,7 +91,12 @@ Main clip: `20261226_163333`, tree 3, filmed 16:33:33 to 16:36:30, viewed in the
 
 ![The male leaves](wild_163904_male_leaves.jpg)
 
-**Is he the male of 23 December?** Brendan is certain, by his very black sides and black palps with white collars. The film agrees with him: both marks, and the stripes on the head, are present on both days, and nothing seen contradicts it. It cannot prove it, because the marks are common. All six comparison males have dark palps with pale collars, and black carapace sides show clearly in the males of 19 December 2024 and 8 May 2026. Whether his sides are blacker than theirs cannot be judged across different light and processing. With Brendan's recognition and the same tree, about 85%. A scar, missing spine or damaged leg would settle it; none was found.
+**Is he the male of 23 December? Yes, about 97%, by a natural mark.** A short black dash lies just inside his right rear eye, with nothing matching on the left. It has the same place and tilt in three sets of footage: the morning of 23 December (104125 at 0:15.5, 0:29.5 and 0:30.5), the male sitting on the female's nest that evening (183232 at 0:10; 184250 at 0:24 and 0:45), and the mating clip of 26 December (163333 at 0:37, 1:14 and 2:50). So the male on her nest and the male that mounted her are the same animal. Brendan had already said so from recognition. The remaining doubt is how rare the dash is: it is not visible in the other males that can be seen from above, but those pictures are softer.
+
+![The dash, 23 December morning and 26 December](male_eye_dash_23_and_26_dec.jpg)
+![The dash on the nest, 23 December evening](male_eye_dash_on_nest_23_dec_evening.jpg)
+
+I first put this at about 85% and wrote that no unique mark had been found. The marks Brendan named, black sides and black palps with white collars, are present on both days but do not identify him by themselves. All six comparison males have dark palps with pale collars, and black sides show clearly in the males of 19 December 2024 and 8 May 2026.
 
 ![Marks compared](wild_male_marks_vs_other_males.jpg)
 ![Heads compared](wild_male_head_23_vs_26_dec.jpg)
@@ -267,7 +294,7 @@ If the paper describes the footage as new, use:
 
 > Courtship and mating have been filmed in at least two other spartaeines, *Brettus cingulatus* (Pai & Hill 2020) and *Neobrettus tibialis* (Hou et al. 2026); to my knowledge these are the first such recordings for *Gelotia*.
 
-**Corrections to v6.0.** Any "female alone at 16:39:04" should go: the male is in that clip, walking away down the trunk. Any "still mounted when filming stopped" should go. "Held still" or "motionless" should not describe the raised palps in general. Clip 160823 should not be cited for raised palps.
+**Corrections to v6.0.** "Male not shown to be the 23 December male" should become: identified as the same male by the author, and by a black dash beside the right rear eye present on both dates, including on the nest. Any "female alone at 16:39:04" should go: the male is in that clip, walking away down the trunk. Any "still mounted when filming stopped" should go. "Held still" or "motionless" should not describe the raised palps in general. Clip 160823 should not be cited for raised palps.
 
 **Corrections to v5.9.** "Female C is not in frame in 875" should become "a second spider, probably female C, moves behind a branch in 875". The "cut" in clip 881 looks like a loss of focus. Any description of a leg in 881 as vertical or level should be reworded against his body. The sentence on displaying to his reflection should apply to clip 927 only, if it is kept. The draft also says the raised palps "have a near-equivalent in *Portia*". Having seen the figure, I would drop that too.
 
@@ -282,7 +309,7 @@ This cannot prove the pose is absent elsewhere. A still photograph catches a few
 
 ## Gaps and errors
 
-- 26 December clips: 162947, 162852, 160823 and 155054 were sampled at about one frame a second, not watched at full rate, so rocking at long range has not been timed. The sound track holds nothing attributable to the spiders and cannot test for vibration in the bark. A full-rate pass of 162947 is still to do.
+- 26 December clips: 160823 and 155054 were sampled at about one frame a second. In 162852 and 162947 every stretch showing her was checked at 10 frames a second or more; he was checked at 5 a second in four 16-second stretches of 162947, so his rocking at range is described but not timed. The sound track holds nothing attributable to the spiders and cannot test for vibration in the bark.
 - I called the raised palps "held still" and "motionless" from still frames. A one-second rock is easy to miss that way.
 - My first pass missed the jumping spider fights because I searched for courtship. Male contests in other species have still not been searched properly.
 - The reflection idea was posted before I had checked who was present in each clip.
