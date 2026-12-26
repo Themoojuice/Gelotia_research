@@ -65,7 +65,7 @@ Main clip: `20261226_163333`, tree 3, filmed 16:33:33 to 16:36:30, viewed in the
 
 **Sound: nothing attributable to either spider.** The track has steps in background level and short clicks, none lined up with a posture change. A phone microphone would not record vibration through bark, so this does not test for vibratory signals. **Silk:** threads cross the foreground, but none could be tied to either spider.
 
-**After the mating (163904, 16:39:04, 64 s).** The male is head-down on the trunk from 0:10 to 0:36. At 0:11 he is about 27 body lengths from her; he then walks about 14 body lengths down and to the right, camera following, with no display seen. She shifts 3 or 4 body lengths and is head-up at 0:42. Distances come from matching bark to the wide view at 1:02 and could be out by about 20%, because the trunk is curved and he is only about 18 pixels long at that scale.
+**After the mating (163904, 16:39:04, 64 s).** The male is head-down on the trunk from 0:10 to 0:36. At 0:11 he is about 27 body lengths from her; he then walks about 14 body lengths down and to the right, camera following, with no display seen. She shifts 3 or 4 body lengths and is head-up at 0:42. Distances come from matching bark to the wide view at about 0:49 and could be out by about 20%, because the trunk is curved and he is only about 18 pixels long at that scale.
 
 ![The male leaves](wild_163904_male_leaves.jpg)
 
