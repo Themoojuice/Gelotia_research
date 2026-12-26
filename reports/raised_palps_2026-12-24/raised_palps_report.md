@@ -10,6 +10,8 @@
 
 **Corrected in the fifth pass (26 December).** Brendan's wild courtship clips of 26 December now replace captive clip 881 as the main evidence for the display. Stepping through them changed three things here. The raised palps are not generally held still: in the main clip they rock from side to side about once a second. The straight first legs are a regular part of the display, but mostly while the palps are down, so my "about 25%" and "clip 881 alone" are withdrawn. And both first legs do it, evenly. See [The wild display](#the-wild-display-26-december-2026).
 
+**Corrected in the sixth pass (26 December, late).** The male is in the last clip, `20261226_163904`. The Boxing Day log called the female "alone" there, and I repeated it. Sound, her behaviour, the mounted 46 seconds and the male's markings have now been checked too. See [Sixth pass](#sixth-pass-the-female-the-mating-and-the-male-leaving).
+
 ## The wild display, 26 December 2026
 
 Main clip: `20261226_163333`, tree 3, filmed 16:33:33 to 16:36:30, viewed in the stabilised version `MacroCut_1000309424_20261226-1655` (177 s, no cuts, 30 frames a second). The originals are on Brendan's laptop only, in `Gelotia_vids/boxingDay_Amazement`. The clip was viewed throughout at one frame a second, every posture change at 15, and the rush, mounting and break-up at 30. Other clips in the set were viewed at about one frame a second, with short passages of 162947 and 160823 at 10 to 15.
@@ -46,6 +48,31 @@ Main clip: `20261226_163333`, tree 3, filmed 16:33:33 to 16:36:30, viewed in the
 - 2:09.5 her abdomen starts to twist on its long axis. It stays twisted to the same side until 2:55.1, about 46 s, with his palps at its exposed edge. That is the position in which jumping spiders mate. The palp tip and the epigyne are never visible, so insertion is still not proved. There is no change of side.
 - 2:55.0 his abdomen jerks. His legs move next, his palps are clear of her by 2:55.2, and her abdomen untwists as they leave. At 2:55.5 both spin and are gone within 0.2 s. **The pair does break apart on film**, as the draft thread says; "still mounted at the end" is wrong. The first visible movement is his, so I lean 65% to him ending it, but she could have shifted underneath him first.
 - She does not visibly strike at any point.
+
+### Sixth pass: the female, the mating and the male leaving
+
+**She faces away throughout.** In every frame of 162852, 162947 and 163333 where her direction can be read before the mount, her head points away from him. Brendan watched the whole approach and says the same. The clips were checked at one frame a second, with 163333 finer and 162947 at four a second from 1:24 to 1:37.
+
+**No waving by her is visible in these clips, but most of the time it could not be.** Her pale palps come into view beyond her head late in 163333. From 1:35 to 1:43 and 1:57 to 2:00 they can be measured: spread to both sides, with the gap between them varying by only about 2% within each stretch, while he holds his V. Before that he hides her head or it is out of frame. In 162947 (1:26 to 1:37) she is also still. Brendan saw her waving her palps and legs while facing away; these clips neither show nor contradict it.
+
+![Her palps](wild_163333_her_palps.jpg)
+
+**Nothing reliable announces the rush.** The last V is the longest (17.5 s against 3.2 to 10.5 s). One palp shows further out at the side of his head from about 2:02, but similar views occur in earlier Vs. No contact between his first legs and her was seen before the rush. The first legs show no clear tremor: after removing slow drift, the tips move by under 1% of carapace width in the two later Vs measured, and slightly more in the 0:33 V, where the camera also moves more.
+
+**Both of his palps are at her left edge while mounted.** Sharpest at 2:47. One hangs free with its dark tip showing. The other goes in under the edge of her abdomen. The working one is probably his left (about 65%: its base is hidden under his face). No side switch was seen, and no pumping in his palps or abdomen from 2:38 to 2:54, when the view is steadiest. The bulb and epigyne stay hidden, so insertion is still unproved.
+
+![Both palps](wild_163333_both_palps.jpg)
+
+**Sound: nothing attributable to either spider.** The track has steps in background level and short clicks, none lined up with a posture change. A phone microphone would not record vibration through bark, so this does not test for vibratory signals. **Silk:** threads cross the foreground, but none could be tied to either spider.
+
+**After the mating (163904, 16:39:04, 64 s).** The male is head-down on the trunk from 0:10 to 0:36. At 0:11 he is about 27 body lengths from her; he then walks about 14 body lengths down and to the right, camera following, with no display seen. She shifts 3 or 4 body lengths and is head-up at 0:42. Distances come from matching bark to the wide view at 1:02 and could be out by about 20%, because the trunk is curved and he is only about 18 pixels long at that scale.
+
+![The male leaves](wild_163904_male_leaves.jpg)
+
+**Is he the male of 23 December?** Brendan is certain, by his very black sides and black palps with white collars. The film agrees with him: both marks, and the stripes on the head, are present on both days, and nothing seen contradicts it. It cannot prove it, because the marks are common. All six comparison males have dark palps with pale collars, and black carapace sides show clearly in the males of 19 December 2024 and 8 May 2026. Whether his sides are blacker than theirs cannot be judged across different light and processing. With Brendan's recognition and the same tree, about 85%. A scar, missing spine or damaged leg would settle it; none was found.
+
+![Marks compared](wild_male_marks_vs_other_males.jpg)
+![Heads compared](wild_male_head_23_vs_26_dec.jpg)
 
 **Against *Pardosa saltans*.** Brendan was right that the male *Gelotia* holds both first legs straight out. The difference is timing: *P. saltans* keeps its legs out while both palps are up, and *Gelotia* mostly takes turns.
 
@@ -240,7 +267,7 @@ If the paper describes the footage as new, use:
 
 > Courtship and mating have been filmed in at least two other spartaeines, *Brettus cingulatus* (Pai & Hill 2020) and *Neobrettus tibialis* (Hou et al. 2026); to my knowledge these are the first such recordings for *Gelotia*.
 
-**Corrections to v6.0.** Any "still mounted when filming stopped" should go. "Held still" or "motionless" should not describe the raised palps in general. Clip 160823 should not be cited for raised palps.
+**Corrections to v6.0.** Any "female alone at 16:39:04" should go: the male is in that clip, walking away down the trunk. Any "still mounted when filming stopped" should go. "Held still" or "motionless" should not describe the raised palps in general. Clip 160823 should not be cited for raised palps.
 
 **Corrections to v5.9.** "Female C is not in frame in 875" should become "a second spider, probably female C, moves behind a branch in 875". The "cut" in clip 881 looks like a loss of focus. Any description of a leg in 881 as vertical or level should be reworded against his body. The sentence on displaying to his reflection should apply to clip 927 only, if it is kept. The draft also says the raised palps "have a near-equivalent in *Portia*". Having seen the figure, I would drop that too.
 
@@ -255,7 +282,7 @@ This cannot prove the pose is absent elsewhere. A still photograph catches a few
 
 ## Gaps and errors
 
-- 26 December clips: 162947, 162852, 160823 and 155054 were sampled at about one frame a second, not watched at full rate, so rocking at long range has not been timed. Sound was not checked, so vibration is untested.
+- 26 December clips: 162947, 162852, 160823 and 155054 were sampled at about one frame a second, not watched at full rate, so rocking at long range has not been timed. The sound track holds nothing attributable to the spiders and cannot test for vibration in the bark. A full-rate pass of 162947 is still to do.
 - I called the raised palps "held still" and "motionless" from still frames. A one-second rock is easy to miss that way.
 - My first pass missed the jumping spider fights because I searched for courtship. Male contests in other species have still not been searched properly.
 - The reflection idea was posted before I had checked who was present in each clip.
