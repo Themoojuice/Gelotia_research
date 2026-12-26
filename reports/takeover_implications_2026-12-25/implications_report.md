@@ -6,12 +6,27 @@
 
 **Already covered elsewhere, not claimed as new here:** the takeover timeline, the seven legs, the first comparison with *Jacksonoides*, *Clubiona* and *Stegodyphus*, and the low tree 1 nest being remade.
 
+## Updated 26 December
+
+New evidence came from the finished viewing of all clips, the 23 December photographs and the draft's own checks. What changed:
+
+| Point | Was | Now | Why |
+|---|---|---|---|
+| Tree 4 young alive | 80% | **90%** | One on the silk moved about a third of its length and spread its legs in 6.5 minutes. The mother may have pushed it. There are at least 12 dark young |
+| Tree 4 laying date | 9-12 December | **Evening of 11 December to 13 December (85%)** | My date was too early. On 11 December only strands of sheet were left and she was still broad. The forecasts move with it |
+| Male came back and wrecked the tree 3 nest | 15% | **10%** | A second nest, on tree 4, was damaged in the same two days, and one visiting male explains that less well |
+| Weather | "Ruled out" (95%) | **Very unlikely (95%)** | Light rain did fall on the evening of 24 December |
+| *Phaeacius* sac | "Cause unknown" | **Author suspected the mother** | I missed that John suggested she ate her own eggs. It is a closer match to idea 2a than I said |
+| *Euryattus* males adopting nests | Read as wild behaviour | **Seen in the laboratory** | Jackson 1985, p. 150 |
+
+Unchanged: why the male sat there, no destroyed clutch on film, whether tree 4 was attack or housekeeping, and the cost of the leg. The bare tree 3 sheet on the morning of 23 December shows no egg in its gaps, so no new clutch there is about 85% likely. That supports the first of these without shifting its odds.
+
 ## Short version
 
 1. **The male was probably after her silk, or her next clutch, and not the last brood** (about 55%).
-2. **Weather did not wreck the tree 3 nest** (about 95%). The sheet went, and small loose things beside it stayed put. Something took the silk.
+2. **Weather very probably did not wreck the tree 3 nest** (about 95%). The sheet went, and small loose things beside it stayed put. Something took the silk.
 3. **The spider that owns a sheet may sometimes remove it** (about 25%). If so, the loss at the low nest on tree 1 may not be a loss at all.
-4. **The tree 4 young are probably alive and about to moult** (about 80%). There are dates below that can prove this wrong.
+4. **The tree 4 young are probably alive and about to moult** (about 90%). There are dates below that can prove this wrong.
 5. **Her missing leg probably costs her little** (about 70%).
 
 ## 1. Why would a male sit on her nest?
@@ -43,7 +58,7 @@ I also tried to show that the orange girl was filling up with new eggs, by measu
 ### 1b. He was borrowing a shelter for the night. 15%
 
 - **Predicts:** males settle on any empty nest near dusk and stay until morning.
-- **For:** he was on it from 18:22 to 18:43, and sunset was about 18:50 (my calculation). Male *Euryattus* near Cairns build no nests of their own but adopt abandoned ones (Jackson 1985, full text). *Phidippus johnsoni* are nearly all inside nests before dark (Jackson 1979, full text).
+- **For:** he was on it from 18:22 to 18:43, and sunset was about 18:50 (my calculation). Male *Euryattus*, a Queensland jumping spider, build no nests of their own but adopted empty ones in the laboratory (Jackson 1985, full text). *Phidippus johnsoni* are nearly all inside nests before dark (Jackson 1979, full text).
 - **Against:** he had already approached her while she was on it. *Gelotia* rests in the open and is often filmed active after dark.
 - **Would settle it:** check bare or old sheets by torch after 20:00.
 
@@ -56,7 +71,7 @@ I also tried to show that the orange girl was filling up with new eggs, by measu
 ### 1d. He was destroying a clutch so that she would lay again. 5%, dropped as an explanation of the film
 
 - **Predicts:** he removes a sac with eggs in it.
-- **Against:** no eggs were seen, and the sheet was still whole at 18:47:58, after he had left. Her previous brood was already out of view, so there was little to gain.
+- **Against:** no eggs were seen, even in the gaps of the bare sheet that morning, and the sheet was still whole at 19:08, after he had left. Her previous brood was already out of view, so there was little to gain.
 - **Closest case:** in *Stegodyphus lineatus* males caused about a third of egg-sac losses (Schneider & Lubin 1997, abstract only). I found no jumping spider in which males do this.
 - It could come back if he is ever filmed tearing a sheet with eggs under it.
 
@@ -66,14 +81,16 @@ I also tried to show that the orange girl was filling up with new eggs, by measu
 
 ![The tree 3 nest before and after](fig1_tree3_silk_taken_bark_untouched.jpg)
 
-I lined up the 23 and 25 December frames on the bark (299 matching points). The planthopper wax, a loose white speck beside the nest (circled) and a scrap of silk at the upper left are all still in place. The dense sheet between them is gone. Both frames come from clips on Brendan's laptop that are not on Drive, so the figure is the only copy I can point to.
+I lined up the 23 and 25 December frames on the bark (299 matching points). The planthopper wax, a loose white speck beside the nest (circled) and a scrap of silk at the upper left are all still in place. The dense sheet between them is gone. The sheet was still whole, with a spider on it, at 19:08 on 23 December.
+
+**Two nests, one window.** The torn sheet on tree 4 was also whole at 19:09 on 23 December, and torn by 17:11 on 25 December. The other tree 4 nest came through untouched. Two in two days fits a hunter working the trees better than one male. But the tree 4 brood had hatched, which can open a sheet with no attacker at all, so the two may be unrelated. I moved the odds by only 5 points.
 
 | Candidate | Expected damage | Fit here | My share |
 |---|---|---|---|
-| Rain or wind | Everything loose disturbed | No. Cairns Racecourse had 0.2 mm from 9 AM on 23 December to 4:26 PM on 25 December. The strongest gust on record for 23 and 24 December was 30 km/h | under 5% |
-| Gecko or other large predator | Bite hole, torn silk left hanging, as at the low nest on tree 1 on 31 October | Partly. The silk is mostly gone, not hanging | 30% |
+| Rain or wind | Everything loose disturbed | Very poor. Light rain fell on the evening of 24 December, but Cairns Racecourse had only 0.2 mm from 9 AM on 23 December to 4:26 PM on 25 December. The strongest gust on record for 23 and 24 December was 30 km/h | under 5% |
+| Gecko or other large predator | Bite hole, torn silk left hanging, as at the low nest on tree 1 on 31 October | Partly. The silk is mostly gone, not hanging. Best single explanation of two nests | 35% |
 | Ants | Sheet pulled open, swarm, scraps hanging, as at the high nest on tree 1 on 2 December | Partly. Nobody saw ants there | 15% |
-| The male coming back | Torn silk | Possible. He left the sheet whole, and Ron did tear one | 15% |
+| The male coming back (Brendan's suspicion) | Torn silk | Possible. He left the sheet whole, and Ron did tear one. Does not explain tree 4 | 10% |
 | The female herself | Silk removed, small debris left | Fits the pattern, but she was not seen on 25 December | 25% |
 | Something else | | | about 10% |
 
@@ -91,33 +108,34 @@ So "the male destroyed it" stays possible, but nothing on film supports it over 
   - Sally's sheet was still there two days after her young came out in 2024.
 - **Closest cases:**
   - *Brettus cingulatus* mothers strip the egg cover with their jaws once the young hatch, feed on it, and spin a thin new one (Hill et al. 2022, full text). That is done with young still present, which is not the tree 3 case.
-  - *Phaeacius*, a tree-trunk relative: the top of a sac was found torn off after seven days, cause unknown, with the female still beside it (John 2020, full text).
-- **Why it matters:** the low tree 1 sheet was 16 to 21 days old when it went, about the age at which Molly's first young walked free (day 21). If that brood had simply left, the draft's losses fall from 8 to 7, and the estimated daily loss from about 6.0% to 5.3%. The draft already says some of the brood may have left. This gives a reason the silk would go too.
+  - *Phaeacius*, a tree-trunk relative: the top of a sac was found torn off after seven days, with the female still beside it. The author calls the cause unknown but suggests she ate her own eggs (John 2020, full text).
+- **Why it matters:** the low tree 1 sheet was 16 to 21 days old when it went, about the age at which Molly's first young walked free (day 21). If that brood had simply left, the draft's losses fall from 8 to 7, and the estimated daily loss from about 5.5% to 4.8% (to 25 December; the draft's recalculation). The draft already says some of the brood may have left. This gives a reason the silk would go too.
 - **Would settle it:** a time-lapse on any nest from day 16, or film of a female chewing silk.
 
 ## 3. The tree 4 young
 
-### 3a. They are alive, still because of their stage, and close to moulting. 80%
+### 3a. They are alive, still because of their stage, and close to moulting. 90%
 
 - **Is staying with banded young known?** Yes, so it is not new for jumping spiders. *Brettus* mothers guard until the young have coloured up and moulted again. *Phidippus johnsoni* mothers stay until the young disperse. For *Gelotia* this is the second wild brood seen with its mother.
-- **Is stillness normal?** Partly. In *Epeus* the first stage after hatching cannot move, and the next is nearly blind but can crawl (Abhijith & Hill 2025, full text). Six still minutes are therefore weak evidence of death. Against that, Molly's young were moving their legs at the same dark stage.
+- **Is stillness normal?** Partly. In *Epeus* the first stage after hatching cannot move, and the next is nearly blind but can crawl (Abhijith & Hill 2025, full text). Stillness in the main group is therefore weak evidence of death, and one of the two on the silk did change position. Against that, Molly's young were moving their legs at the same dark stage.
 - **The pale amber one** has a smooth round body and clear legs folded forward. It looks like the hatchling stage, so I read it as a late or failed sibling, not a fresh moult (75%; one soft frame).
-- **Age.** The main doubt was outdoor temperature. Cairns averaged 28.4 °C from 12 to 23 December, against 28.1 °C beside Molly's eggs, so her timetable should carry over. Dark young with no cast skins puts laying at about 9 to 12 December, not 15 to 16 December (90%; bark may be cooler or warmer than the weather station).
+- **Age.** The main doubt was outdoor temperature. Cairns averaged 28.4 °C from 12 to 23 December, against 28.1 °C beside Molly's eggs, so her timetable should carry over. Dark young with no cast skins put laying at about 9 to 13 December. The photographs of 11 December, with only strands of sheet and a broad female, narrow that to the evening of 11 December to 13 December, not 15 to 16 December (85%; eggs hidden under her on the 11th are not excluded).
 
 **The dates to beat**, using Molly's timetable. Minty's brood took 36 days, so late is possible.
 
 | Nest | Laid | Expect |
 |---|---|---|
-| Tree 4, torn sheet | about 9-12 Dec | Cast skins 25-28 Dec, first young walking free 30 Dec-2 Jan |
+| Tree 4, torn sheet | 11-13 Dec | Cast skins 27-29 Dec, first young walking free 1-3 Jan |
 | Tree 4, intact sheet | 14-15 Dec | Dark banded young 27-28 Dec, first free 4-5 Jan |
 | Tree 1, low | 22-23 Dec, if she laid | Hatching 31 Dec-1 Jan, first free 12-13 Jan |
 
-If the first group is in the same positions with no cast skins by 30 December, they are probably dead and I am wrong.
+If the first group is in the same positions with no cast skins by 31 December, they are probably dead and I am wrong.
 
 ### 3b. The torn sheet: attack or housekeeping? Undecided, about 50:50
 
 - Brendan's reading is that she defended them overnight. In *Psecas chapoda*, sacs without their mother had more holes and fewer young (Vieira & Romero 2008, abstract only), so defence is worth something in at least one jumping spider.
 - The alternative is that she opened it, as *Brettus* does after hatching. The tree 3 sheet also had a gap over dark young on [12 December](https://drive.google.com/file/d/1CubmPak3SQInh_HL8DXsXemnbf1hEs_f/view). But young can only be seen where there is a gap, so two cases of two prove nothing.
+- The new evidence pulls both ways. Losing the tree 3 sheet in the same two days favours an attacker. At least 12 young still there, two of them on the silk beside a calm mother, favours housekeeping. I leave it even.
 - **Would settle it:** whether she spins a thin new cover over them in the next few days. That favours housekeeping.
 
 ### 3c. The young are now exposed to other females. A risk to watch, 20% that it happens
@@ -139,11 +157,11 @@ In *Brettus* a second, well-fed female ate about half of an unguarded brood at t
 3. If a male is on a nest again, keep one unbroken shot running until she is back.
 4. A phone on a stand over a nest older than 16 days.
 
-## For the draft (not applied)
+## For the draft (applied to v6.0 on 26 December, after Brendan's approval and the draft's own corrections)
 
 - Section 11 and its discussion: add the rainfall record and the lined-up figure, and keep the cause open.
 - Section 9: say that the low tree 1 loss could be a finished brood, and give 7 as well as 8 losses.
-- Section 8: laying at tree 4 about 9 to 12 December, with the weather station comparison.
+- Section 8: laying at tree 4 on 11 to 13 December, with the weather station comparison.
 - Discussion: add that male *Euryattus* adopt abandoned nests, and the torn *Phaeacius* sac.
 
 ## Papers
