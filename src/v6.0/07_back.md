@@ -32,6 +32,8 @@ Cross, F. R. & Jackson, R. R. (2016). The execution of planned detours by spider
 
 Davies, V. T. & Żabka, M. (1989). Illustrated keys to the genera of jumping spiders (Araneae: Salticidae) in Australia. *Memoirs of the Queensland Museum* 27(2): 189–266.
 
+De Agrò, M., Rößler, D. C. & Shamble, P. S. (2024). Eye-specific detection and a multi-eye integration model of biological motion perception. *Journal of Experimental Biology* 227: jeb247061. doi:10.1242/jeb.247061
+
 Fromhage, L. & Schneider, J. M. (2005). Safer sex with feeding females: sexual conflict in a cannibalistic spider. *Behavioral Ecology* 16(2): 377–382. doi:10.1093/beheco/ari011
 
 GBIF (2026). Occurrence records of *Mintonia* and *Gelotia*, Australian National Insect Collection and Australian Museum. Online at https://www.gbif.org <sup class="aq" id="q233"><a href="#qq233">Q233</a></sup>.

@@ -257,11 +257,16 @@ Every accepted observation from this study, oldest first. “Notes” are my tim
 | 25 Dec 2026, 17:12–17:13 | *Jacksonoides* on tree 3 | On the back of the trunk, at the broken knob of female K’s site; named by the observer as he filmed | Video 20261225_170953 (3:05–3:15) |
 | 25 Dec 2026, 17:14; 17:51 | Tree 2, lower site; a large female | On bare bark; no sheet | Videos 20261225_170953 (4:20–4:55), _174903 (1:51–2:06) |
 | 26 Dec 2026, 15:35 | Tree 1, low nest; a female | On the intact sheet; no eggs visible | Video 20261226_153445 (about 1:00) |
-| 26 Dec 2026, 15:39–15:47 | Tree 3; a female and an adult male | Nest Y still in scraps, no spider on it; the two on the trunk, at opposite edges of one frame | Videos 20261226_153914, _154212 |
+| 26 Dec 2026, 15:39–15:47 | Tree 3; a female and an adult male | Nest Y still in scraps, no spider on it; the two on the trunk, 9 to 17 of her body lengths apart, he beside the planthopper’s wax and nearly still, she turning toward him | Videos 20261226_153914, _154212; male alone in _154329, _154406 |
+| 26 Dec 2026, 15:47:39–15:47:58 | The same pair | Both in one frame and facing each other, seven or eight of her body lengths apart (Fig. S8A–C) | Video 20261226_154739 (0:00–0:19) |
 | 26 Dec 2026, 15:53 | Female of nest Y | On bare bark, walking and turning; three legs on her right, four on her left; abdomen full | Video 20261226_155311 (0:40–1:05) |
+| 26 Dec 2026, 15:56 | Female of nest Y | Palps rising, spreading and closing, front legs sweeping; no male in frame (Fig. S8D–G); palps still at 15:56:49 | Videos 20261226_155611 (0:00–0:34), _155649 |
+| 26 Dec 2026, 15:59–16:01 | Adult male | On the bark about two body lengths from her place at 15:47; she is not in view | Videos 20261226_155924, _160003 |
 | 26 Dec 2026, 16:02–16:04 | Tree 4, nest 1: female and young | Mother over the torn silk; at least 8 dark young, at least 4 on bare bark; one pale body with two pink eye spots, a cast skin or a failed young one | Videos 20261226_160226 (0:03, 0:07, 0:20), _160327 |
 | 26 Dec 2026, 16:06 | Tree 4, probably nest 2; a female | On or beside her sheet (nest matched on bark, moderate) | Video 20261226_160623 |
 | 26 Dec 2026, 16:08 | Adult male, probably tree 3 | Palps held forward and apart, not raised (corrected from an earlier reading); no female in frame | Video 20261226_160823 |
+| 26 Dec 2026, 16:10 | Female of nest Y | Palps moving again; two sharp turns; no male in frame | Video 20261226_161004 |
+| 26 Dec 2026, 16:21–16:28 | The same pair | He climbs toward her: far below at 16:21, about 19 of her body lengths at 16:24:51, 12 at 16:28:36. She is head up with her back to him, moving her palps and one front leg at 16:22 | Videos 20261226_162117 (male 0:00–0:32 and 0:51–1:06, female 0:37–0:47), _162441 (male, 0:10), _162624 (male 0:00–1:15 and 1:51–2:15, female 0:09 and 1:19) |
 | 26 Dec 2026, 16:28–16:33 | Female of nest Y; adult male | He holds both palps raised, at first about ten body lengths behind her; her legs counted again at 1:30 of the second clip | Videos 20261226_162852, _162947 |
 | 26 Dec 2026, 16:33:35–16:36:32 | The same pair | Palps raised and first legs in a V, five times each; he runs past her, turns and mounts at 2:08; they break apart at 2:55 (Fig. 28; Video S12) | Video 20261226_163333 (177 s, unbroken) |
 | 26 Dec 2026, 16:39:04–16:40:08 | The same pair, apart | He walks head down and to the right, away from her, at 0:10–0:36; she stands on the bark above (earlier read as the female alone) | Video 20261226_163904 (64 s) |
@@ -612,7 +617,7 @@ Figure S5 supports two readings in section 8 and section 9: that the female low 
 <figcaption><b>Figure S5.</b> A, B, the female low on tree 1: A, 22 December 2026, 19:07, on bare bark, her abdomen (lower right of the white tuft) much larger than her carapace; B, 25 December, 17:08, on the new sheet, her abdomen (upper left of the tuft) small and creased. The two are at different scales. C, D, a young one on the silk of nest 1, tree 4, on 25 December, aligned on the silk around it: C, 17:40:54, with one of its mother’s legs across it; D, 17:47:33, lower, turned, its legs spread. Frames from phone video, cropped.</figcaption>
 </figure>
 
-Figure S6 shows the middle eyes that separate the two genera in photographs (Taxonomy), and Figure S7 the mark by which the male of tree 3 was followed from 23 to 26 December (section 11).
+Figure S6 shows the middle eyes that separate the two genera in photographs (Taxonomy), Figure S7 the mark by which the male of tree 3 was followed from 23 to 26 December, and Figure S8 the pair before he courted her (section 11).
 
 <figure class="fig" id="figs6">
 <div class="grid g1"><div class="p"><img src="fig/fs6_middle_eyes.jpg" alt="Six close views of spider heads; the small middle eye is circled in five of them, a pinprick in the first and a plain round eye in the other four"></div></div>
@@ -622,6 +627,11 @@ Figure S6 shows the middle eyes that separate the two genera in photographs (Tax
 <figure class="fig" id="figs7">
 <div class="grid g1"><div class="p"><img src="fig/fs7_male_mark.jpg" alt="Six close views of a male’s head from above, each with a short black dash circled just inside the right rear eye"></div></div>
 <figcaption><b>Figure S7.</b> The same male <i>Gelotia</i> sp. on 23 and 26 December 2026, tree 3, Site 1. Circled, a short black dash just inside his right rear eye; there is no counterpart on the left. A, 23 December, 10:41, on bark near nest Y; B–D, the same evening at 18:32 and 18:43, on the sheet of nest Y; E, F, 26 December, 16:34, courting the female of that nest. Frames from videos 20261223_104125, 20261223_183232 (10 s), 20261223_184250 (24 and 45 s) and 20261226_163333 (37 and 74 s); cropped and enlarged, not to the same scale; colours differ with the light.</figcaption>
+</figure>
+
+<figure class="fig" id="figs8">
+<div class="grid g1"><div class="p"><img src="fig/fs8_facing_and_waving.jpg" alt="Top, bark with two spiders boxed, facing each other; middle, an enlargement of each; bottom, four close views of the female’s head with her pale palps spread, closed, spread and closed"></div></div>
+<figcaption><b>Figure S8.</b> The female of nest Y and the male of tree 3 before the courtship, 26 December 2026. A, 15:47:44, both in one frame, B and C boxed; B, the male, his dark palps toward her; C, the female, her face and pale palps toward him. D–G, 15:56, the female with no male in frame, her palps spread, closed, spread and closed, at about 0.5, 1, 2 and 2.5 s into the clip. Frames from videos 20261226_154739 (5 s) and 20261226_155611; B–G cropped and enlarged, not to the same scale.</figcaption>
 </figure>
 
 Weather between those dates is from the half-hourly automatic reports of Cairns Airport ([`data/cairns_airport_metar_2026-12-08_to_25.csv`](../../data/cairns_airport_metar_2026-12-08_to_25.csv); Iowa Environmental Mesonet archive), which give no usable rain amounts.

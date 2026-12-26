@@ -123,7 +123,7 @@ Every change with its evidence and confidence is in `review/v5.9_correction_ledg
 
 - **The middle eyes** as the character that separates *Gelotia* from *Jacksonoides* in photographs (Taxonomy, Fig. S6), with Wanless (1988) newly cited; a male and a female or subadult in central Cairns on 22 December 2026 added, so localities are seven and days with an adult male 17 (Fig. 23 redrawn).
 
-- **A wild courtship and mounting, 26 December 2026** (section 4, section 11, Fig. 28, Video S12, four rows of Table 3, Discussion). A male displayed behind the female of nest Y, ran past her, turned and mounted her for about 47 s; insertion cannot be seen, and he is the male of 23 December (recognised by the author; black dash inside the right rear eye on both dates, Fig. S7). Data now run to 26 December: 99 record days, 18 with adult males, 193 clips.
+- **A wild courtship and mounting, 26 December 2026** (section 4, section 11, Fig. 28, Video S12, four rows of Table 3, Discussion). A male displayed behind the female of nest Y, ran past her, turned and mounted her for about 47 s; insertion cannot be seen, and he is the male of 23 December (recognised by the author; black dash inside the right rear eye on both dates, Fig. S7). Before that, at 15:47, the two faced each other, and she moved her palps in three clips (Fig. S8); an earlier build said she had faced away throughout and that the waving was not on film. Data now run to 26 December: 99 record days, 18 with adult males, 193 clips.
 
 **Added for the journal:** a statement on the use of an AI assistant.
 
