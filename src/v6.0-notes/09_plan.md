@@ -58,7 +58,7 @@ Every change with its evidence and confidence is in `review/v6.0_correction_ledg
 **Added**
 
 - **A male on a female’s nest, 23 December 2026** (section 11, Fig. 27, Video S10, a Discussion passage). All 24 clips of that day have now been watched. The male held the nest for about 21 minutes and the female took it back. Panel letters of Fig. 27 have changed, and Video S10 is longer. The film also shows a very small spider, probably a spiderling, just below the nest.
-- **25 December 2026:** the nest that the male had occupied was in scraps, cause not filmed, weather unlikely, the male suspected by the author (Figs 27M, N, S4); its female is shown to have had seven legs since November (Fig. S3); and a second wild brood was filmed with its mother on tree 4 (Fig. 22M, Video S11), which moves that laying to about 11–13 December.
+- **25 December 2026:** the nest that the male had occupied was in scraps, cause not filmed, weather unlikely, the male held responsible by the author, by elimination (Figs 27M, N, S4); its female is shown to have had seven legs since November (Fig. S3); and a second wild brood was filmed with its mother on tree 4 (Fig. 22M, Video S11), which moves that laying to about 11–13 December.
 - **Repeated clutches, stored sperm and what a male can gain** (Discussion): an exploratory daily risk of losing a clutch, remating, what a female could see of the palps, and a paragraph marked as speculation.
 - **22 December 2026:** females on three nests by torchlight, a swollen female at the lost low nest on tree 1, and female C’s sheet found holed and empty.
 - Fifteen references, among them a *ZooKeys* paper of 8 December 2026 that touches *Gelotia*; it names no new species.
@@ -123,7 +123,7 @@ Every change with its evidence and confidence is in `review/v5.9_correction_ledg
 
 - **The middle eyes** as the character that separates *Gelotia* from *Jacksonoides* in photographs (Taxonomy, Fig. S6), with Wanless (1988) newly cited; a male and a female or subadult in central Cairns on 22 December 2026 added, so localities are seven and days with an adult male 17 (Fig. 23 redrawn).
 
-- **A wild courtship and mounting, 26 December 2026** (section 4, section 11, Fig. 28, Video S12, four rows of Table 3, Discussion). A male displayed behind the female of nest Y, ran past her, turned and mounted her for about 47 s; insertion cannot be seen, and he is not shown to be the male of 23 December. Data now run to 26 December: 99 record days, 18 with adult males, 193 clips.
+- **A wild courtship and mounting, 26 December 2026** (section 4, section 11, Fig. 28, Video S12, four rows of Table 3, Discussion). A male displayed behind the female of nest Y, ran past her, turned and mounted her for about 47 s; insertion cannot be seen, and he is the male of 23 December (recognised by the author; black dash inside the right rear eye on both dates, Fig. S7). Data now run to 26 December: 99 record days, 18 with adult males, 193 clips.
 
 **Added for the journal:** a statement on the use of an AI assistant.
 

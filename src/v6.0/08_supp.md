@@ -264,7 +264,7 @@ Every accepted observation from this study, oldest first. “Notes” are my tim
 | 26 Dec 2026, 16:08 | Adult male, probably tree 3 | Palps held forward and apart, not raised (corrected from an earlier reading); no female in frame | Video 20261226_160823 |
 | 26 Dec 2026, 16:28–16:33 | Female of nest Y; adult male | He holds both palps raised, at first about ten body lengths behind her; her legs counted again at 1:30 of the second clip | Videos 20261226_162852, _162947 |
 | 26 Dec 2026, 16:33:35–16:36:32 | The same pair | Palps raised and first legs in a V, five times each; he runs past her, turns and mounts at 2:08; they break apart at 2:55 (Fig. 28; Video S12) | Video 20261226_163333 (177 s, unbroken) |
-| 26 Dec 2026, 16:39:04 | Female, tree 3 | On bark; no male seen near her | Video 20261226_163904 (0:01) |
+| 26 Dec 2026, 16:39:04–16:40:08 | The same pair, apart | He walks head down and to the right, away from her, at 0:10–0:36; she stands on the bark above (earlier read as the female alone) | Video 20261226_163904 (64 s) |
 
 </div>
 
@@ -612,11 +612,16 @@ Figure S5 supports two readings in section 8 and section 9: that the female low 
 <figcaption><b>Figure S5.</b> A, B, the female low on tree 1: A, 22 December 2026, 19:07, on bare bark, her abdomen (lower right of the white tuft) much larger than her carapace; B, 25 December, 17:08, on the new sheet, her abdomen (upper left of the tuft) small and creased. The two are at different scales. C, D, a young one on the silk of nest 1, tree 4, on 25 December, aligned on the silk around it: C, 17:40:54, with one of its mother’s legs across it; D, 17:47:33, lower, turned, its legs spread. Frames from phone video, cropped.</figcaption>
 </figure>
 
-Figure S6 shows the middle eyes that separate the two genera in photographs (Taxonomy).
+Figure S6 shows the middle eyes that separate the two genera in photographs (Taxonomy), and Figure S7 the mark by which the male of tree 3 was followed from 23 to 26 December (section 11).
 
 <figure class="fig" id="figs6">
 <div class="grid g1"><div class="p"><img src="fig/fs6_middle_eyes.jpg" alt="Six close views of spider heads; the small middle eye is circled in five of them, a pinprick in the first and a plain round eye in the other four"></div></div>
 <figcaption><b>Figure S6.</b> The middle (posterior median) eyes of <i>Jacksonoides</i> (A, B) and <i>Gelotia</i> (C–F), circled where they can be seen. A, <i>Jacksonoides</i> sp., 29 September 2024, the middle eye a pinprick; B, male <i>Jacksonoides</i> sp., 24 December 2024, no middle eye discernible, and a pale stripe on the rear of the carapace; C, the small female on tree 2, 17 December 2026; D, adult male, central Cairns, 22 December 2026; E, female or subadult at the same place 25 s later; F, adult male on female A’s tree, 26 April 2026, with his dark palps below. Not to the same scale.</figcaption>
+</figure>
+
+<figure class="fig" id="figs7">
+<div class="grid g1"><div class="p"><img src="fig/fs7_male_mark.jpg" alt="Six close views of a male’s head from above, each with a short black dash circled just inside the right rear eye"></div></div>
+<figcaption><b>Figure S7.</b> The same male <i>Gelotia</i> sp. on 23 and 26 December 2026, tree 3, Site 1. Circled, a short black dash just inside his right rear eye; there is no counterpart on the left. A, 23 December, 10:41, on bark near nest Y; B–D, the same evening at 18:32 and 18:43, on the sheet of nest Y; E, F, 26 December, 16:34, courting the female of that nest. Frames from videos 20261223_104125, 20261223_183232 (10 s), 20261223_184250 (24 and 45 s) and 20261226_163333 (37 and 74 s); cropped and enlarged, not to the same scale; colours differ with the light.</figcaption>
 </figure>
 
 Weather between those dates is from the half-hourly automatic reports of Cairns Airport ([`data/cairns_airport_metar_2026-12-08_to_25.csv`](../../data/cairns_airport_metar_2026-12-08_to_25.csv); Iowa Environmental Mesonet archive), which give no usable rain amounts.
