@@ -83,7 +83,7 @@ My lean is that there was no new clutch, at about 80%. It was 75% while his rema
 | 18:43:10-18:43:48 | Male on nest, female face-on beside it, male on nest, in one unbroken shot | 184250, 0:20-0:58 | High |
 | 18:44:22-18:44:31 | Brendan says she made a play for it and got the ground back | 184422, 0:00-0:09 | Moderate (software transcript) |
 | 18:44:36-18:44:41 | Female steps from the left edge to the middle of the nest | 184422, 0:14-0:19 | High for the movement, moderate-high for female |
-| 18:45:03-18:47:05 | Male walking and pausing on the trunk | 184422, 0:41-2:43 | High for male at 18:46:08-18:46:28 |
+| 18:44:54-18:47:05 | Male walking and pausing on the trunk | 184422, 0:32-2:43 | High for male at 18:46:08-18:46:28 |
 | 18:47:19 | Brendan says the male just left, upwards | 184719, 0:00-0:10 | High |
 | 18:47:30-18:47:58 | One spider settled on the nest | 184719, 0:11-0:39 | Moderate for the female |
 
@@ -154,7 +154,7 @@ Novelty, as judgement:
 | 183833 | None | 5 per second, except 1 per second at 0:16-0:21; 7.5 per second at 0:07-0:16 and 0:25-0:31 (rechecked 25 December, evening) |
 | 184016 | None | Original from Drive, 26 December: 5 per second to 0:20, then 3.3 |
 | 184250 | None | Original from Drive, 26 December: 5 per second, except the blurred pans at 0:19-0:20 and 0:38-0:42 (1 per second) |
-| 184422 | 0:14-0:19, cropped to the nest | 5 per second at 0:13-0:25; 1.25 at 1:38-2:06; 0.9 elsewhere |
+| 184422 | 0:14-0:19, cropped to the nest | 26 December: 5 per second at 0:00-0:40 and 1:45-2:43; 2.5 elsewhere |
 | 184719 | None | 3.3 per second at 0:11-0:38, cropped to the nest; 1 per second elsewhere (rechecked 25 December, evening) |
 
 At 2 to 3 frames per second a movement shorter than about half a second could be missed, and at 1 per second or slower anything shorter than a second or two. Every-frame viewing was of reduced crops, so very small leg or palp movements could still be missed. Morning clips were covered at 1 to 2 frames per second or slower, and the two edited midday exports at 2 per second. The morning photographs (104030, 104039, 104339, 104341, 104343, 104344) were opened: a male on the trunk edge in four, and nothing useful for the nest.

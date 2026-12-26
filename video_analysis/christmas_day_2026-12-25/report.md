@@ -17,7 +17,7 @@ Thirteen phone clips from 25 December (about 22 min) and one macro export from 2
 
 ## 3. Tree 4 nest 1: a second wild brood under a living mother (fig/tree4_nest1_and_young.jpg)
 
-- **Film.** The sheet, intact on 20 and 22 December, is torn open. The female is alive at its upper edge. Below it lie 11 young, dark with pale banded legs, and one pale amber body. (First count: 8 or 9.) Two of the 11 sit apart from the group.
+- **Film.** The sheet, intact on 20 and 22 December, is torn open. The female is alive at its upper edge. There are at least 12 dark young with pale banded legs, and one pale amber body: nine in a group below the sheet, one alone on bark, and two on the silk itself beside the mother. (Earlier counts: 8 or 9, then 11.)
 - **Brendan.** "Is that dead babies?"
 - **Inference.** They are spiderlings, not cast skins: plump bodies, legs extended. Probably alive (about 80%, down from 85% after the closer pass); the doubt is that none moved. Probably *Gelotia* (about 90%); *Jacksonoides* lives on these trees, and there is no confirmed photograph of its spiderling to compare. The amber body is unresolved.
 - **Date conflict.** Draft v6.0 has this clutch laid about 15-16 December (observer's belief). That makes the young 9-10 days old, but female M's young hatched on day 9 and looked like this by days 13-14. It was probably laid by about 12 December (about 85%); the doubt is outdoor temperature.
@@ -70,7 +70,12 @@ Frames were aligned on the bark so that hand shake neither hides nor fakes movem
 
 - **23 December, 184016 and 184250.** Rechecked on 26 December from the originals on Drive. 184016 at 5 frames per second to 0:20 and 3.3 after that; 184250 at 5, except two blurred pans. In 184016 the male stays on the sheet for the whole clip. In 184250 he and the female hold their places. The very small jumping spider turns on the spot on the moss, mostly at 0:09-0:13, and does not leave. Its identification is unchanged (*Gelotia* about 70%). No contact and no egg seen.
 
-Not done: closer passes of 174032, 174649 and 174903 from 25 December, and of 184422 from 23 December. On 26 December at 08:30 they were not found on Drive and the laptop was offline. All four have been watched start to end at about 1 frame per second or more. `20261225_200746.mp4` (created on Drive at 20:11 on 25 December) has not been opened: it sits in a folder that is not link-shared, so the download asks for a sign-in. Its subject is unknown.
+- **Last four clips, 26 December.** Viewed from 5 frames-per-second copies: 184422 at 5 frames per second for 0:00-0:40 and 1:45-2:43, and 2.5 for the rest; 174032 and 174649 at 5 with the female or sheet in view and 2.5 over the young below; 174903 at 5 for the tree 2 passage (1:47-2:08), 2.5 for 0:48-1:26 and 2:18-2:59, and one frame per 2.2 s for the walking shots.
+- **A young one on the silk changed position (`fig/tree4_young_on_silk_moved.jpg`).** With the silk around it aligned (48 matched points), it had shifted by about a third of its body length, turned by roughly 20 degrees and spread its legs between 17:40:54 and 17:47:33. In the first frame one of the mother's legs lies across it. She moved between the clips and could have pushed it, so this is not proof of life. Alive: about 90%, up from 80%. The second one, higher on the sheet, stayed in place. The statement above that no young moved applies only to the group and the lone one.
+- **184422.** She steps onto the sheet from the left edge at 0:14-0:19, as logged. The male is already in view on the trunk at 0:32 (18:44:54), not 0:41, and moves off in stops and starts. No contact is filmed.
+- **174903.** Tree 3 nest wrecked with no spider at 1:10-1:19. Nothing new.
+
+`20261225_200746.mp4` (created on Drive at 20:11 on 25 December) has not been opened: it sits in a folder that is not link-shared, so the download asks for a sign-in. Its subject is unknown.
 
 ## When the two sheets were lost
 
