@@ -121,6 +121,8 @@ Every change with its evidence and confidence is in `review/v5.9_correction_ledg
 - **Site fidelity.** Females were recognised by their place, so the records cannot alone prove that they return to it. The abstract and Limitations say so.
 - **Loss rates:** no rate should be read from the counts.
 
+- **The middle eyes** as the character that separates *Gelotia* from *Jacksonoides* in photographs (Taxonomy, Fig. S6), with Wanless (1988) newly cited; a male and a female or subadult in central Cairns on 22 December 2026 added, so localities are seven and days with an adult male 17 (Fig. 23 redrawn).
+
 **Added for the journal:** a statement on the use of an AI assistant.
 
 **Figures:** charts 13, 20, 23, 24, 25 and 26 redrawn; Fig. 21H moved to 22G; new panels in Figs 8, 9, 14 and 22.

@@ -118,6 +118,8 @@ Töpfer-Hofmann, G., Cordes, D. & von Helversen, O. (2000). Cryptic species and 
 
 Wanless, F. R. (1984). A review of the spider subfamily Spartaeinae nom. n. (Araneae: Salticidae) with descriptions of six new genera. *Bulletin of the British Museum (Natural History), Zoology* 46(2): 135–205. doi:10.5962/bhl.part.15964
 
+Wanless, F. R. (1988). A revision of the spider group Astieae (Araneae: Salticidae) in the Australian region. *New Zealand Journal of Zoology* 15(1): 81–172.
+
 Wee, R. H. X., Norma-Rashid, Y., Li, D. & Painting, C. J. (2017). Courtship and male–male interaction behaviour of *Orsima ichneumon* (Simon, 1901), an ant-mimicking jumper spider (Arachnida: Salticidae). *Raffles Bulletin of Zoology* 65: 426–439. doi:10.5281/zenodo.5357528
 
 Whyte, R. & Anderson, G. (2017). *A Field Guide to Spiders of Australia*. CSIRO Publishing, Clayton South <sup class="aq" id="q237"><a href="#qq237">Q237</a></sup>.
