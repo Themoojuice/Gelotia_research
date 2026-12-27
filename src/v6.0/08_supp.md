@@ -265,12 +265,18 @@ Every accepted observation from this study, oldest first. “Notes” are my tim
 | 26 Dec 2026, 15:59–16:01 | Adult male | On the bark about two body lengths from her place at 15:47; she is not in view | Videos 20261226_155924, _160003 |
 | 26 Dec 2026, 16:02–16:04 | Tree 4, nest 1: female and young | Mother over the torn silk; at least 8 dark young, at least 4 on bare bark; one pale body with two pink eye spots, a cast skin or a failed young one | Videos 20261226_160226 (0:03, 0:07, 0:20), _160327 |
 | 26 Dec 2026, 16:06 | Tree 4, probably nest 2; a female | On or beside her sheet (nest matched on bark, moderate) | Video 20261226_160623 |
+| 26 Dec 2026, 16:07:32–16:07:37 | Adult male, probably tree 3 | Turning on the edge of a piece of bark, palps held forward; at about 4.6 s he springs out of the picture within two frames at 30 frames a second (Fig. S9). No female in frame | Video 20261226_160732 (0:00–0:05) |
 | 26 Dec 2026, 16:08 | Adult male, probably tree 3 | Palps held forward and apart, not raised (corrected from an earlier reading); no female in frame | Video 20261226_160823 |
 | 26 Dec 2026, 16:10 | Female of nest Y | Palps moving again; two sharp turns; no male in frame | Video 20261226_161004 |
 | 26 Dec 2026, 16:21–16:28 | The same pair | He climbs toward her: far below at 16:21, about 19 of her body lengths at 16:24:51, 12 at 16:28:36. She is head up with her back to him, moving her palps and one front leg at 16:22 | Videos 20261226_162117 (male 0:00–0:32 and 0:51–1:06, female 0:37–0:47), _162441 (male, 0:10), _162624 (male 0:00–1:15 and 1:51–2:15, female 0:09 and 1:19) |
 | 26 Dec 2026, 16:28–16:33 | Female of nest Y; adult male | He holds both palps raised, at first about ten body lengths behind her; her legs counted again at 1:30 of the second clip | Videos 20261226_162852, _162947 |
 | 26 Dec 2026, 16:33:35–16:36:32 | The same pair | Palps raised and first legs in a V, five times each; he runs past her, turns and mounts at 2:08; they break apart at 2:55 (Fig. 28; Video S12) | Video 20261226_163333 (177 s, unbroken) |
 | 26 Dec 2026, 16:39:04–16:40:08 | The same pair, apart | He walks head down and to the right, away from her, at 0:10–0:36; she stands on the bark above (earlier read as the female alone) | Video 20261226_163904 (64 s) |
+| 27 Dec 2026, 13:22 | Tree 1, low nest; a female | On the sheet; no eggs visible | Video 20261227_132212 (about 0:21) |
+| 27 Dec 2026, 13:23 | Tree 4, nest 1; female | On the silk; young cannot be counted at this distance | Video 20261227_132212 (about 1:30–1:42) |
+| 27 Dec 2026, 13:24 | Tree 4, nest 2; female | On the intact sheet | Video 20261227_132212 (about 2:06) |
+| 27 Dec 2026, 13:25 | Nest Y | Bare but for the planthopper’s wax and a few scraps of silk; no spider, eggs or sac | Video 20261227_132449 |
+| 27 Dec 2026, 13:30–13:35 | Tree 2; a female, not assigned | Walking on warty bark, plain pinkish carapace, slender abdomen, no swollen palps. All eight legs present, so not the female of nest Y. Large middle eyes, so *Gelotia* (high). Perhaps the very young female of 17 December on this tree (little better than even) | Videos 20261227_133058, _133148, _133348, _133440 |
 
 </div>
 
@@ -618,7 +624,7 @@ Figure S5 supports two readings in section 8 and section 9: that the female low 
 <figcaption><b>Figure S5.</b> A, B, the female low on tree 1: A, 22 December 2026, 19:07, on bare bark, her abdomen (lower right of the white tuft) much larger than her carapace; B, 25 December, 17:08, on the new sheet, her abdomen (upper left of the tuft) small and creased. The two are at different scales. C, D, a young one on the silk of nest 1, tree 4, on 25 December, aligned on the silk around it: C, 17:40:54, with one of its mother’s legs across it; D, 17:47:33, lower, turned, its legs spread. Frames from phone video, cropped.</figcaption>
 </figure>
 
-Figure S6 shows the middle eyes that separate the two genera in photographs (Taxonomy), Figure S7 the mark by which the male of tree 3 was followed from 23 to 26 December, and Figure S8 the pair before he courted her (section 11).
+Figure S6 shows the middle eyes that separate the two genera in photographs (Taxonomy), Figure S7 the mark by which the male of tree 3 was followed from 23 to 26 December, Figure S8 the pair before he courted her, and Figure S9 a male’s sudden departure half an hour before the courtship (section 11).
 
 <figure class="fig" id="figs6">
 <div class="grid g1"><div class="p"><img src="fig/fs6_middle_eyes.jpg" alt="Six close views of spider heads; the small middle eye is circled in five of them, a pinprick in the first and a plain round eye in the other four"></div></div>
@@ -633,6 +639,11 @@ Figure S6 shows the middle eyes that separate the two genera in photographs (Tax
 <figure class="fig" id="figs8">
 <div class="grid g1"><div class="p"><img src="fig/fs8_facing_and_waving.jpg" alt="Top, bark with two spiders boxed, facing each other; next, an enlargement of each; next, four frames in which the lower spider moves up toward the other, which then leaves; bottom, four close views of the female’s head with her pale palps spread, closed, spread and closed"></div></div>
 <figcaption><b>Figure S8.</b> The female of nest Y and the male of tree 3 before the courtship, 26 December 2026. A, 15:47:44, both in one frame, B and C boxed; B, the male, his dark palps toward her; C, the female, her face and pale palps toward him. D–G, 15:47:59, the upper left of the same view, her rush at him: D, 20.50 s into the clip, she has not moved; E, 20.57 s, on her way, blurred; F, 20.67 s, stopped short, he still there; G, 20.73 s, he has gone. H–K, 15:56, the female with no male in frame, her palps spread, closed, spread and closed, at about 0.5, 1, 2 and 2.5 s into the clip. Frames from videos 20261226_154739 (A–G) and 20261226_155611 (H–K); B–K cropped and enlarged, not to the same scale.</figcaption>
+</figure>
+
+<figure class="fig" id="figs9">
+<div class="grid g1"><div class="p"><img src="fig/fs9_male_leaves.jpg" alt="Four frames: a male with dark palps on the edge of a piece of bark; the same, slightly blurred; a smear where he was; bare bark"></div></div>
+<figcaption><b>Figure S9.</b> A male springs away, probably on tree 3, 26 December 2026, 16:07:36. A–D, four consecutive frames at 30 frames a second: A, B, in place; C, a smear toward the upper right; D, gone. No speed is given, because nothing in the picture gives a scale in the direction he went. Video 20261226_160732, about 4.6 s from its start; whole frames, reduced from 4K.</figcaption>
 </figure>
 
 Weather between those dates is from the half-hourly automatic reports of Cairns Airport ([`data/cairns_airport_metar_2026-12-08_to_25.csv`](../../data/cairns_airport_metar_2026-12-08_to_25.csv); Iowa Environmental Mesonet archive), which give no usable rain amounts.
