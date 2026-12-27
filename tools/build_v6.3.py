@@ -155,7 +155,7 @@ def blocks():
     b["FIG_TAPE"] = fig("Three nests and a tape measure, on the evening of 23 December. The large white oval on tree 4 is not hers; I do not know who made it. The numbers are centimetres above the ground.",
                         [("tape_t3", "Tree 3, the orange girl’s nest: 133 cm"), ("tape_t4a", "Tree 4, first nest: 150 cm"), ("tape_t4b", "Tree 4, second nest: 134 cm")], 3, ratio="4/3")
     b["SEASON"] = season()
-    b["FIG_XMAS"] = fig("Christmas 2024 on tree 1. Spiderlings on the bark, Sally on the empty sac, and the last cluster two days later.",
+    b["FIG_XMAS"] = fig("Christmas 2024 on tree 1. Spiderlings on the bark, Sally on the sac, and the last cluster two days later.",
                         [("xmas_0", "25 December, 3:11 pm"), ("xmas_1", "3:44 pm"), ("xmas_2", "4:10 pm"), ("xmas_3", "27 December, 9:36 am")], 4, ratio="16/11")
     b["FIG_SALLY"] = fig("One spot of bark, one week, December 2025. Heavy with eggs; laid, and thinner; robbed; heavy again.",
                          [("sally_0", "1 December"), ("sally_1", "2 December"), ("sally_2", "6 December"), ("sally_3", "8 December, by torchlight")], 4, ratio="16/11")
@@ -217,7 +217,7 @@ WRONG = [
         ("“She was alone in the last clip.”", "The male was in it, walking away down the trunk. The AI’s first log of Boxing Day missed him in several clips."),
         ("“Nothing came of that meeting.”", "Its first reading of the 3:47 pm clip. It went through the film too coarsely to catch a charge that lasts a sixth of a second."),
         ("“Her waving is not on film.”", "It is, four times."),
-        ("“No behaviour in this clip.”", "The male’s leap at 4:07 pm is in it. Three frames, and the first pass stepped over them."),
+        ("“No behaviour in this clip.”", "The male’s leap at 4:07 pm is in it. It is over in a few frames, and the first pass stepped over them."),
     ]),
     ("What went into earlier drafts", [
         ("The moth.", "The prey in the jaws of a tree 4 female hung in the same spot from 8 to 19 December. It was a bit of debris."),
@@ -240,7 +240,7 @@ NEXT = """
 
 **The orange girl** I did not find. Her old hollow on tree 3 was bare: the planthopper’s wax above it, a few threads, no spider, no eggs, no sac. She is not in anything I filmed that day, and neither is the male. That does not mean she had left. She is bark-coloured, the trunk is large, and these spiders have fooled me on the trunk before.
 
-At 11:12 on the night of the 26th I had written down a bet: she lays where they mated, and has done it by morning. I did not find her, so the bet stays open. If she does lay, count from 4:35 pm on 26 December.
+At 11:12 on the night of the 26th I had written down a bet: she lays where they mated, and has done it by morning. I have conceded it. No egg sac turned up. But nor did she, so what I lost was the bet and not the argument: she may have laid somewhere I did not look. If she turns up with eggs, count from 4:35 pm on 26 December.
 
 **On tree 2, a metre away,** a small, plain, pinkish female was walking about in the open with no nest in sight. I thought I had found her. The film says no: this one has eight legs. The orange girl has seven, and a leg does not grow back overnight. So this is somebody else, and perhaps the very start of the story: small abdomen, no silk, no address yet. She may be the very young female I saw on the same tree on 17 December.
 
@@ -274,7 +274,7 @@ The male with the dash|Wild male, tree 3, 23 and 26 December 2026|No letter"""
 A2 = """Female|Laid|What happened|Evidence
 Sally|About 15–17 Nov 2024|Emerged 25 Dec 2024, about 40 young|Laying from memory; emergence photographed
 Sally|1–6 Jan 2025|Unknown; she had left by 17 Jan|Photographs, notes
-Second female, 55 m away|9–25 Jan 2025|Unknown|Photographs
+Second female, about 55 m away by the phone’s GPS (I remember the spot as tree 2)|9–25 Jan 2025|Unknown|Photographs
 Sally|1–2 Dec 2025|Lost 3–6 Dec|Photographs, notes
 Sally|About 9–10 Dec 2025|Lost|Notes and memory only
 Sally|By 25 Dec 2025|Lost|Notes; female and sheet photographed
@@ -296,7 +296,7 @@ Sally2 (indoors)|26 Nov 2026, at night|Unknown; sheet ragged on day 26|Photograp
 A3 = """Prey|Eaten by|When|Evidence
 *Jacksonoides queenslandicus*|Wild female, tree 2 or 3|29 Nov 2026|Photographs, film
 *J. queenslandicus*, subadult male|Wild female, tree 2 or 3|2 Dec 2026|Film
-Large leafhopper|Wild female, 55 m from Site 1|7 Jan 2025|Photographs
+Large leafhopper|Wild female, about 55 m from Site 1 by GPS (see A2)|7 Jan 2025|Photographs
 Large fly with banded wings|Wild female, tree 1|25 Jan 2026|Photographs
 Small dark prey, not identified|Sally|20 Dec 2025|Film
 Large leafhopper or cicada|Sally|About 30 Nov 2025|Memory

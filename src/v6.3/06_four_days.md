@@ -36,7 +36,7 @@ The nest was whole at 7:08 pm on the 23rd, with a spider on it. At 5:11 pm on th
 
 ::: {.think}
 ### What I think
-He came back and tore it out. I hold that at about 98%, by elimination. He had already taken the nest once and been put off it. He was still on the tree on the 26th. The planthopper’s wax, about 3 cm above, was not touched. There was no weather to blame: the airport had light rain and no wind above 19 km/h.
+He came back and tore it out. I hold that at about 98%, by elimination. He had already taken the nest once and been put off it. He was still on the tree on the 26th. The planthopper’s wax, just over a centimetre above, was not touched. There was no weather to blame: the airport had light rain and no wind above 19 km/h.
 
 **The case against me.** Nobody saw it. Something else on these trees can strip a nest: the low female’s sheet on tree 1 went to scraps between 15 and 17 December, and nobody saw what did that either. A gecko was my guess. The wax counts against weather, but it does not tell him from a gecko, ants, another spider or the female herself. And a nest on tree 4 was torn in the same 46 hours, where he had no known business, although its young had hatched and may have opened it on the way out. It was the loss of a nest, not a proven loss of eggs, and it is not evidence that males kill young.
 :::
@@ -61,7 +61,7 @@ I remember her as never once turning to face him. The film says she did, here, a
 
 By 3:53 she was on bare bark with no male in frame, lifting her pale palps now and then. At 3:56 she was spreading and closing them, over and over, and sweeping her front legs. At 3:59 he was back, standing about two body lengths from where she had been at 3:47. She had gone.
 
-Then, at 4:07:36, a reminder of what kind of spider this is. A male on the trunk, palps tucked, is looking off to one side. In one frame he is sharp. In the next he is a smear. In the third there is only bark. He was gone inside about a fifteenth of a second. Where he landed, and what he was jumping at or away from, is out of the picture. It is almost certainly the same male, but I cannot make out the dash in this shot.
+Then, at 4:07:36, a reminder of what kind of spider this is. A male on the trunk, palps tucked, is looking off to one side. For two frames he is sharp. In the next he is a smear. In the one after that there is only bark. He was gone inside about a fifteenth of a second. Where he landed, and what he was jumping at or away from, is out of the picture. It is almost certainly the same male, but I cannot make out the dash in this shot.
 
 {{FIG_LEAP}}
 

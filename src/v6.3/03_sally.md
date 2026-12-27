@@ -2,7 +2,7 @@
 
 On 22 December 2024 a female was moving about on the fluffy silk of a nest on tree 1. By my recollection I had first seen her there, guarding a fresh sac, on 18 November. I called her Sally.
 
-On Christmas Day her brood came out. The first photographs, at 3:11 pm, show spiderlings already on the bark in groups of three to six. Each had a dark back with a white stripe down it and pale, banded legs. Sally was on the nest at 3:28, standing on the empty sac at 3:44, and still close by at 4:53. The spiderlings left in file along threads of silk, walking the adults’ stop–start walk before they had eaten a thing. Two days later a cluster was still at the nest. I counted about 40.
+On Christmas Day her brood came out. The first photographs, at 3:11 pm, show spiderlings already on the bark in groups of three to six. Each had a dark back with a white stripe down it and pale, banded legs. Sally was on the nest at 3:28, standing on the sac at 3:44, and still close by at 4:53. The spiderlings left in file along threads of silk, walking the adults’ stop–start walk before they had eaten a thing. Two days later a cluster was still at the nest. I counted about 40.
 
 I rang Monika at home and asked her to look at the other one.
 
@@ -33,7 +33,7 @@ Six or seven days is too short to build a clutch of eggs from nothing. The simpl
 
 The nest site is usually a shallow hollow in the bark. On it she spins a sheet of crimped, fluffy white silk, and under the sheet lie the eggs, in a flat sac like a coin. In the one nest I could see into well, more than 30 lay in a single layer. She sits on top.
 
-The wait can be long. The low female on tree 1 stayed at her hollow, gravid and without eggs, for at least two weeks. My impression, never measured, is that a waiting female does not go more than about 30 cm from her site by day or night. Then it is quick. At the second nest on tree 4 a female stood swollen over nearly bare bark at 7:19 pm on 14 December. By 7:02 pm the next day she was slim, on a finished white sheet.
+The wait can be long. The low female on tree 1 stayed at her hollow, gravid and without eggs, for at least two weeks. My impression, never measured, is that a waiting female does not go more than about 30 cm from her site by day or night. Then it is quick. At the second nest on tree 4 a female stood swollen over nearly bare bark at 7:18 pm on 14 December. By 7:02 pm the next day she was slim, on a finished white sheet.
 
 {{FIG_NESTS}}
 

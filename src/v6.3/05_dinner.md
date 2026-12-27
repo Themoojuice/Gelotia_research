@@ -1,6 +1,6 @@
 ## Dinner, and the other neighbours {#dinner}
 
-The jumping spider you actually see on these trunks is *Jacksonoides queenslandicus*. In Jackson’s laboratory his Sri Lankan *Gelotia* rarely caught it, because it saw them coming (Jackson 1990b). On my trees it is on the menu. On 29 November 2026 a female was carrying one in her jaws. Three days later I filmed a female eating a young male, his long orange-and-black front legs still attached.
+The jumping spider you actually see on these trunks is *Jacksonoides queenslandicus*. In Jackson’s laboratory his Sri Lankan *Gelotia* rarely caught it, because it saw them coming (Jackson 1990). On my trees it is on the menu. On 29 November 2026 a female was carrying one in her jaws. Three days later I filmed a female eating a young male, his long orange-and-black front legs still attached.
 
 {{FIG_PREY}}
 
@@ -12,7 +12,7 @@ The relationship runs both ways. On 24 November, by my observation, a male *Jack
 
 ## The males {#males}
 
-Females can be found again because they sit still. Males are met by accident. Adult males turn up on 18 of the 99 days with a wild record, in eight months of the year. The three I kept in 2026 were all dead by 8 December.
+Females can be found again because they sit still. Males are met by accident. Adult males turn up on 18 of the 100 days with a wild record, in eight months of the year. The three I kept in 2026 were all dead by 8 December.
 
 **Harry** courted Sally2 in October. He raised both palps above the front of his head and held them there, at one point for about 11 seconds without a break. With palps up and a leg lifted, a flat brown spider becomes for a moment a tall, angular one. On 25 October he mounted her while she was eating a large fly, and by my account she did not stop eating. At 8:31 the next morning she lunged at him and he got away. Later that day she caught him and ate him.
 

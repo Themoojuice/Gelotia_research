@@ -8,7 +8,7 @@ The story ends there. The rest is for anyone who wants to check it.
 
 **What counts as evidence.** Every statement rests on a photograph, a video, a note made at the time or within days, or my recollection, and the text says so where it is only one of the last two. Times are those embedded in the files. Much of the 2024–25 written record was compiled in one sitting, and the 2025–26 notes were often written some days after the photographs they describe.
 
-**Film.** I shot 193 clips of the species. All were logged at two frames a second or better up to 20 December 2026. Later clips, including six more from the last visit on 27 December that are not in that count, were sampled at about one frame a second, and the passages used here at a much finer rate. Twenty-five of the 26 Boxing Day courtship clips were then gone over a second time, mostly at four to six frames a second, and that is how the charge at 3:47:59 came to light. It lasts a sixth of a second. More may be hiding.
+**Film.** I shot 193 clips of the species. All were logged at two frames a second or better up to 20 December 2026. Later clips, including six more from the last visit on 27 December that are not in that count, were sampled at about one frame a second, some stretches more thinly, down to one frame in four seconds, and the passages used here at a much finer rate. Twenty-five of the 26 Boxing Day courtship clips were then gone over a second time, mostly at four to six frames a second, and that is how the charge at 3:47:59 came to light. It lasts a sixth of a second. More may be hiding.
 
 **Matching bark.** The 432 camera photographs and stacks taken at Site 1 between 25 November and 19 December 2026 were compared by computer with 27 reference pictures, on the pattern of cracks and lichen (SIFT features with a homography fitted by RANSAC). A match proves that two pictures show the same bark. It cannot prove that they show the same spider.
 
@@ -32,7 +32,7 @@ I do not know, and nothing above depends on it. It is a *Gelotia* by its overall
 
 ## Other spiders, briefly {#others}
 
-**Raised palps.** Two wolf spiders of the genus *Pardosa* court with both palps standing erect above the head (Töpfer-Hofmann et al. 2000), and males of two other jumping spiders raise their palps for a second or so when they fight (Lim & Li 2004; Wee et al. 2017). In the spider-eating subfamily I have found no description, photograph or film of palps held up above the eyes. Harry’s were steady and the wild male’s rocked, so height is what the two share.
+**Raised palps.** Two wolf spiders of the genus *Pardosa* court with both palps standing erect above the head (Töpfer-Hofmann et al. 2000), and males of two other jumping spiders raise their palps for a second or so when they fight (Lim & Li 2004; Wee et al. 2017). In the spider-eating subfamily the nearest thing is a “raised” posture in *Portia*: the first long segment of each palp points nearly straight up and the rest hangs folded against it, beside the jaws (Jackson & Hallas 1986a). Males of *Cyrba* facing other males hold theirs in a similar way (Jackson & Hallas 1986b: 511). I have found no description, photograph or film in the subfamily of palps held up above the eyes. Harry’s were steady and the wild male’s rocked, so height is what the two share.
 
 **Courtship.** These are not firsts for the subfamily. In *Brettus cingulatus* a female watched the male display for about ten minutes, and the two then mated for about 80 (Pai & Hill 2020).
 
@@ -46,7 +46,7 @@ I do not know, and nothing above depends on it. It is a *Gelotia* by its overall
 
 ## What would make you doubt this {#limits}
 
-- **I did not mark anyone.** Except for the orange girl’s leg and the male’s dash, one spider becomes another only by being in the same place. Sally over two years is a place with a spider in it.
+- **I did not mark anyone.** Except for the orange girl’s leg and the male’s dash, one spider becomes another only by being in the same place. Even she is a judgement: a second female missing the same leg is unlikely, but I cannot rule it out. Sally over two years is a place with a spider in it.
 - **The numbers are small.** Nine clutches with a known end came from five females. A dramatic end is more likely to be noticed than a quiet one.
 - **The mating is one pair, filmed once.** Neither palp was seen to be inserted, and she had already raised a brood, so she had mated before.
 - **The male’s dash is probably his alone, not certainly.** None of the few other males I have seen from above shows it. Nobody has checked how common such marks are.
