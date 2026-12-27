@@ -89,6 +89,10 @@ Every change with its evidence and confidence is in `review/v6.0_correction_ledg
 
 </div>
 
+## Captive males of October, 27 December {.unnumbered .unlisted}
+
+The male of 26 October (IMG_0906, IMG_0909, IMG_0914, clip 881) is probably not male H; clips 875, 879 and 927 are probably him. The entries below were written before this was known and still say male H.
+
 ## Changes in v5.9 {#changes59}
 
 <div class="plan">
