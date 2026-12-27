@@ -1,6 +1,6 @@
 ## The short version {#short}
 
-*Gelotia* are jumping spiders that eat other spiders. Twelve species are named. Almost everything known about how any of them lives came from two females from Sri Lanka, watched in the forest and then in a laboratory, and a handful of laboratory tests. From July 2024 to December 2026 I followed one Australian species near Cairns, most of it on four neighbouring trees, with a phone, a macro lens, a notebook and about 1,700 photographs and 193 video clips.
+*Gelotia* are jumping spiders that eat other spiders. Twelve species are named. Almost everything known about how any of them lives came from two females from Sri Lanka, watched in the forest and then in a laboratory, and a handful of laboratory tests. From July 2024 to December 2026 I followed one Australian species near Cairns, most of it on four neighbouring trees, with a phone, a macro lens, a notebook and about 1,700 photographs and 199 video clips.
 
 What came out of it, in order of how much I would bet on it:
 
@@ -8,7 +8,7 @@ What came out of it, in order of how much I would bet on it:
 - **Most clutches fail.** Of nine wild clutches whose end is known, one produced spiderlings and eight were lost. One of the eight is open to doubt.
 - **She starts again fast.** One female was heavily gravid six to seven days after laying a clutch that was then taken. Another laid in the same hollow 26–29 days after her eggs were bitten open.
 - **The young take three to five weeks.** Indoors, at about 28 °C, eggs hatched in the nest on day 9 and the first spiderling walked free on day 21. Another clutch took 36 days.
-- **A courting male raises his palps above his head,** a posture I have not found described in any related spider. *Portia* comes closest: it lifts its palps too, but folds them back down beside its jaws. I filmed a wild male do it behind a female for minutes, then mount her for about 47 seconds. Forty-eight minutes before that, face to face, she had charged him and he had fled. Three days earlier the same male had stood on her nest, in her place, for 21 minutes.
+- **A courting male raises his palps above his head,** a posture I have not found described in any related spider. *Portia* and *Cyrba* males have a “raised” posture too, but in *Portia* the palp is folded back down beside the jaws, and *Cyrba*’s is described as similar. I filmed a wild male do it behind a female for minutes, then mount her for about 47 seconds. Forty-eight minutes before that, face to face, she had charged him and he had fled. Three days earlier the same male had stood on her nest, in her place, for 21 minutes.
 
 As far as I can find, nobody has described courtship, mating, guarding through to emergence, or development in this genus before. The species has no confirmed name yet.
 

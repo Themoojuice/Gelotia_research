@@ -9,7 +9,7 @@ Three times this pair was filmed at close quarters. On the 23rd she kept her fac
 I first read a turned back as lack of interest. I now suspect it was the opposite: facing him holds him off, and turning away lets him come. If the female you are courting eats jumping spiders, there is a lot to be said for the end without the jaws. One female turning her back is a clue, not a law. Film a few *Gelotia* accepting a male face to face, and the idea is dead.
 :::
 
-*Portia* got there first. In *P. labiata* and *P. schultzi* females often faced away for some or all of a male’s approach, including females that went on to mate, although those females usually displayed with their front legs as he came. They charge, too: a sudden run that stops short of the other spider. Females of *P. fimbriata* were the more likely to walk out on a male or to go at him, with charges, strikes and leaps among the options, and then grew more or less inactive as he made his last approach (Jackson & Hallas 1986a: 455–456, 460–461). A charge, then stillness. That is close to what happened on tree 3.
+*Portia* got there first. In *P. labiata* and *P. schultzi* females often faced away for some or all of a male’s approach, including females that went on to mate, although those females usually displayed with their front legs as he came. They charge, too: a sudden run that stops short of the other spider. It is one of a set of violent displays, with striking, ramming and leaping, and females of those two species that used them, or hunched their legs at the male, rarely mated afterwards. The paper gives no figure for charging alone. Females of *P. fimbriata* were more likely to walk out on a male or to go at him in these ways, and then grew more or less inactive as he made his last approach (Jackson & Hallas 1986a: 455–456, 460–461). A charge, then stillness. That is close to what happened on tree 3.
 
 ### Who was the dance for? {#dance}
 
@@ -19,7 +19,7 @@ Or not obviously. Her back was to him. Her eyes may not have been. Jumping spide
 
 ### Why stand on her nest? {#why-nest}
 
-In *Stegodyphus lineatus* a late male sometimes removes a female’s egg sac, and she lays again, with his sperm (Schneider & Lubin 1997). If the male with the dash also wrecked the nest, as I believe, tree 3 begins to look like that. But no eggs were seen in it, and her young had probably moulted by then.
+In *Stegodyphus lineatus* a late male may try to remove a female’s egg sac, so that she lays again and uses his sperm for some of the eggs (Schneider & Lubin 1997). If the male with the dash also wrecked the nest, as I believe, tree 3 begins to look like that. But no eggs were seen in it, and her young had probably moulted by then.
 
 The simpler reading is that he was there for her. He mounted her three days later. One event with both changes of tenant off camera cannot settle it.
 
