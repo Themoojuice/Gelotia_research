@@ -11,6 +11,8 @@ I first read a turned back as lack of interest. I now suspect it was the opposit
 
 *Portia* got there first. In *P. labiata* and *P. schultzi* females often faced away for some or all of a male’s approach, including females that went on to mate, although those females usually displayed with their front legs as he came. They charge, too: a sudden run that stops short of the other spider. It is one of a set of violent displays, with striking, ramming and leaping, and females of those two species that used them, or hunched their legs at the male, rarely mated afterwards. The paper gives no figure for charging alone. Females of *P. fimbriata* were more likely to walk out on a male or to go at him in these ways, and then grew more or less inactive as he made his last approach (Jackson & Hallas 1986a: 455–456, 460–461). A charge, then stillness. That is close to what happened on tree 3.
 
+It is close to what I remember of the box as well. Sally2 backed away from Harry the first time. The second time she stayed where she was, and he took that as his answer. She had a fly in her jaws and the orange girl, as far as the film shows, did not, so the two females may have kept still for different reasons. One pair on film and one from memory make a pattern worth looking for, and no more.
+
 ### Who was the dance for? {#dance}
 
 I used to think the raised palps were a long-range signal, made for a female who will not leave her nest. The film supports half of that. His palps were already up at ten body lengths, but he went on raising them until he was standing over her, and she was not looking.
@@ -27,7 +29,7 @@ How did he find her at all? Male *G. lanka* follow scent (Nelson et al. 2012), a
 
 ### Why did Sally2 eat Harry? {#eat-harry}
 
-My own reading is that she was clearing the place where she meant to lay. Hunger explains it just as well, since a male is a large meal that cannot leave a box. And three days later she shared the same box with Steve and left him alone.
+My own reading is that she was clearing the place where she meant to lay. Hunger is the obvious rival, since a male is a large meal that cannot leave a box, but as I remember her she was still swollen from the fly. Against my own idea, she shared the same box with Steve from 29 October and left him alone.
 
 ### The address {#bark}
 

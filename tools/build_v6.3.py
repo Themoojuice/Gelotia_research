@@ -173,8 +173,10 @@ def blocks():
     b["FIG_PREY"] = fig("Dinner. In the middle, the face of a young male *Jacksonoides* while he is being eaten; the female is just out of frame above. Right, a second before a strike and five seconds after it.",
                         [("prey_hopper", "Leafhopper, January 2025"), ("prey_face", "*Jacksonoides*, 2 December 2026".replace("*", "")), ("prey_strike", "Captive, 14 December 2026")], 3, ratio="4/3") + \
         fig("A wild female with a *Jacksonoides*, 29 November 2026. She holds it with the front of its body in her jaws.", [("prey.mp4", "")], 1, cls="")
+    b["FIG_OCT"] = fig("A female at Site 1, 11 October 2026, over something reddish. It may be a large leafhopper. I cannot tell from the pictures, so it is not in Table A3.",
+                       [("oct_female", "")], 1, ratio="3/2")
     b["FIG_MALES"] = fig("Pieces of a routine. Harry with both palps up; Harry on Sally2’s back, facing her tail, while she holds a fly whose red eye is at lower left; two wild males with no female in frame.",
-                         [("harry_palps", "Harry, October 2026"), ("harry_mating", "25 October 2026"), ("wild_v", "Wild, 19 December 2024"), ("wild_palps", "Wild, 1 January 2025")], 4, ratio="1") + \
+                         [("harry_palps", "Harry, October 2026"), ("harry_mating", "23 October 2026"), ("wild_v", "Wild, 19 December 2024"), ("wild_palps", "Wild, 1 January 2025")], 4, ratio="1") + \
         fig("Harry holds the pose. Both palps stay up for about 11 seconds.", [("harry.mp4", "")], 1, cls="")
     b["MARKS"] = fig("How to know them. Left, the orange girl on 15 December: yellow dots mark the three legs on her right. Right, the male on Boxing Day: the dash is circled, and there is none on the other side.",
                      [("marks_orange", "Three legs on the right"), ("marks_dash", "A dash by the right rear eye")], 2, cls="", ratio="1")
@@ -221,6 +223,7 @@ WRONG = [
     ]),
     ("What went into earlier drafts", [
         ("The moth.", "The prey in the jaws of a tree 4 female hung in the same spot from 8 to 19 December. It was a bit of debris."),
+        ("The date of the mating.", "Every draft said 25 October. The camera says 23 October, at 3:58 pm."),
         ("Harry’s fly.", "The shiny red thing in Harry’s face was his own jaws."),
         ("The silk above the nest.", "It was planthopper wax."),
         ("The orphans that hatched.", "The high female’s abandoned eggs seemed to have hatched without her. The photograph was of the orange girl’s nest."),
@@ -266,7 +269,7 @@ Knob girl|Wild female, tree 3, opposite face, from 8 December 2026|K
 Tree 4 females|Two wild females on neighbouring nests, from 8 December 2026|Nest 1 and nest 2
 Molly|Female, collected in central Cairns 4 November 2026, captive|M
 Redlynch female|Wild female on fresh eggs, 22 November 2026|R
-Harry|Male, captive, killed 26 October 2026|H
+Harry|Male, captive, killed late October 2026|H
 Steve|Male, captive, from 29 October 2026|S
 Ron|Male, from near the low nest on tree 1, captive by 20 November 2026|Ron
 The male with the dash|Wild male, tree 3, 23 and 26 December 2026|No letter"""
@@ -305,8 +308,8 @@ Spiders|Sally|No date|Notes
 Orb-weavers; freshly hatched cicadas|Not recorded|By Sep 2025|Notes
 Leafhoppers and sharpshooters|Not recorded|No date|Notes
 Pale insect, probably a cricket nymph|Minty|18 Nov 2024|Photographs
-Large fly|Sally2, while mating|25 Oct 2026|Photographs, notebook
-Harry|Sally2|26 Oct 2026|Notebook, my account
+Large fly|Sally2, while mating|23 Oct 2026 (notebook: 27 Oct)|Photographs, notebook
+Harry|Sally2|Late Oct 2026, date open|Notebook, my account
 Small spider|Sally2|Late Oct 2026|Notebook
 Housefly, about 2 h|Sally2|By 9 Nov 2026|Notebook
 Fruit fly, about 1½ h|Sally2|9 Nov 2026|Notebook

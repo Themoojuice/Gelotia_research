@@ -40,7 +40,7 @@ I do not know, and nothing above depends on it. It is a *Gelotia* by its overall
 
 **Males in nests.** *Clubiona cambridgei* males treat females’ nests as places to court, even empty ones (Pollard 1984). *Jacksonoides* males wait in a vacant nest and court the female when she comes home (Jackson 1988).
 
-**Mating while she eats.** It makes a male safer in at least one orb-weaver (Fromhage & Schneider 2005). It worked for Harry until the next day.
+**Mating while she eats.** It makes a male safer in at least one orb-weaver (Fromhage & Schneider 2005). It worked for Harry, briefly.
 
 **Using a place again.** *Paraphidippus aurantia* rebuilt in the identical place in 29 of 52 cases after its nest was destroyed (Mooney & Haloin 2006), and at least three *Brettus* females used one leaf in turn within 38 days (Abhijith & Hill 2019). At my sites a young spider twice turned up where a breeding female had left.
 

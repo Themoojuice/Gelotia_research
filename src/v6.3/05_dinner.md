@@ -8,15 +8,23 @@ Look at the face in the middle picture. Those front eyes are made for picking ou
 
 They also take leafhoppers, flies and, in captivity, a small spider caught on film. She faced it for at least 14 seconds, then struck, and contact came within about two frames of video. Meals are slow. A housefly took about two hours. Sally2 finished a 95-minute fly on 20 November ([“she looks so full now”]{.fn}), and laid six days later. My notes from 2025 also list orb-weavers and freshly hatched cicadas, and record these spiders plucking at other spiders’ webs. I have not photographed that. Table A3 has every record.
 
+The manner depends on the meal. A fly she turns to soup and drinks. Another jumping spider, as I remember it, she simply eats, body and all. My notebook for 9 November has the same split, though it does not say what kind of spider: [“Sucked out fly”; “Chewed & swallowed spood”]{.fn}.
+
+{{FIG_OCT}}
+
 The relationship runs both ways. On 24 November, by my observation, a male *Jacksonoides* walked to within about 60 cm of the low female on tree 1. She turned to face him, held still, gave a rapid fluttering display and ran to the centre of her hollow. In December a female *Jacksonoides* was sitting on eggs of her own a short way above the orange girl’s nest. Between the two of them, a planthopper had laid under a pad of white wax, and dozens of its young had hatched. Three mothers nested on the same patch of bark, and one of them belongs to a species that eats another’s.
 
 ## The males {#males}
 
-Females can be found again because they sit still. Males are met by accident. Adult males turn up on 18 of the 100 days with a wild record, in eight months of the year. The three I kept in 2026 were all dead by 8 December.
+Females can be found again because they sit still. Males are met by accident. Adult males turn up on 18 of the 101 days with a wild record, in eight months of the year. The three I kept in 2026 were all dead by 8 December.
 
-**Harry** courted Sally2 in October. He raised both palps above the front of his head and held them there, at one point for about 11 seconds without a break. With palps up and a leg lifted, a flat brown spider becomes for a moment a tall, angular one. On 25 October he mounted her while she was eating a large fly, and by my account she did not stop eating. At 8:31 the next morning she lunged at him and he got away. Later that day she caught him and ate him.
+**Harry** courted Sally2 in October. He raised both palps above the front of his head and held them there, at one point for about 11 seconds without a break. With palps up and a leg lifted, a flat brown spider becomes for a moment a tall, angular one. On 23 October she caught a large fly. He walked up while she still had her hands full with it, and she backed off and kept her distance, with enthusiasm. Perhaps five minutes later he tried again. This time she did not move. He came closer, and still she did not move. Closer again. Then he jumped aboard. She kept eating.
 
-**Steve** was put in with Sally2 three days after that. The two were filmed in opposite corners of the enclosure. He was moved out within a day or two and lived alone. My notebook has him jumping at the roof until we put in a piece of wood, and then he stopped. He was dead by 6 December.
+I have photographs of him on her back, taken at 3:58 pm, and no film. The approach and its timing are from memory. It is the only time I know of that they mated.
+
+I thought he was safe. She was enormous after that fly, and a full predator ought to be a harmless one. Then she ate him. I remember it as the very next day. My notebook has it on 28 October, and on the 26th, at 8:31 am, I filmed her lunging at a male, who got away. I no longer think that one was Harry. So the date of his death is open. The fact of it is not.
+
+**Steve** was put in with Sally2 on 29 October. The two were filmed in opposite corners of the enclosure. He was moved out within a day or two and lived alone. My notebook has him jumping at the roof until we put in a piece of wood, and then he stopped. He was dead by 6 December.
 
 **Ron** was collected near the low nest on tree 1. On 29 November I put him in with Sally2, hoping to film courtship. He missed the point. By my account he went straight to a small, empty egg sac she had abandoned ten days earlier, and tore it open. He later refused food and water, then ate, then died after being startled. That is from memory too.
 
