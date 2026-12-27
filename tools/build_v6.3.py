@@ -177,7 +177,7 @@ def blocks():
     b["FIG_TAKEOVER"] = fig("The evening of 23 December, frame by frame.",
                             [("t1802", "6:02 pm. She is on her nest"), ("t1806", "6:06. He is at its right edge"), ("t1822", "6:22. He is on it"),
                              ("t1832", "6:32. Turning on her silk"), ("t1844", "6:44. She is back"), ("t1846", "6:46. He is leaving")], 3, ratio="4/3") + \
-        fig("The same evening in 48 seconds, cut from separate clips.", [("takeover.mp4", "")], 1)
+        fig("The same evening in 48 seconds, cut from separate clips and not all in order.", [("takeover.mp4", "")], 1)
     b["FIG_WRECK"] = fig("Forty-seven hours apart, turned to the same bark. The circled speck of wax never moved.",
                          [("wreck_before", "23 December, about 6:24 pm"), ("wreck_after", "25 December, about 5:12 pm")], 2, ratio="1.1")
     b["FIG_RUSH"] = fig("3:47:59 pm. She is ringed in blue, he in yellow. <span class=\"web\">The clip runs once at full speed and then again five times slower.</span>",
