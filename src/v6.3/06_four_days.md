@@ -59,7 +59,13 @@ I remember her as never once turning to face him. The film says she did, here, a
 
 {{FIG_WAVE}}
 
-By 3:53 she was on bare bark with no male in frame, lifting her pale palps now and then. At 3:56 she was spreading and closing them, over and over, and sweeping her front legs. At 3:59 he was back, standing about two body lengths from where she had been at 3:47. She had gone. At 4:10 she was waving again. For more than half an hour, from 3:48 to 4:21, no single frame holds them both.
+By 3:53 she was on bare bark with no male in frame, lifting her pale palps now and then. At 3:56 she was spreading and closing them, over and over, and sweeping her front legs. At 3:59 he was back, standing about two body lengths from where she had been at 3:47. She had gone.
+
+Then, at 4:07:36, a reminder of what kind of spider this is. A male on the trunk, palps tucked, is looking off to one side. In one frame he is sharp. In the next he is a smear. In the third there is only bark. He was gone inside about a fifteenth of a second. Where he landed, and what he was jumping at or away from, is out of the picture. It is almost certainly the same male, but I cannot make out the dash in this shot.
+
+{{FIG_LEAP}}
+
+At 4:10 she was waving again. For more than half an hour, from 3:48 to 4:21, no single frame holds them both.
 
 ### Boxing Day, 4:21 pm: the climb {#d26b}
 

@@ -45,7 +45,7 @@ These spiders are very hard to see. They fooled me on the trunk, they fooled a c
 
 ## What happens next {#next}
 
-This paper stops in the middle of a season. On the evening of 26 December three things were undecided.
+This paper stops in the middle of a season. I went back once more, early in the afternoon of 27 December, and filmed the nests again.
 
 {{NEXT}}
 

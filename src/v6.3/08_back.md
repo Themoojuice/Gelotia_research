@@ -4,19 +4,19 @@ The story ends there. The rest is for anyone who wants to check it.
 
 ## How this was done {#methods}
 
-**Where and when.** Site 1 is four neighbouring trees near Cairns, visited when I could from November 2024 and every one to three days from 24 November 2026, mostly at dusk. The trees and nests were fixed by a filmed walk around all of them on 20 December 2026, on which I named each site aloud. Seven other localities lie up to 7.7 km from Site 1. Captive animals were kept at my home, whose location is withheld.
+**Where and when.** Site 1 is four neighbouring trees near Cairns, visited when I could from November 2024 and every one to three days from 24 November 2026, mostly at dusk, until 27 December. The trees and nests were fixed by a filmed walk around all of them on 20 December 2026, on which I named each site aloud. Seven other localities lie up to 7.7 km from Site 1. Captive animals were kept at my home, whose location is withheld.
 
 **What counts as evidence.** Every statement rests on a photograph, a video, a note made at the time or within days, or my recollection, and the text says so where it is only one of the last two. Times are those embedded in the files. Much of the 2024–25 written record was compiled in one sitting, and the 2025–26 notes were often written some days after the photographs they describe.
 
-**Film.** I shot 193 clips of the species. All were logged at two frames a second or better up to 20 December 2026. Later clips were sampled at about one frame a second, and the passages used here at a much finer rate. Twenty-five of the 26 Boxing Day courtship clips were then gone over a second time, mostly at four to six frames a second, and that is how the charge at 3:47:59 came to light. It lasts a sixth of a second. More may be hiding.
+**Film.** I shot 193 clips of the species. All were logged at two frames a second or better up to 20 December 2026. Later clips, including six more from the last visit on 27 December that are not in that count, were sampled at about one frame a second, and the passages used here at a much finer rate. Twenty-five of the 26 Boxing Day courtship clips were then gone over a second time, mostly at four to six frames a second, and that is how the charge at 3:47:59 came to light. It lasts a sixth of a second. More may be hiding.
 
 **Matching bark.** The 432 camera photographs and stacks taken at Site 1 between 25 November and 19 December 2026 were compared by computer with 27 reference pictures, on the pattern of cracks and lichen (SIFT features with a homography fitted by RANSAC). A match proves that two pictures show the same bark. It cannot prove that they show the same spider.
 
 **Distances** are in the female’s own body lengths, measured from frames laid together on the bark. The first gap on Boxing Day, about 75, is soft: with his length as the ruler it comes out well over 100.
 
-::: {.gap}
-**To come from 27 December: her size.** A measured body length in millimetres, so that every distance here can be converted.
-:::
+**How long is a body length?** Roughly 8 mm. No animal was measured in the hand. But three nests were photographed beside a tape on 23 December with a spider on each. Scaled against the tape, the mother at the first nest on tree 4 comes out at about 8 mm in one picture and 9.5 in another, and the spider on tree 3 at about 7.5. The doubt is in the pictures: the front of the head is soft, and a spider at an angle to the camera looks short. So allow 1.5 mm either way. On that scale the Boxing Day charge covered two and a half to three centimetres, and the climb began about 60 cm below her, which agrees with the half metre I judged by eye.
+
+**The site.** The gaps between the trees are mine, bark to bark, rounded, and were not surveyed. Nest heights were read off the tape in the photographs of 23 December, and are good to about 2 cm.
 
 **Captives.** Minty was kept indoors for one clutch in 2024. Molly, Sally2, Harry, Steve and Ron were kept in clear acrylic enclosures with bark or wood and live prey. A logger beside Molly’s clutch recorded temperature every 15 minutes from day 3 to day 12.
 
@@ -55,7 +55,7 @@ I do not know, and nothing above depends on it. It is a *Gelotia* by its overall
 
 ## Still missing before this could be submitted {#missing}
 
-A species name, or a reason for leaving it open. A female specimen, and palps photographed in strictly standard views with scale bars. Voucher numbers from a museum. The collecting permit details. A permanent public home for the film, so that a printed copy can point to it. The gaps marked “to come”.
+A species name, or a reason for leaving it open. A female specimen, and palps photographed in strictly standard views with scale bars. Voucher numbers from a museum. The collecting permit details. A permanent public home for the film, so that a printed copy can point to it. A female measured in the hand. The gap marked “to come”.
 
 ## Thanks {#thanks}
 
