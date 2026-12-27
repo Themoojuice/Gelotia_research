@@ -1,0 +1,54 @@
+## What I make of it {#meaning}
+
+### Her back {#her-back}
+
+Three times this pair was filmed at close quarters. On the 23rd she kept her face to him, and he ran. On Boxing Day at 3:47 she faced him, then charged him, and he ran. From 4:21 she kept her back to him, and he came all the way.
+
+::: {.think}
+### What I think
+I first read a turned back as lack of interest. I now suspect it was the opposite: facing him holds him off, and turning away lets him come. If the female you are courting eats jumping spiders, there is a lot to be said for the end without the jaws. One female turning her back is a clue, not a law. Film a few *Gelotia* accepting a male face to face, and the idea is dead.
+:::
+
+*Portia* got there first. In *P. labiata* and *P. schultzi* females often faced away for some or all of a male’s approach, including females that went on to mate, although those females usually displayed with their front legs as he came (Jackson & Hallas 1986a: 461). They charge, too: a sudden run that stops short of the other spider. Females of those two species that charged rarely mated afterwards. Females of *P. fimbriata* charged more often, and grew more or less inactive as the male made his last approach (Jackson & Hallas 1986a: 456, 461). A charge, then stillness. That is close to what happened on tree 3.
+
+### Who was the dance for? {#dance}
+
+I used to think the raised palps were a long-range signal, made for a female who will not leave her nest. The film supports half of that. His palps were already up at ten body lengths, but he went on raising them until he was standing over her, and she was not looking.
+
+Or not obviously. Her back was to him. Her eyes may not have been. Jumping spiders have eyes at the back of the head, and in one species that has been tested the rearmost pair alone covers about 260° and detects movement, although it seldom made the spider turn round (De Agrò et al. 2024). *Gelotia* has never been tested, as far as I know. Her own abdomen may have hidden part of him. And a phone cannot hear what he may have been tapping into the bark.
+
+### Why stand on her nest? {#why-nest}
+
+In *Stegodyphus lineatus* a male who gets into a female’s nest throws out her eggs, and she lays again (Schneider & Lubin 1996). If the male with the dash also wrecked the nest, as I believe, tree 3 begins to look like that. But no eggs were seen in it, and her young had probably moulted by then.
+
+The simpler reading is that he was there for her. He mounted her three days later. One event with both changes of tenant off camera cannot settle it.
+
+How did he find her at all? Male *G. lanka* follow scent (Nelson et al. 2012), and a hollow lined with weeks of one female’s silk ought to be the loudest smell on the tree. It might explain Ron, who was offered a female and went for an old sac. A male may be searching for the address as much as for the spider.
+
+### Why did Sally2 eat Harry? {#eat-harry}
+
+My own reading is that she was clearing the place where she meant to lay. Hunger explains it just as well, since a male is a large meal that cannot leave a box. And three days later she shared the same box with Steve and left him alone.
+
+### The address {#bark}
+
+Jackson’s spiders laid on dead leaves hung in webs. Every wild nest I found, over three seasons, was on bark. The difference may be in the species, or only in where each of us looked. I looked at trunks.
+
+Put the four trees together and one habit seems to run through all of it. She picks a hollow in the open and stays. So the things that eat eggs can find her, and most clutches fail. So she had better be quick to lay again, and she is. So a male who finds the hollow has found her, now or later. That is one reading of a small record, but each piece of it was seen on these trunks.
+
+There is a catch, and it runs under the whole paper. If I know a female only by where she sits, finding “her” there again cannot prove she is faithful to the place. What I can show is that places are occupied, lost and laid in again. That one female does this is the simplest reading.
+
+## What fooled me {#wrong}
+
+These spiders are very hard to see. They fooled me on the trunk, they fooled a computer going through the film, and between us we wrote some of the mistakes down as facts. A record is only worth keeping if its mistakes are kept with it. Each of these was put right by going back to a photograph or a clip.
+
+{{WRONG}}
+
+## What happens next {#next}
+
+This paper stops in the middle of a season. On the evening of 26 December three things were undecided.
+
+{{NEXT}}
+
+Beyond this season, five things would do the most good. Name the species, which needs a female specimen as well as the males’ palps. Film more courtships from first sight to separation, with both animals and a scale in frame. Offer males a female’s old silk with the female absent. Put a time-lapse camera on a nest, and find out who the burglars are. And compare clutches laid where one was just lost with clutches laid somewhere new.
+
+Most of what is known about this spider is known because she stays put. The rest will have to be learned from the ones that don’t.
