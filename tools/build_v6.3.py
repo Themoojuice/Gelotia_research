@@ -338,7 +338,7 @@ def refs():
     for r in (SRC / "references.txt").read_text().splitlines():
         r = html.escape(r)
         for g in ["Brettus cingulatus", "Portia fimbriata", "Portia africana", "P. albimana", "P. fimbriata", "P. labiata", "P. shultzi", "Jacksonoides queenslandica",
-                  "Cosmophasis umbratica", "Paraphidippus aurantia", "Clubiona cambridgei", "Pardosa lugubris", "Orsima ichneumon", "Gelotia", "Parahelpis"]:
+                  "Cosmophasis umbratica", "Paraphidippus aurantia", "Clubiona cambridgei", "Pardosa lugubris", "Orsima ichneumon", "Stegodyphus lineatus", "Brettus adonis", "B. cingulatus", "Cyrba algerina", "Phaeacius", "Gelotia", "Parahelpis"]:
             r = r.replace(g, f"<i>{g}</i>", 1)
         r = re.sub(r"doi:(10\.\S+?)(?=\.?$|\s)", r'<a href="https://doi.org/\1">doi:\1</a>', r)
         out.append(f"<p>{r}</p>")
@@ -375,7 +375,7 @@ def main():
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;0,800;1,400;1,700&family=Alegreya+Sans:ital,wght@0,400;0,700;0,800;1,400&display=swap">
 <link rel="stylesheet" href="style.css"></head><body>
 {HERO}<nav class="scroll" aria-label="Sections">{nav}</nav><main>{text}</main>
-<footer>Working draft v6.3. The facts are those of draft v6.0 as it stood early on 27 December 2026, with the corrections listed beside this version. The last visit, on the afternoon of 27 December, has been added. The box with a dashed edge is still to be filled.</footer>
+<footer>Working draft v6.3. The facts are those of draft v6.0 as it stood early on 27 December 2026, with the last visit and later corrections added. The box with a dashed edge is still to be filled.</footer>
 <script src="page.js"></script></body></html>"""
     (OUT / "index.html").write_text(page)
     shutil.copy(SRC / "style.css", OUT / "style.css")
