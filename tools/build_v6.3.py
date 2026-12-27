@@ -66,7 +66,7 @@ CAST = [
     ("dash", "The male with the dash", "Tree 3. No name, one small black mark."),
     ("molly", "Molly", "From outside Cairns Hospital. Laid her eggs on a window."),
     ("sally2", "Sally2", "From Sally’s tree, possibly her daughter. Mated with Harry. Ate Harry."),
-    ("harry", "Harry", "Captive, October 2026. See Sally2."),
+    ("harry", "Harry", "Captive, October 2026. Probably him in the picture. See Sally2."),
 ]
 
 
@@ -174,10 +174,10 @@ def blocks():
                         [("prey_hopper", "Leafhopper, January 2025"), ("prey_face", "*Jacksonoides*, 2 December 2026".replace("*", "")), ("prey_strike", "Captive, 14 December 2026")], 3, ratio="4/3") + \
         fig("A wild female with a *Jacksonoides*, 29 November 2026. She holds it with the front of its body in her jaws.", [("prey.mp4", "")], 1, cls="")
     b["FIG_OCT"] = fig("A female at Site 1, 11 October 2026, over something reddish. It may be a large leafhopper. I cannot tell from the pictures, so it is not in Table A3.",
-                       [("oct_female", "")], 1, ratio="3/2")
-    b["FIG_MALES"] = fig("Pieces of a routine. Harry with both palps up; Harry on Sally2’s back, facing her tail, while she holds a fly whose red eye is at lower left; two wild males with no female in frame.",
-                         [("harry_palps", "Harry, October 2026"), ("harry_mating", "23 October 2026"), ("wild_v", "Wild, 19 December 2024"), ("wild_palps", "Wild, 1 January 2025")], 4, ratio="1") + \
-        fig("Harry holds the pose. Both palps stay up for about 11 seconds.", [("harry.mp4", "")], 1, cls="")
+                       [("oct_female", "")], 1, cls="wide oct", ratio="3/2")
+    b["FIG_MALES"] = fig("Pieces of a routine. A captive male, probably Harry, with both palps up; Harry on Sally2’s back, facing her tail, while she holds a fly whose red eye is at lower left; two wild males with no female in frame.",
+                         [("harry_palps", "Probably Harry, undated"), ("harry_mating", "23 October 2026"), ("wild_v", "Wild, 19 December 2024"), ("wild_palps", "Wild, 1 January 2025")], 4, ratio="1") + \
+        fig("The hold. Both palps stay up for about 11 seconds. Probably Harry; the filming date was not recorded.", [("harry.mp4", "")], 1, cls="")
     b["MARKS"] = fig("How to know them. Left, the orange girl on 15 December: yellow dots mark the three legs on her right. Right, the male on Boxing Day: the dash is circled, and there is none on the other side.",
                      [("marks_orange", "Three legs on the right"), ("marks_dash", "A dash by the right rear eye")], 2, cls="", ratio="1")
     b["FIG_TAKEOVER"] = fig("The evening of 23 December, frame by frame.",
@@ -224,10 +224,11 @@ WRONG = [
     ("What went into earlier drafts", [
         ("The moth.", "The prey in the jaws of a tree 4 female hung in the same spot from 8 to 19 December. It was a bit of debris."),
         ("The date of the mating.", "Every draft said 25 October. The camera says 23 October, at 3:58 pm."),
-        ("Harry’s fly.", "The shiny red thing in Harry’s face was his own jaws."),
+        ("Harry’s narrow escape.", "Earlier drafts had him dodge her lunge on 26 October and die later that day. The male in that film was probably somebody else."),
+        ("Harry’s fly.", "The shiny red thing in the face of a captive male, probably Harry, was his own jaws."),
         ("The silk above the nest.", "It was planthopper wax."),
         ("The orphans that hatched.", "The high female’s abandoned eggs seemed to have hatched without her. The photograph was of the orange girl’s nest."),
-        ("The two-distance dance.", "The males were supposed to wave legs from far off and raise palps up close, and Harry’s stillness was taken for part of the signal. The wild male raised his palps at both distances, and rocked them."),
+        ("The two-distance dance.", "The males were supposed to wave legs from far off and raise palps up close, and a captive male’s stillness was taken for part of the signal. The wild male raised his palps at both distances, and rocked them."),
         ("January 2025.", "Two clutches, and a male beside Sally on the silk. The dated photographs show one clutch, and never the two of them together."),
         ("The male of Christmas Eve 2024.", "He was a <i>Jacksonoides</i>."),
     ]),
@@ -270,7 +271,7 @@ Tree 4 females|Two wild females on neighbouring nests, from 8 December 2026|Nest
 Molly|Female, collected in central Cairns 4 November 2026, captive|M
 Redlynch female|Wild female on fresh eggs, 22 November 2026|R
 Harry|Male, captive, killed late October 2026|H
-Steve|Male, captive, from 29 October 2026|S
+Steve|Male, captive, from late October 2026|S
 Ron|Male, from near the low nest on tree 1, captive by 20 November 2026|Ron
 The male with the dash|Wild male, tree 3, 23 and 26 December 2026|No letter"""
 
@@ -309,7 +310,7 @@ Orb-weavers; freshly hatched cicadas|Not recorded|By Sep 2025|Notes
 Leafhoppers and sharpshooters|Not recorded|No date|Notes
 Pale insect, probably a cricket nymph|Minty|18 Nov 2024|Photographs
 Large fly|Sally2, while mating|23 Oct 2026 (notebook: 27 Oct)|Photographs, notebook
-Harry|Sally2|Late Oct 2026, date open|Notebook, my account
+Harry|Sally2|About 24 Oct 2026 by memory; notebook, 28 Oct|Notebook, my account
 Small spider|Sally2|Late Oct 2026|Notebook
 Housefly, about 2 h|Sally2|By 9 Nov 2026|Notebook
 Fruit fly, about 1½ h|Sally2|9 Nov 2026|Notebook

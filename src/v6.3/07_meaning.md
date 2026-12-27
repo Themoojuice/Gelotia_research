@@ -29,7 +29,7 @@ How did he find her at all? Male *G. lanka* follow scent (Nelson et al. 2012), a
 
 ### Why did Sally2 eat Harry? {#eat-harry}
 
-My own reading is that she was clearing the place where she meant to lay. Hunger is the obvious rival, since a male is a large meal that cannot leave a box, but as I remember her she was still swollen from the fly. Against my own idea, she shared the same box with Steve from 29 October and left him alone.
+My own reading is that she was clearing the place where she meant to lay. Hunger is the obvious rival, since a male is a large meal that cannot leave a box, but as I remember her she was still swollen from the fly. Against my own idea, she then shared the same box with Steve. She may have lunged at him, if he was the male of 26 October, but she did not eat him.
 
 ### The address {#bark}
 

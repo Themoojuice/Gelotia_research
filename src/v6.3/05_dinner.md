@@ -18,13 +18,17 @@ The relationship runs both ways. On 24 November, by my observation, a male *Jack
 
 Females can be found again because they sit still. Males are met by accident. Adult males turn up on 18 of the 101 days with a wild record, in eight months of the year. The three I kept in 2026 were all dead by 8 December.
 
-**Harry** courted Sally2 in October. He raised both palps above the front of his head and held them there, at one point for about 11 seconds without a break. With palps up and a leg lifted, a flat brown spider becomes for a moment a tall, angular one. On 23 October she caught a large fly. He walked up while she still had her hands full with it, and she backed off and kept her distance, with enthusiasm. Perhaps five minutes later he tried again. This time she did not move. He came closer, and still she did not move. Closer again. Then he jumped aboard. She kept eating.
+**Harry** courted Sally2 in October. In the longest film of the display a captive male raises both palps above the front of his head and holds them there for about 11 seconds without a break. That is probably Harry. The film carries no date, and I kept more than one male, so I cannot prove it. A second captive male, probably not Harry, did the same on another clip with a leg lifted over his back. For a moment a flat brown spider becomes a tall, angular one.
+
+On 23 October Sally2 caught a large fly. Harry walked up while she still had her hands full with it, and she backed off and kept her distance, with enthusiasm. Perhaps five minutes later he tried again. This time she did not move. He came closer, and still she did not move. Closer again. Then he jumped aboard. She kept eating.
 
 I have photographs of him on her back, taken at 3:58 pm, and no film. The approach and its timing are from memory. It is the only time I know of that they mated.
 
-I thought he was safe. She was enormous after that fly, and a full predator ought to be a harmless one. Then she ate him. I remember it as the very next day. My notebook has it on 28 October, and on the 26th, at 8:31 am, I filmed her lunging at a male, who got away. I no longer think that one was Harry. So the date of his death is open. The fact of it is not.
+I thought he was safe. She was enormous after that fly, and a full predator ought to be a harmless one. Then she ate him. I remember it as the very next day, which would be 24 October. My notebook says the 28th, but it also has the fly on the 27th, four days after the photographs, so I may have written both up late. The date is open. The fact is not.
 
-**Steve** was put in with Sally2 on 29 October. The two were filmed in opposite corners of the enclosure. He was moved out within a day or two and lived alone. My notebook has him jumping at the roof until we put in a piece of wood, and then he stopped. He was dead by 6 December.
+At 8:31 am on 26 October I filmed her lunging at a male, who got away. He was probably not Harry. He may have been the next one.
+
+**Steve** was put in with Sally2 after Harry, on 29 October by the notebook and perhaps a few days sooner. On the 30th the two were filmed in opposite corners of the enclosure. He was moved out within a day or two and lived alone. My notebook has him jumping at the roof until we put in a piece of wood, and then he stopped. He was dead by 6 December.
 
 **Ron** was collected near the low nest on tree 1. On 29 November I put him in with Sally2, hoping to film courtship. He missed the point. By my account he went straight to a small, empty egg sac she had abandoned ten days earlier, and tore it open. He later refused food and water, then ate, then died after being startled. That is from memory too.
 
