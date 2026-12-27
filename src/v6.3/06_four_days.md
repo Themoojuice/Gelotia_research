@@ -98,5 +98,5 @@ Consider where he now is. He is standing on a seven-legged spider-eater who char
 They hold like that for about 47 seconds. Then he jerks, and within about half a second they have burst apart and are gone from the picture. Whatever the truce was, it is over. Two and a half minutes later the camera finds them both on the trunk, well apart. He walks away, head down, and shows no display. She stands on the bark above.
 
 ::: {.key}
-**Was it a mating?** Very probably. One of his dark palps can be seen free. The other is hidden against her, so I cannot show that it was ever inserted. The mounting from behind, the turn and the roll of her abdomen all match mating in *Portia*, where a single palp stays engaged for a median of 42.5 seconds and a whole mating adds up to a median of 100.5 (Jackson & Hallas 1986a). So this one may have been complete, or cut short.
+**Was it a mating?** Very probably. One of his dark palps can be seen free. The other is hidden against her, so I cannot show that it was ever inserted. The mounting from behind, the turn and the roll of her abdomen all match mating in *Portia*, where a single palp stays engaged for a median of 42.5 seconds, and all the engagements in one encounter add up to a median of 100.5 (three species pooled; Jackson & Hallas 1986a: 465). So this one may have been complete, or cut short.
 :::
