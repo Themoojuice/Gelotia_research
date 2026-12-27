@@ -29,7 +29,7 @@
 |---|---|---|
 | N1 | Female epigyne and vulva, with scale | Fig. 2 |
 | N2 | Male palp in ventral, retrolateral and dorsal views, with scale | Fig. 3 |
-| N3 | Original mating photographs of 25 Oct 2026 (small copies are on iNaturalist) | Fig. 8 |
+| N3 | Original mating photographs of 23 Oct 2026: two found and used, 27 Dec; the third is only the iNaturalist copy | Fig. 8 |
 | N4 | The green tree ant at female E’s nest, 2 Dec: originals of 1000291516–522 | Fig. 21 |
 | N6 | A day-9 phone photograph of M’s clutch showing legs (1000292009–093) | Fig. 14I |
 | N9 | One wide photograph of each tree with the nests marked, and nest heights | Methods |

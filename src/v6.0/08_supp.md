@@ -91,14 +91,15 @@ Every accepted observation from this study, oldest first. “Notes” are my tim
 | 22 Jul 2026 | Female, site L5 | In a cobweb among moss, central Cairns (Fig. 4D) | P484–487 |
 | 21 Aug 2026 | Subadult male | On S1; frontal view, the palps swollen but pale (not adult) | iNat 393423691 |
 | 4 Oct 2026, 12:03–12:11 | Female, adult or subadult (no view of the epigyne) | On female A’s tree (catalogue; not re-proved from the clips). Seven videos: standing head-down in a crevice, creeping over lichen, and working the white palps for long stretches, once with the chelicerae exposed (section 2) | P488; videos 20261004_120345, _120435, _120537, _120646, _120842, _120939 and _121006 (18–89 s) |
+| 11 Oct 2026, 10:31–10:35 | Female, unidentified | On Site 1, dorsal views at close range; a reddish object beneath her jaws is possible prey, perhaps a large leafhopper. Female *Gelotia* by my identification; found on 27 December among photographs not used in earlier drafts | Photographs [20261011_103151](https://drive.google.com/file/d/1WA_mpzxCT_20o866q13R7Px3D_7W4qu6/view), [_103201](https://drive.google.com/file/d/12bB_wiKhZyIxtjUjjTsYgmwhe-yGooxq/view), [_103206](https://drive.google.com/file/d/1YlCf_UC6QkqDbKxpbCvpTT5l3LFE_xGY/view), [_103240](https://drive.google.com/file/d/1pEhK6RLn8QTgarkGHhYCkupfhwQSrWcb/view), [_103438](https://drive.google.com/file/d/1S8H_BkVrzpU5SPOYV3h-TzLs4DeCiTLh/view), [_103513](https://drive.google.com/file/d/1ZeIGZymKbIzu7TrAPMc4JRn5jj8pGD36/view) |
 | 18 Oct 2026, 13:24 | Female C | Photographed on female A’s tree and collected | P489 |
 | Oct 2026, by 26 Oct | Male H | Palp-raising display filmed in his enclosure: palps held up, one or both, for many seconds, with no rhythmic waving; one leg held lifted over his back, and briefly one held straight out in front (Fig. 7A–C, G–I; Videos S2, S3). Female C near during clip 879 (observer); a blurred second animal, probably she, in clip 875 at 0:01–0:05 | V40–41 (clips 881, 875; “spood sway” is an edit of the end of 875); V39; clip 879; close view 279022 (exported 15 Nov; the identity of the male is doubtful). Clip 278325, once listed here, is an edit of the wild male of 14 Nov |
 | Late Oct 2026 | Female C | Small spider offered as prey and eaten the next day (notebook: 25– 26 Oct, possibly displaced) | Notebook |
-| 25 Oct 2026 | Female C, male H | Eats a fly; male H mates with her while she feeds (Fig. 8; date from the photographs’ capture times) | iNat, my record of the mating, three photographs <sup class="aq"><a href="#qq345">Q345</a></sup>; V42 (clip 927, on or before 26 Oct: male H alone, one palp raised; no prey) |
+| 23 Oct 2026, 15:58–15:59 | Female C, male H | Eats a fly; male H mates with her while she feeds (Fig. 8; date and time from the original files) | [IMG_0853](https://drive.google.com/file/d/1vCDeAlGhUiQ4LheVw-y37ISQtSFKYpDC/view), [IMG_0859](https://drive.google.com/file/d/1NHko5Rfm-2aWFamkQYpaR-eQFdCLiLo4/view); iNat, my record of the mating, three photographs; V42 (clip 927, on or before 26 Oct: male H alone, one palp raised; no prey) |
 | 25 Oct 2026, 16:08 | Wild male | Adult male on female A’s tree (Fig. 1D) <sup class="aq" id="q273"><a href="#qq273">Q273</a></sup> | P490–494 |
 | 26 Oct 2026, 08:17 | Male H | On a branch in his enclosure, raises both palps within the first second and holds them until focus is lost at about 5 s; female C not in frame | Video [IMG_0906](https://drive.google.com/file/d/1bwYtn2LLs_-hUr90M-CH-YlQZpNRNFyf/view) (6.8 s) |
 | 26 Oct 2026, 08:25 | Female C, male H | Five minutes before the lunge: she stands still on wood beside a water drop (0:00–0:20), the camera moves to a dark animal, probably he, half hidden behind a white fitting (0:24–0:33), and back to her; never in one frame, no display | Video [IMG_0909](https://drive.google.com/file/d/1GK2QsWtNdla2-EBrsIHC9TOvzbyR4Dfj/view) (46 s) |
-| 26 Oct 2026 <sup class="aq" id="q274"><a href="#qq274">Q274</a></sup> | Female C | 08:31: lunges at male H, who escapes. Later that day kills and eats him (notebook: 28 Oct) | Video IMG_0914; notebook |
+| 26 Oct 2026 <sup class="aq" id="q274"><a href="#qq274">Q274</a></sup> | Female C | 08:31: lunges at a male, taken in earlier drafts for male H, who escapes. The killing of male H is kept under this date while it is under review: by my account it was the day after mating, 24 Oct; notebook, 28 Oct | Video IMG_0914; notebook |
 | 29 Oct 2026 | Male S | Put in with female C | Notebook |
 | 30 Oct 2026, 10:33 | Female C, male S | In opposite corners of the enclosure | Video IMG_1267; notebook |
 | ~30 Oct 2026 | Female C, male S | Female C raises two front legs, apparently of one side, with the male in the enclosure; context unknown (Video S7) | V43 (clip 949) |
@@ -134,7 +135,7 @@ Every accepted observation from this study, oldest first. “Notes” are my tim
 | 24 Nov 2026 | Female M | Lays a clutch of rounded eggs on the wall in the top corner of her enclosure, six days after the planthopper eggs; passed over at first as a second batch of them <sup class="aq" id="q285"><a href="#qq285">Q285</a></sup> | Observer; <sup class="aq" id="q286"><a href="#qq286">Q286</a></sup> |
 | 24 Nov 2026, 18:15–18:46 | Female E | Guarding her eggs, high on tree 1 | 20261124_182551, _182556; stacks made 24 Nov 20:10, 20:13 |
 | 24 Nov 2026 | Female D | Within about 30 cm of her nest site <sup class="aq" id="q287"><a href="#qq287">Q287</a></sup>. An adult male Jacksonoides approaches; at about 60 cm she faces him, performs a fluttering display <sup class="aq" id="q288"><a href="#qq288">Q288</a></sup>, then runs to the centre of her bark hollow, where the remains of the eaten nest lie. Photographed off her nest site at 18:25:10, 41 s before female E was photographed on her eggs at the high site (so the two are different females); the male Jacksonoides that set off her display, photographed at 18:25 | 20261124_182510, _182523; stacks made 24 Nov 20:14, 20:16 <sup class="aq" id="q289"><a href="#qq289">Q289</a></sup> |
-| 24 Nov 2026 | Female G | Guarding eggs in a nest on tree 2, 3 m from tree 1; about 15 cm from the eggs when found, she returns over them as the camera approaches, without displaying | Observer <sup class="aq" id="q290"><a href="#qq290">Q290</a></sup> |
+| 24 Nov 2026 | Female G | Guarding eggs in a nest on tree 2, about 6 m from tree 1; about 15 cm from the eggs when found, she returns over them as the camera approaches, without displaying | Observer <sup class="aq" id="q290"><a href="#qq290">Q290</a></sup> |
 | 25 Nov 2026 | Female E | Guarding her eggs, high on tree 1 | Stacks made 25 Nov 19:46, 19:47, 19:49 |
 | 25 Nov 2026, 17:58 | Female D’s hollow, low on tree 1 | Between the loss of her first clutch and nest X | Stacks made 25 Nov 19:50 and 20:07 (source frames captured 17:58:31 and 17:58:39) |
 | 25 Nov 2026, 18:00 | Female G | Guarding her eggs among lobed bark flakes on tree 2 | Stacks made 25 Nov 20:16 (captured 18:00:31) and 20:21 (no metadata) <sup class="aq" id="q291"><a href="#qq291">Q291</a></sup> |
@@ -145,7 +146,7 @@ Every accepted observation from this study, oldest first. “Notes” are my tim
 | 26 Nov 2026, 18:22–18:23 | Female J (nest Y) | On silk in her hollow, no white sheet | 20261126_182244 to _182305 (5) |
 | 26 Nov 2026, 18:24–18:26 | Female G’s nest | The sheet with no spider on it (three views) | 20261126_182445 to _182601 |
 | 26 Nov 2026, 18:41 | Female J (nest Y) | On silk in the same hollow, no white sheet (Fig. 22D) | 20261126_184102 to _184115 (8); stacks 20261126-212623, -213000 (hand-drawn numerals) and -212735 |
-| 26 Nov 2026, night | Female C | Lays her clutch, 32 days after mating <sup class="aq" id="q292"><a href="#qq292">Q292</a></sup> | Notepad; observer |
+| 26 Nov 2026, night | Female C | Lays her clutch, 34 days after mating <sup class="aq" id="q292"><a href="#qq292">Q292</a></sup> | Notepad; observer |
 | 27 Nov 2026, 00:55–01:00; 17:33 | Female M | Clutch, day 3: round, yellowish, uniform eggs in loose silk, through the acrylic wall (Fig. 14A) | 20261127_005545 to _0100xx (34); 20261127_173300 to _1733xx (13) |
 | 27 Nov 2026, 08:43 | Female C | The morning after laying, on a fluffy white sheet in a hollow of the log (Fig. 12C) <sup class="aq" id="q293"><a href="#qq293">Q293</a></sup> | IMG_1867 (iPhone XR) |
 | 27 Nov 2026, 08:36–08:49 | Female C | iPhone XR videos the morning after she laid: on her new sheet, adding silk (IMG_1866, 0:16–0:44), and holding two legs of her right side, the first and second, up towards the phone (IMG_1872, 4–9 s; Video S6; earlier drafts read them as both first legs) | IMG_1858 to IMG_1876 |
@@ -319,7 +320,7 @@ Panels carried over from v4.13 keep their sources, renumbered; new panels are li
 | 9A | 20261208_191044 | 8 Dec 2026, 19:10 | S1 | Cropped |
 | 9B | 20261210_190904 | 10 Dec 2026, 19:09 | S1 | Cropped |
 | 9C | 20261208_190218 | 8 Dec 2026, 19:02 | S1 | Cropped |
-| 8A–C | My iNaturalist record of the mating (number withheld until its location is hidden) (480 × 640 pixels) | 25 Oct 2026 | Indoors | As stored on iNaturalist; not adjusted |
+| 8A–C | A, IMG_0853; B, IMG_0859; C, my iNaturalist record of the mating (number withheld until its location is hidden; 480 × 640 pixels) | 23 Oct 2026, 15:58 and 15:59; C, same mating, time not known | Indoors | Cropped; not otherwise adjusted |
 | 9D | 20261210_190854 and 20261217_183632 | 10 Dec 2026, 19:08; 17 Dec 2026, 18:36 | Site 1, tree 3 | Second photograph warped to the first by the bark (85 of 101 points); cropped |
 | 6F | Video 20261214_175533, frames at 14 s and 20 s | 14 Dec 2026, 17:55 | Indoors | Single video frames (4K); cropped; placed side by side |
 | 14J | 20261210_222548.jpg | 10 Dec 2026, 22:25 | Indoors | Cropped |
@@ -430,7 +431,7 @@ In December 2026 all video files available were logged clip by clip: 194 files (
 
 ### S4. Captive-animal notebook, 25 October – 20 November 2026
 
-The notebook pages were photographed twice, on 11 November (P546–551) and again on 29 November (20261129_114435 to _114519), the second time including a new page dated 20 November. Entries are given in standard form with the notebook text verbatim. \* The first six are dated two days later than the photographs indicate (see Materials and methods).
+The notebook pages were photographed twice, on 11 November (P546–551) and again on 29 November (20261129_114435 to _114519), the second time including a new page dated 20 November. Entries are given in standard form with the notebook text verbatim. \* The first four are later than the photographs indicate, the fly meal by four days (see Materials and methods).
 
 <div class="tablewrap small">
 
@@ -440,10 +441,10 @@ The notebook pages were photographed twice, on 11 November (P546–551) and agai
 |---|---|---|---|---|
 | 25 Oct* | — | Female C | Small spider added to her enclosure as prey | “Small spood added.” |
 | 26 Oct* | — | Female C | Ate the small spider | “Sally ate small spood” |
-| 27 Oct* | — | Female C | Ate a fly; mating took place during this meal (photographs: 25 Oct) | “Sally ate fly” |
+| 27 Oct* | — | Female C | Ate a fly; mating took place during this meal (photographs: 23 Oct) | “Sally ate fly” |
 | 28 Oct* | — | Female C, male H | Female C ate male H (observer: the day after mating) | “Sally ate Harry” |
-| 29 Oct* | — | Male S | Put in with female C | “Steve added” |
-| 30 Oct* | — | Female C, male S | In opposite corners of the enclosure (video IMG_1267, 10:33) | “Sally & Steve opposite corners” |
+| 29 Oct | — | Male S | Put in with female C | “Steve added” |
+| 30 Oct | — | Female C, male S | In opposite corners of the enclosure (video IMG_1267, 10:33) | “Sally & Steve opposite corners” |
 | 31 Oct | — | Male S | Moved to his own enclosure; a small cricket put in, not attacked | “Steve in his own place. Small cricket also put in / Steve doesn’t seem interested” |
 | 31 Oct | — | Female C | Walked all round the enclosure without settling, then returned to the glass: searching for a laying site, or checking that she was alone | “Sally has walked all around to find a spot to lay but couldn’t find a place so she is back on the glass, or she was making sure she was alone.” |
 | 1 Nov | — | Male S | Jumped at the enclosure roof; stopped once a piece of wood was put in | “Steve has his own place now, was jumping at the roof but once we put the wood in he stopped.” |
