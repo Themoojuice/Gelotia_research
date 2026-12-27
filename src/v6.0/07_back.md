@@ -106,8 +106,6 @@ Richman, D. B. & Jackson, R. R. (1992). A review of the ethology of jumping spid
 
 Schneider, J. M. (1996). Differential mortality and relative maternal investment in different life stages in *Stegodyphus lineatus* (Araneae, Eresidae). *Journal of Arachnology* 24(2): 148–154.
 
-Schneider, J. M. & Lubin, Y. (1996). Infanticidal male eresid spiders. *Nature* 381: 655–656. doi:10.1038/381655a0
-
 Schneider, J. M. & Lubin, Y. (1997). Infanticide by males in a spider with suicidal maternal care, *Stegodyphus lineatus* (Eresidae). *Animal Behaviour* 54(2): 305–312. doi:10.1006/anbe.1996.0454
 
 Shepeleva, I. P. (2021). A comparative analysis of the camera-like eyes of jumping spiders and humans. *Vision* 6(1): 2. doi:10.3390/vision6010002
