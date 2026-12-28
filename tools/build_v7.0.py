@@ -248,7 +248,7 @@ WRONG = [
         ("The orphans that hatched.", "The high female’s abandoned eggs seemed to have hatched without her. The photograph was of the orange girl’s nest."),
         ("The two-distance dance.", "The males were supposed to wave legs from far off and raise palps up close, and a captive male’s stillness was taken for part of the signal. The wild male raised his palps at both distances, and rocked them."),
         ("The ever-longer V.", "Up to version 6.45, “each V is longer than the last”. A second scoring of the same film makes the third and fourth equal."),
-        ("Her waving.", "I took it for an answer to him. It runs at about the rate at which females swing their palps when nobody is there."),
+        ("Her waving.", "Taken for an answer to him. It runs at about the rate at which females swing their palps when nobody is there."),
         ("January 2025.", "Two clutches, and a male beside Sally on the silk. The dated photographs show one clutch, and never the two of them together."),
         ("The male of Christmas Eve 2024.", "He was a <i>Jacksonoides</i>."),
     ]),
