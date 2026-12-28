@@ -56,7 +56,7 @@ To Monika, who went and looked at the other brood on Christmas Day 2024. To Ange
 
 Going back over the pictures, I have confirmed three things. The two spiders on 23 December are the orange girl and Scarface. The mark by his eye is the feature I know him by. And I have watched the full three-minute clip of the approach and the mounting several times.
 
-What I have not done, as of 28 December 2026, is re-time or re-score any of it. The film was logged and scored by the AI. No person has independently repeated that work, and it is where the frame counts, distances, angles and durations in this paper come from. The AI’s own second look has already overturned parts of its first. Until somebody has checked the film against the text, treat those numbers as provisional. I am starting with the ten moments the argument leans on most (Table A4). Mine will be independent of the AI’s, but not blind, because I have read this paper.
+What I have not done, as of 28 December 2026, is finish timing the film. It was logged and scored by the AI, and that is where most of the frame counts, distances, angles and durations in this paper come from. The AI’s own second look has already overturned parts of its first. I am now timing the ten moments the argument leans on most (Table A4). My timings are independent of the AI’s, but not blind, because I had read the paper first. Two of the ten are done, and one of them changed the text. Treat every other number taken from film as provisional.
 :::
 
 ## Tables {#tables}

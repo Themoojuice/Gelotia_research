@@ -137,14 +137,14 @@ def gap():
 
 
 def posture():
-    """Postures in the 16:33:35 clip, to scale, from analysis/courtship_2026-12-26/posture_163333.csv."""
-    seq = [("p", 0, 14.3, ""), ("v", 14.3, 17.7, "3"), ("p", 17.7, 32.7, ""), ("v", 32.7, 41.75, "9"), ("p", 41.75, 71.15, ""),
-           ("v", 71.15, 81.75, "11"), ("p", 81.75, 91.5, ""), ("v", 91.5, 103.05, "12"), ("p", 103.05, 109.3, ""), ("v", 109.3, 127.1, "18"),
-           ("r", 127.1, 128.5, ""), ("mm", 128.5, 175.5, "on her, 47")]
+    """Postures in the 16:33:35 clip, to scale, from the author's own timings of 28 December 2026 (Table A4)."""
+    seq = [("p", 0, 15, ""), ("v", 15, 17, "2"), ("p", 17, 33, ""), ("v", 33, 42, "9"), ("p", 42, 72, ""),
+           ("v", 72, 81, "9"), ("p", 81, 93, ""), ("v", 93, 102, "9"), ("p", 102, 110, ""), ("v", 110, 127, "17"),
+           ("r", 127, 128, ""), ("mm", 128, 175, "on her, 47")]
     pc = lambda s: f"{s / 1.755:.2f}%"
     bars = "".join(f'<i class="{c}" style="left:{pc(a)};width:{pc(z - a)};height:{26 + (z - a) * 3.4 if c == "v" else 26:.0f}px">{t}</i>' for c, a, z, t in seq)
     ticks = "".join(f'<span style="left:{pc(s)}">{s // 60}:{s % 60:02d}</span>' for s in (0, 30, 60, 90, 127, 175))
-    return (f'<div class="post" role="img" aria-label="Postures to scale. Five Vs of 3, 9, 11, 12 and 18 seconds, with palps up between them. He runs at 2:07 and is on her for 47 seconds.">{bars}</div>'
+    return (f'<div class="post" role="img" aria-label="Postures to scale. Five Vs of 2, 9, 9, 9 and 17 seconds, with palps up between them. He runs at 2:07 and is on her for 47 seconds.">{bars}</div>'
             f'<div class="ax">{ticks}</div>'
             '<div class="keyrow ch"><span><i style="background:var(--him)"></i>palps up</span><span><i style="background:#f3e6cf"></i>legs in a V, numbered in seconds</span>'
             '<span><i style="background:#8d6b9c"></i>the run</span></div>')
@@ -205,7 +205,7 @@ def blocks():
                         [("leap_1", "Sharp"), ("leap_2", "One thirtieth later"), ("leap_3", "A smear"), ("leap_4", "Bark")], 4)
     b["GAP"] = gap()
     b["FIG_MAP"] = fig("The climb, on a map of the trunk stitched from the film itself. Yellow is him, blue is her.", [("climb", "")], 1, cls="")
-    b["FIG_POSTURES"] = fig("The two postures, seen from directly behind him. The blurred shape ahead of him is her. The bars use the first of the two scorings; the second makes the third and fourth Vs equal.",
+    b["FIG_POSTURES"] = fig("The two postures, seen from directly behind him. The blurred shape ahead of him is her. The bars are my own timings, to the second.",
                             [("palps_up", "Palps up"), ("v", "The V")], 2, cls="bleed").replace("</div><figcaption", "</div>" + f'<div style="max-width:1180px;margin:16px auto 0;padding:0 20px">{posture()}</div>' + "<figcaption")
     b["FIG_MOUNT"] = fig("4:35:40 pm. He runs past, turns, and is on her. Each picture is a frame from the same unbroken shot.",
                          [("run", "The run"), ("turn", "The turn, 1.3 seconds later"), ("hold", "Nine seconds later"), ("hold2", "Still there")], 4) + \
@@ -247,7 +247,7 @@ WRONG = [
         ("What made him jump.", "Version 6.3 said it was not known what set off the male’s leap at 4:07 pm. It was my finger, by accident."),
         ("The orphans that hatched.", "The high female’s abandoned eggs seemed to have hatched without her. The photograph was of the orange girl’s nest."),
         ("The two-distance dance.", "The males were supposed to wave legs from far off and raise palps up close, and a captive male’s stillness was taken for part of the signal. The wild male raised his palps at both distances, and rocked them."),
-        ("The ever-longer V.", "Up to version 6.45, “each V is longer than the last”. A second scoring of the same film makes the third and fourth equal."),
+        ("The ever-longer V.", "“Each V is longer than the last”, said every draft up to version 6.45, on the computer’s timing. Mine makes the middle three equal."),
         ("Her waving.", "Taken for an answer to him. It runs at about the rate at which females swing their palps when nobody is there."),
         ("January 2025.", "Two clutches, and a male beside Sally on the silk. The dated photographs show one clutch, and never the two of them together."),
         ("The male of Christmas Eve 2024.", "He was a <i>Jacksonoides</i>."),
@@ -347,17 +347,17 @@ Small cricket, refused|Steve|31 Oct 2026|Notebook
 Small fly, ignored, then probably eaten overnight|Sally2|9 Nov 2026|Notebook"""
 
 
-A4 = """Moment|What is timed|By hand
-Tree 3, 26 December, 4:33 pm|The last run begins; he is on her; they are apart|To come
-The same clip|Start and end of each V|To come
-Tree 3, 26 December, 3:47 pm|Who moves first, when, and how long until the other goes|To come
-Tree 3, 23 December, 6:41 pm|How many spiders, how long in view, whether either walks, how far apart|To come
-Tree 3, 26 December, 3:56 pm|Her palps: strokes in the clip, together or in turn|To come
-Tree 4, 28 December, 12:47 pm|The other female’s palps: the same, for 20 seconds|To come
-Tree 3, 23 December, 6:32 pm|His turn on her silk: start, end, how far round|To come
-Tree 3, 26 December, 4:07 pm|His leap: when he leaves the bark, frames until he is gone|To come
-Captive male, undated|Both palps up; first one down|To come
-Captive female, 14 December, 5:55 pm|Her strike: when, frames to contact, whether her back feet leave the wall|To come"""
+A4 = """Moment|What is timed|By me|By the AI
+Tree 3, 26 December, 4:33 pm|The last run begins; he is on her; they are apart|2:07; 2:08; 2:55, so 47 s|2:07.1; 2:08.5; 2:55.5, so 47 s
+The same clip|Length of each V|2, 9, 9, 9 and 17 s (0:15–0:17, 0:33–0:42, 1:12–1:21, 1:33–1:42, 1:50–2:07)|First pass 3, 9, 11, 12 and 18 s; second pass 3, 9, 10, 10 and 17 s
+Tree 3, 26 December, 3:47 pm|Who moves first, when, and how long until the other goes|To come|Held back
+Tree 3, 23 December, 6:41 pm|How many spiders, how long in view, whether either walks, how far apart|To come|Held back
+Tree 3, 26 December, 3:56 pm|Her palps: strokes in the clip, together or in turn|To come|Held back
+Tree 4, 28 December, 12:47 pm|The other female’s palps: the same, for 20 seconds|To come|Held back
+Tree 3, 23 December, 6:32 pm|His turn on her silk: start, end, how far round|To come|Held back
+Tree 3, 26 December, 4:07 pm|His leap: when he leaves the bark, frames until he is gone|To come|Held back
+Captive male, undated|Both palps up; first one down|To come|Held back
+Captive female, 14 December, 5:55 pm|Her strike: when, frames to contact, whether her back feet leave the wall|To come|Held back"""
 
 
 def table(title, raw):

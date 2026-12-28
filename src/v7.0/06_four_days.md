@@ -93,7 +93,7 @@ I nearly went home three times. Each time I checked once more, and something was
 
 The last clip is one unbroken shot. He is directly behind her, within about a body length, and he has two postures.
 
-In the first, the **palps are up**, over the front of his head, front legs raised and bent. The palps rock from side to side together about once a second. That night I said he was holding them up [“like he’s in a … bank shoot-out”]{.fn}. In the second, the **palps drop** and the front legs go out dead straight in a wide **V**. He changes from one to the other in a few tenths of a second, and with the V he edges forward. When the palps go back up he gives back some of the ground, but not all of it. He does each five times. The film was scored twice, separately. One pass timed the Vs at 3 seconds, 9, 11, 12 and 18. The other made it 3, 9, 10, 10 and 17. They begin short and they end long.
+In the first, the **palps are up**, over the front of his head, front legs raised and bent. The palps rock from side to side together about once a second. That night I said he was holding them up [“like he’s in a … bank shoot-out”]{.fn}. In the second, the **palps drop** and the front legs go out dead straight in a wide **V**. He changes from one to the other in a few tenths of a second, and with the V he edges forward. When the palps go back up he gives back some of the ground, but not all of it. He does each five times. I timed the Vs myself: 2 seconds, then 9, 9 and 9, and then, at 1:50, he throws up the big one and holds it all the way to 2:07.
 
 {{FIG_POSTURES}}
 
@@ -105,8 +105,10 @@ Consider where he now is. He is standing on a seven-legged spider-eater who char
 
 {{FIG_MOUNT}}
 
-They hold like that for about 47 seconds. Then he jerks, and within about half a second they have burst apart and are gone from the picture. Whatever the truce was, it is over. Two and a half minutes later the camera finds them both on the trunk, well apart. He walks away, head down, and shows no display. She stands on the bark above.
+This is what I see when I go through it. He swivels over her head to face her tail, then reaches down with both palps, and seems to use them to shift her abdomen so that the left one can get to where it needs to be. Then come eleven clear pumps, each turning her abdomen a little. Then he goes still, both palps tucked under her, and seems to relax. The first pass through the film by computer reported no pumping, so somebody other than me should count.
+
+He is on her for 47 seconds. Then he jerks, and within about half a second they have burst apart and are gone from the picture. Whatever the truce was, it is over. Two and a half minutes later the camera finds them both on the trunk, well apart. He walks away, head down, and shows no display. She stands on the bark above.
 
 ::: {.key}
-**Was it a mating?** Very probably. One of his dark palps can be seen free. The other is hidden against her, so I cannot show that it was ever inserted. The mounting from behind, the turn and the roll of her abdomen all match mating in *Portia*, where a single palp stays engaged for a median of 42.5 seconds, and all the engagements in one encounter add up to a median of 100.5 (three species pooled; Jackson & Hallas 1986a: 465). So this one may have been complete, or cut short.
+**Was it a mating?** Very probably. I count eleven pumps, and I think the left palp was the one in use. But the point of contact is hidden under her, so I cannot show that it was ever inserted. The mounting from behind, the turn and the roll of her abdomen all match mating in *Portia*, where a single palp stays engaged for a median of 42.5 seconds, and all the engagements in one encounter add up to a median of 100.5 (three species pooled; Jackson & Hallas 1986a: 465). So this one may have been complete, or cut short.
 :::

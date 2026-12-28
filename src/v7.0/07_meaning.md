@@ -25,15 +25,17 @@ What I have not found anywhere in the subfamily, in words, photograph or film, i
 
 The captive male’s palps were steady and the wild male’s rocked, so height is what the two share. One of each is not a species. But two males, one in a box and one on a tree, doing the same odd thing is better than one.
 
-### The lengthening V {#vees}
+### The long V {#vees}
 
-The V itself is not new. *Cyrba* males hold up their front legs in one, although theirs leans in at the tips and his spread wide (Jackson & Hallas 1986b: 505–507). What caught the eye here was the timing. Three seconds, nine, eleven, twelve, eighteen. Lined up like that they look like a male finding out how far he can push it: she lets a short one pass, so he tries a longer one, and when eighteen seconds of it have brought no jaws, he goes.
+The V itself is not new. *Cyrba* males hold up their front legs in one, although theirs leans in at the tips and his spread wide (Jackson & Hallas 1986b: 505–507). What caught the eye here was the timing. Two seconds, nine, nine, nine, and then seventeen and a run.
+
+Earlier drafts said that each V was longer than the last, and a reviewer called it a male testing how far he could push his luck. It is a lovely idea, and my own stopwatch does not support it. Three nines in a row are not a ramp. What is left is odder: a male with a standard hold of about nine seconds, who on the fifth go does not let it down.
 
 ::: {.think}
 ### What I think
-A reviewer of the last draft called this risk-probing, and I hope that is right. It can be tested. If he is probing, a male should cut the V short when she moves, and start again from small.
+I wonder if he was reading some sign from her. Something made the last one different, and he was close enough by then to see or feel things that I could not. She is a blur in most of that shot, because the slice in focus is so thin and it was on him. Next time the focus goes on her.
 
-**The case against me.** It is one male on one afternoon. The third and fourth Vs are too close to separate, and one of the two scorings makes them equal. Five numbers fall roughly into that order by luck about once in sixty shuffles, which sounds better than it is, because the pattern was spotted first and the sum done afterwards. He was also getting closer all the time, so a longer V may only mean a nearer female, or a tired male.
+**The case against me.** One male, one afternoon, five Vs. He was also getting nearer all the time, so the long one may only have been the close one.
 :::
 
 ### Who was the dance for? {#dance}
