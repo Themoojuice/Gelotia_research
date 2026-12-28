@@ -2,11 +2,11 @@
 
 ### Her back {#her-back}
 
-Three times this pair was filmed at close quarters. On the 23rd she kept her face to him, and he ran. On Boxing Day at 3:47 she faced him, then charged him, and he ran. From 4:21 she kept her back to him, and he came all the way.
+Four times this pair was filmed at close quarters. On the 23rd she kept her face to him, and he ran. Half an hour later, with him on her nest, they faced each other and neither gave ground. On Boxing Day at 3:47 she faced him, then charged him, and he ran. From 4:21 she kept her back to him, and he came all the way.
 
 ::: {.think}
 ### What I think
-I first read a turned back as lack of interest. I now suspect it was the opposite: facing him holds him off, and turning away lets him come. If the female you are courting eats jumping spiders, there is a lot to be said for the end without the jaws. One female turning her back is a clue, not a law. Film a few *Gelotia* accepting a male face to face, and the idea is dead.
+I first read a turned back as lack of interest. I now suspect it was the opposite: facing him holds him off, and turning away lets him come. If the female you are courting eats jumping spiders, there is a lot to be said for the end without the jaws. The stand-off at the nest is a point against me: she faced him then, and he stayed put, though perhaps a male holding a nest has more to stay for. One female turning her back is a clue, not a law. Film a few *Gelotia* accepting a male face to face, and the idea is dead.
 :::
 
 *Portia* got there first. In *P. labiata* and *P. schultzi* females often faced away for some or all of a male’s approach, including females that went on to mate, although those females usually displayed with their front legs as he came. They charge, too: a sudden run that stops short of the other spider. It is one of a set of violent displays, with striking, ramming and leaping, and females of those two species that used them, or hunched their legs at the male, rarely mated afterwards. The paper gives no figure for charging alone. Females of *P. fimbriata* were more likely to walk out on a male or to go at him in these ways, and then grew more or less inactive as he made his last approach (Jackson & Hallas 1986a: 455–456, 460–461). A charge, then stillness. That is close to what happened on tree 3.

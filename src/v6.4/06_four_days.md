@@ -8,7 +8,7 @@ This is about two spiders who can both be recognised on film. She is the **orang
 
 ### Wednesday 23 December: the nest {#d23}
 
-At 10:34 in the morning her nest is empty. At 10:41 a male is on the bark beside it, with the dash.
+At 10:34 in the morning her nest is empty. Two and a half minutes later there is a male in the picture with it. He is on the lip of a hollow above, about seven body lengths from the bare silk, and so well hidden that the first log of the clip lost him after two seconds. Steadied against the bark, the film shows him there from beginning to end. By 10:41 the camera is close enough to read the dash.
 
 At 6:02 pm she is on her sheet, head up, and a male is above her. He makes one quick advance. He goes round to the other side. For the best part of a minute he works along the edge of the nest in short moves with long pauses, and she turns to keep her face to him the whole way, pale palps going up and down. He gets to about two body lengths. A second later he turns and runs down the trunk.
 
@@ -16,7 +16,13 @@ By 6:14 the nest is empty. At 6:22:33 there is a male on it.
 
 He turns on the silk to face one way and then another. He steps off twice and climbs back twice. From 6:29 he is on the sheet each time the nest is in view, and mostly still, head up in the middle of the silk. It is exactly the place and the posture of a guarding female. If you had walked past just then you would have said: there she is, on her nest. At 6:32 he turns through a full circle in about eight seconds. Twice the camera swings without a cut from him, on her nest, to her, beside it on the bark, and back to him.
 
-The last frame of him there is at 6:43:48. The next 34 seconds were not filmed. At 6:44:36 her legs are on the left edge, and five seconds later she is in the middle. He is next seen on the trunk, moving off in stops and starts.
+And once it does not need to swing. At 6:41:49 they are both in the shot. She is standing on the bark to the left of the wax, head down. He is on her silk, head up. They are four or five body lengths apart, not quite four centimetres, and each points at the other to within about ten degrees. The clip runs for 23 seconds and neither of them moves. She was on that same spot a minute and a half earlier, at 6:40:16, and probably still there at 6:43:21. She was not there at 6:36.
+
+Every log of this clip, until 28 December, listed one spider.
+
+{{FIG_STARE}}
+
+The last frame of him there is at 6:43:48. The next 34 seconds were not filmed. At 6:44:36 her legs are on the left edge of the nest, the side she had been standing on, and five seconds later she is in the middle. He is next seen on the trunk, moving off in stops and starts.
 
 From first sighting to last, he had held her house for 21 minutes and 15 seconds.
 
@@ -59,9 +65,13 @@ I remember her as never once turning to face him. The film says she did, here, a
 
 {{FIG_WAVE}}
 
-By 3:53 she was on bare bark with no male in frame, lifting her pale palps now and then. At 3:56 she was spreading and closing them, over and over, and sweeping her front legs. At 3:59 he was back, standing about two body lengths from where she had been at 3:47. She had gone.
+By 3:53 she was on bare bark with no male in frame, lifting her pale palps now and then. He had not gone far. I photographed him at 3:54:57 and again at 3:55:44, palps down, the dash just showing. The next picture on the phone, 19 seconds later, is of her. No single frame has them both, but nobody walks far around a tree in 19 seconds while changing spiders. Eight seconds after that portrait the film starts, and she is spreading and closing her palps, over and over, and sweeping her front legs.
 
-Then, at 4:07:36, a reminder of what kind of spider this is. A male on the trunk, palps tucked, is looking off to one side. For two frames he is sharp. In the next he is a smear. In the one after that there is only bark. He was gone inside about a fifteenth of a second. Where he landed, and what he was jumping at or away from, is out of the picture. It is almost certainly the same male, but I cannot make out the dash in this shot.
+{{FIG_PORTRAITS}}
+
+At 3:59 he was standing about two body lengths from where she had been at 3:47. She had gone.
+
+Then, at 4:07:36, a reminder of what kind of spider this is. A male on the trunk, palps tucked, is looking off to one side. For two frames he is sharp. In the next he is a smear. In the one after that there is only bark. He was gone inside about a fifteenth of a second. Where he landed is out of the picture. What he was jumping away from was me: I had just touched his leg. My finger is not in the frame, so you have only my word for that. It is almost certainly the same male, but I cannot make out the dash in this shot.
 
 {{FIG_LEAP}}
 

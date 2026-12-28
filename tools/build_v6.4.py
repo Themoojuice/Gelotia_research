@@ -173,6 +173,8 @@ def blocks():
     b["FIG_PREY"] = fig("Dinner. In the middle, the face of a young male *Jacksonoides* while he is being eaten; the female is just out of frame above. Right, a second before a strike and five seconds after it.",
                         [("prey_hopper", "Leafhopper, January 2025"), ("prey_face", "*Jacksonoides*, 2 December 2026".replace("*", "")), ("prey_strike", "Captive, 14 December 2026")], 3, ratio="4/3") + \
         fig("A wild female with a *Jacksonoides*, 29 November 2026. She holds it with the front of its body in her jaws.", [("prey.mp4", "")], 1, cls="")
+    b["FIG_WEB"] = fig("A female in somebody’s old web, Christmas Day 2026, 5:32 pm. Two crops of one photograph. I take her for a <i>Gelotia</i> at about 90%; the tree was not noted.",
+                       [("web_1", "Eight legs"), ("web_2", "The web around her")], 2, cls="", ratio="1")
     b["FIG_OCT"] = fig("A female at Site 1, 11 October 2026, over something reddish. It may be a large leafhopper. I cannot tell from the pictures, so it is not in Table A3.",
                        [("oct_female", "")], 1, cls="wide oct", ratio="3/2")
     b["FIG_MALES"] = fig("Pieces of a routine. A captive male, probably Harry, with both palps up; Harry on Sally2’s back, facing her tail, while she holds a fly whose red eye is at lower left; two wild males with no female in frame.",
@@ -180,6 +182,8 @@ def blocks():
         fig("The hold. Both palps stay up for about 11 seconds. Probably Harry; the filming date was not recorded.", [("harry.mp4", "")], 1, cls="")
     b["MARKS"] = fig("How to know them. Left, the orange girl on 15 December: yellow dots mark the three legs on her right. Right, the male on Boxing Day: the dash is circled, and there is none on the other side.",
                      [("marks_orange", "Three legs on the right"), ("marks_dash", "A dash by the right rear eye")], 2, cls="", ratio="1")
+    b["FIG_STARE"] = fig("6:41:53 pm, 23 December. Both of them, in one frame. She is ringed in blue, beside the planthopper’s wax; he is ringed in yellow, on her nest. That there are two spiders here I would put at 97%, and that she is the orange girl at 90%, from where she was before and after. Her missing leg cannot be counted at this size.",
+                         [("stare", "The whole scene"), ("stare_her", "Her, enlarged"), ("stare_him", "Him, enlarged")], 2, cls="wide stare", ratio="4/3").replace("<div><img", '<div style="grid-column:1/-1"><img', 1)
     b["FIG_TAKEOVER"] = fig("The evening of 23 December, frame by frame.",
                             [("t1802", "6:02 pm. She is on her nest"), ("t1806", "6:06. He is at its right edge"), ("t1822", "6:22. He is on it"),
                              ("t1832", "6:32. Turning on her silk"), ("t1844", "6:44. She is back"), ("t1846", "6:46. He is leaving")], 3, ratio="4/3") + \
@@ -188,9 +192,11 @@ def blocks():
                          [("wreck_before", "23 December, about 6:24 pm"), ("wreck_after", "25 December, about 5:12 pm")], 2, ratio="1.1")
     b["FIG_RUSH"] = fig("3:47:59 pm. She is ringed in blue, he in yellow. <span class=\"web\">The clip runs once at full speed and then again five times slower.</span>",
                         [("she_charges.mp4", ""), ("rush", "")], 1)
-    b["FIG_WAVE"] = fig("3:56 pm. Pale palps like bottle brushes, opening and closing. No male is in frame, and nothing shows whom it was for, if anyone.",
+    b["FIG_WAVE"] = fig("3:56 pm. Pale palps like bottle brushes, opening and closing. No male is in frame, though he had been photographed less than half a minute before she began. Nothing shows that it was for him.",
                         [("her_waving.mp4", "Ten seconds of it"), ("wave_1", "3:56:13"), ("wave_2", "3:56:21"), ("wave_3", "3:56:39")], 4, ratio="10/11")
-    b["FIG_LEAP"] = fig("4:07:36 pm. Four frames in a row, a thirtieth of a second apart. There is no scale in the shot, so I can give no speed.",
+    b["FIG_PORTRAITS"] = fig("Boxing Day, a few minutes before four. Him, him again, and her. His palps are down; the red between them is his jaws. Hers are the pale brushes.",
+                             [("p_him1", "3:54:57 pm"), ("p_him2", "3:55:44"), ("p_her", "3:56:03, the orange girl")], 3, ratio="1")
+    b["FIG_LEAP"] = fig("4:07:36 pm, just after I touched his leg. Four frames in a row, a thirtieth of a second apart. There is no scale in the shot, so I can give no speed.",
                         [("leap_1", "Sharp"), ("leap_2", "One thirtieth later"), ("leap_3", "A smear"), ("leap_4", "Bark")], 4)
     b["GAP"] = gap()
     b["FIG_MAP"] = fig("The climb, on a map of the trunk stitched from the film itself. Yellow is him, blue is her.", [("climb", "")], 1, cls="")
@@ -201,8 +207,10 @@ def blocks():
         fig("The courtship and the mounting, cut to 36 seconds. <span class=\"web\">The clock shows the time in the full shot.</span>", [("courtship.mp4", "")], 1)
     b["FIG_LAST"] = fig("The last visit, 27 December 2026. Three at home, one bare hollow, and one stranger.",
                         [("d27_low", "Tree 1, low, 1:22 pm"), ("d27_t4a", "Tree 4, first nest, 1:23"), ("d27_t4b", "Tree 4, second nest, 1:24"), ("d27_empty", "Tree 3, the orange girl’s hollow, 1:25"), ("d27_wanderer", "Tree 2, no nest, 1:34")], 5, ratio="1")
+    b["FIG_T4"] = fig("The first nest on tree 4, Christmas Day 2026, 5:35 pm. The mother is above, and about nine of her dark young are in the torn silk below. The pale thing among them, at lower right, is probably a cast skin or a spiderling that died in its moult.",
+                      [("t4_young", "")], 1, cls="")
     b["WRONG"] = wrong()
-    b["NEXT"] = md(NEXT).replace("<p>{{FIG_LAST}}</p>", b["FIG_LAST"])
+    b["NEXT"] = md(NEXT).replace("<p>{{FIG_LAST}}</p>", b["FIG_LAST"]).replace("<p>{{FIG_T4}}</p>", b["FIG_T4"])
     b["TABLES"] = tables()
     b["REFS"] = refs()
     return b
@@ -219,6 +227,7 @@ WRONG = [
         ("“She was alone in the last clip.”", "The male was in it, walking away down the trunk. The AI’s first log of Boxing Day missed him in several clips."),
         ("“Nothing came of that meeting.”", "Its first reading of the 3:47 pm clip. It went through the film too coarsely to catch a charge that lasts a sixth of a second."),
         ("“Her waving is not on film.”", "It is, four times."),
+        ("“He was alone on her nest.”", "At 6:41 pm on the 23rd she was in the same shot the whole time, standing on the bark and facing him. Every log missed her until 28 December."),
         ("“No behaviour in this clip.”", "The male’s leap at 4:07 pm is in it. It is over in a few frames, and the first pass stepped over them."),
     ]),
     ("What went into earlier drafts", [
@@ -227,6 +236,7 @@ WRONG = [
         ("Harry’s narrow escape.", "Earlier drafts had him dodge her lunge on 26 October and die later that day. The male in that film was probably somebody else."),
         ("Harry’s fly.", "The shiny red thing in the face of a captive male, probably Harry, was his own jaws."),
         ("The silk above the nest.", "It was planthopper wax."),
+        ("What made him jump.", "Version 6.3 said it was not known what set off the male’s leap at 4:07 pm. It was my finger."),
         ("The orphans that hatched.", "The high female’s abandoned eggs seemed to have hatched without her. The photograph was of the orange girl’s nest."),
         ("The two-distance dance.", "The males were supposed to wave legs from far off and raise palps up close, and a captive male’s stillness was taken for part of the signal. The wild male raised his palps at both distances, and rocked them."),
         ("January 2025.", "Two clutches, and a male beside Sally on the silk. The dated photographs show one clutch, and never the two of them together."),
@@ -242,13 +252,15 @@ def wrong():
 NEXT = """
 {{FIG_LAST}}
 
-**The orange girl** I did not find. Her old hollow on tree 3 was bare: the planthopper’s wax above it, a few threads, no spider, no eggs, no sac. She is not in anything I filmed that day, and neither is the male. That does not mean she had left. She is bark-coloured, the trunk is large, and these spiders have fooled me on the trunk before.
+**The orange girl** I did not find. Her old hollow on tree 3 was bare: the planthopper’s wax above it, a few threads, no spider, no eggs, no sac. She is not in anything I filmed that day, and neither is the male. By the 28th I had still not seen either of them since they walked off after the mating. That does not mean she had left. She is bark-coloured, the trunk is large, and these spiders have fooled me on the trunk before.
 
 At 11:12 on the night of the 26th I had written down a bet: she lays where they mated, and has done it by morning. I have conceded it. No egg sac turned up. But nor did she, so what I lost was the bet and not the argument: she may have laid somewhere I did not look. If she turns up with eggs, count from 4:35 pm on 26 December.
 
 **On tree 2, a metre away,** a small, plain, pinkish female was walking about in the open with no nest in sight. I thought I had found her. The film says no: this one has eight legs. The orange girl has seven, and a leg does not grow back overnight. So this is somebody else, and perhaps the very start of the story: small abdomen, no silk, no address yet. She may be the very young female I saw on the same tree on 17 December.
 
 **The first nest on tree 4** still had its mother. It was laid, by my best estimate, between 11 and 13 December, and some of its young were on bare bark on the 26th, 13 to 15 days later. By Molly’s clock that is about a week early. Either the clutch was laid sooner than I think, or the tear in the sheet, some time after the evening of the 23rd, let them out before they were ready. On the 27th the camera was too far off to count them. Not counted is not the same as gone.
+
+{{FIG_T4}}
 
 **The second nest on tree 4**, laid on 14–15 December, was still guarded, 12 to 13 days on.
 
@@ -356,7 +368,7 @@ HERO = """
 <div class="title"><div>
 <div><h1>She stays put</h1>
 <p class="sub">Nests, losses and one filmed courtship in the life of an Australian spider-eating jumping spider, <i>Gelotia</i> sp. (Araneae: Salticidae: Spartaeinae)</p>
-<p class="by">Brendan Watts, Cairns, Queensland<br>Working draft v6.4, 27 December 2026, with that day’s results. <a href="%s" style="color:#ffb27a">Draft v6.0</a> holds the full record.</p></div>
+<p class="by">Brendan Watts, Cairns, Queensland<br>Working draft v6.4, 28 December 2026. <a href="%s" style="color:#ffb27a">Draft v6.0</a> holds the full record.</p></div>
 <div><p class="tease">There are two jumping spiders in this picture. They are looking at each other.</p>
 <button id="show" type="button">Show me</button>
 <div class="close"><figure><img src="fig/hero_him.jpg" alt="The male, close up">Him, enlarged</figure><figure><img src="fig/hero_her.jpg" alt="The female, close up">Her, enlarged</figure></div>
@@ -379,7 +391,7 @@ def main():
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;0,800;1,400;1,700&family=Alegreya+Sans:ital,wght@0,400;0,700;0,800;1,400&display=swap">
 <link rel="stylesheet" href="style.css"></head><body>
 {HERO}<nav class="scroll" aria-label="Sections">{nav}</nav><main>{text}</main>
-<footer>Working draft v6.4. The facts are those of draft v6.0 as it stood early on 27 December 2026, with the last visit and later corrections added. The box with a dashed edge is still to be filled.</footer>
+<footer>Working draft v6.4. The facts are those of draft v6.0 as it stood early on 27 December 2026, with the last visit, the new film and photographs, and later corrections added. The box with a dashed edge is still to be filled.</footer>
 <script src="page.js"></script></body></html>"""
     (OUT / "index.html").write_text(page)
     shutil.copy(SRC / "style.css", OUT / "style.css")

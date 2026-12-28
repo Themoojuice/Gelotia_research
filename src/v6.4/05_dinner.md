@@ -6,7 +6,11 @@ The jumping spider you actually see on these trunks is *Jacksonoides queenslandi
 
 Look at the face in the middle picture. Those front eyes are made for picking out something exactly like her, and in Jackson’s laboratory they usually did. My film starts after the catch. How a slow lump of lichen got hold of that, I did not see.
 
-They also take leafhoppers, flies and, in captivity, a small spider caught on film. She faced it for at least 14 seconds, then struck, and contact came within about two frames of video. Meals are slow. A housefly took about two hours. Sally2 finished a 95-minute fly on 20 November ([“she looks so full now”]{.fn}), and laid six days later. My notes from 2025 also list orb-weavers and freshly hatched cicadas, and record these spiders plucking at other spiders’ webs. I have not photographed that. Table A3 has every record.
+They also take leafhoppers, flies and, in captivity, a small spider caught on film. She faced it for at least 14 seconds, then struck, and contact came within about two frames of video. Meals are slow. A housefly took about two hours. Sally2 finished a 95-minute fly on 20 November ([“she looks so full now”]{.fn}), and laid six days later. My notes from 2025 also list orb-weavers and freshly hatched cicadas, and record these spiders plucking at other spiders’ webs. Table A3 has every record.
+
+The plucking I have never caught on camera. The web I have. At 5:32 pm on Christmas Day 2026 I photographed a female hanging in a loose, dusty web of old silk. I did not note which tree. She has eight legs, so she is not the orange girl. Jackson’s two females from Sri Lanka lived like this, in webs that other spiders had made. I cannot say whose web this one was, whether anybody was still at home, or what she was doing there. She was not plucking and she was not eating. She was in it, and that is all the picture shows.
+
+{{FIG_WEB}}
 
 The manner depends on the meal. A fly she turns to soup and drinks. Another jumping spider, as I remember it, she simply eats, body and all. My notebook for 9 November has the same split, though it does not say what kind of spider: [“Sucked out fly”; “Chewed & swallowed spood”]{.fn}.
 
