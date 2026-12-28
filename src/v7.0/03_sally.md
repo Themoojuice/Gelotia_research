@@ -37,7 +37,7 @@ The wait can be long. The low female on tree 1 stayed at her hollow, gravid and 
 
 {{FIG_NESTS}}
 
-Two habits puzzle me. I have always found at least a few taut threads strung just clear of the bark above a clutch. They may be tripwires, or a fence, or neither. I have never seen a female react to one. They are not a local eccentricity, though. The Sri Lankan spider ran three or four heavy lines across her leaf above the sac, and she had the white tufts too (Jackson 1990a). A flat layer of eggs between sheets, with something strung across the top, may be older than either species.
+Two habits puzzle me. I have always found at least a few taut threads strung just clear of the bark above a clutch. They may be tripwires, or a fence, or neither. I have never seen a female react to one. They are not a local eccentricity, though. The Sri Lankan females each ran three or four heavy lines tightly across the leaf above the sac, and dotted the sac with white tufts (Jackson 1990a: 477–480). A *Phaeacius* on a palm trunk in the Andaman Islands had ten or twelve lines a few millimetres above hers, and mended one that broke. The person watching her did not know what they were for either, and suggested an alarm (John 2020).
 
 The other habit is a crumb. A settled female often has a bit of debris in front of her face, which I took for a possession of hers until the photographs were laid over one another. The crumb stays where it is from day to day. She is the part that moves.
 

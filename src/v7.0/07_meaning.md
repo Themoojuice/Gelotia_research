@@ -19,6 +19,8 @@ Not every relative is so quick about it. In *Brettus cingulatus* a male displaye
 
 Palps in courtship are not new. *Portia* males have the posture called “raised”: the first long segment points nearly straight up and the rest hangs folded against it, beside the jaws. Males of *P. labiata* and *P. schultzi* use it toward females, and males of those two and *P. fimbriata* toward rivals (Jackson & Hallas 1986a: 451, 460, fig. 30). Males of *Cyrba algerina* often raise theirs in a similar way at other males, and courting ones flutter them. *Brettus cingulatus* waves his alternately for about a second before he lifts his legs (Jackson & Hallas 1986b: 505, 510–512). *Neobrettus tibialis* males spread theirs, and two females facing each other may lift both palps until they meet in front of the face (Hou et al. 2026).
 
+Female *G. lanka* walk about circling theirs, and at the top of each circle the palps pass in front of the front eyes (Jackson 1990a: 476). So the reach is there in everyday life. The male stops at the top.
+
 What I have not found anywhere in the subfamily, in words, photograph or film, is palps held up above the eyes, or raised palps as a courting male’s main posture. For that you have to leave the family. Two wolf spiders of the genus *Pardosa* court with both palps standing erect above the head (Töpfer-Hofmann et al. 2000). In two other jumping spiders males raise their palps for a second or so when they fight (Lim & Li 2004; Wee et al. 2017).
 
 The captive male’s palps were steady and the wild male’s rocked, so height is what the two share. One of each is not a species. But two males, one in a box and one on a tree, doing the same odd thing is better than one.
@@ -44,7 +46,7 @@ Or not obviously. Her back was to him. Her eyes may not have been. Jumping spide
 
 She waved her pale palps on Boxing Day, and it is tempting to read that as her side of the conversation.
 
-Set beside the others, it looks ordinary. *Gelotia* females swing their palps as they walk about, with nobody there. In five that I filmed, a stroke comes every second and a half to three seconds, walking or standing. The Sri Lankan females did it once or twice a second, walking and pausing (Jackson 1990a). On Boxing Day the orange girl made a stroke every one and a half to five seconds. On 28 December a different female, alone in the picture on bare bark, managed about three in eleven seconds. Nothing in the timing sets the courtship apart from a stroll.
+Set beside the others, it looks ordinary. *Gelotia* females swing their palps as they walk about, with nobody there. In five that I filmed, a stroke comes every second and a half to three seconds, walking or standing. The Sri Lankan females did it too, in circles, once or twice a second for 2 to 10 seconds at a time, walking and pausing (Jackson 1990a: 476). On Boxing Day the orange girl made a stroke every one and a half to five seconds. On 28 December a different female, alone in the picture on bare bark, managed about three in eleven seconds. Nothing in the timing sets the courtship apart from a stroll.
 
 One evening does stand out. On 23 December, on her nest, with the male a few body lengths off, her palps went at one to two and a half strokes a second, in bursts of 5 to 12 seconds. If any of it was a message, I would look there, and I would guess that the message was “no”.
 
@@ -72,7 +74,7 @@ In Jackson’s laboratory the Sri Lankan spiders stalked *Jacksonoides* and rare
 
 ### The address {#bark}
 
-Jackson’s spiders laid on dead leaves hung in webs. Every wild nest I found, over three seasons, was on bark. The difference may be in the species, or only in where each of us looked. I looked at trunks. Two relatives nest on trunks as well: *Cocalus gibbosus*, also from Queensland, and *Holcolaetis*, which stands in the open over a flat, papery sac (Jackson 1990b; Richman & Jackson 1992).
+Jackson’s spiders laid on dead leaves hung in webs. Every wild nest I found, over three seasons, was on bark. The difference may be in the species, or only in where each of us looked. I looked at trunks. Jackson himself noted that spiders of this group typically lay on a sheet against rock, trunk or leaf (Jackson 1990a: 480), so bark is no surprise. Two relatives nest on trunks as well: *Cocalus gibbosus*, also from Queensland, and *Holcolaetis*, which stands in the open over a flat, papery sac (Jackson 1990b; Richman & Jackson 1992).
 
 Put the four trees together and one habit seems to run through all of it. She picks a hollow in the open and stays. So the things that eat eggs can find her, and most clutches fail. So she had better be quick to lay again, and she is. So a male who finds the hollow has found her, now or later. That is one reading of a small record, but each piece of it was seen on these trunks.
 

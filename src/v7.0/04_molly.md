@@ -38,7 +38,7 @@ The rest may be weather. Molly’s clutch averaged 28 °C. Nobody recorded the t
 
 **Torn away.** The orange girl’s nest was whole on the evening of 23 December and in scraps by the 25th. Nobody saw what did it. It is not one of the eight losses counted above: her young had probably moulted already, and nobody has shown there was a new clutch in it. What was lost was a nest. It gets its own chapter.
 
-**The one that was never a clutch.** On 11 November Sally2 made a small, misshapen sac and sat on it for eight days. Then she left it. When it was torn open on the 29th there was nothing in it. Either she built a nursery with nobody to put in it, or there were eggs and she ate them, which has been suspected in the related *Phaeacius* (John 2020). Nobody looked inside while it was fresh. A week later she laid a proper clutch, so whatever went wrong was not permanent.
+**The one that was never a clutch.** On 11 November Sally2 made a small, misshapen sac and sat on it for eight days. Then she left it. When it was torn open on the 29th there was nothing in it. Either she built a nursery with nobody to put in it, or there were eggs and she ate them. The one captive *Phaeacius* that laid for Jackson and Hallas (1986b) ate hers almost at once. Nobody looked inside while it was fresh. A week later she laid a proper clutch, so whatever went wrong was not permanent.
 
 ### The odds {#arithmetic}
 
