@@ -135,5 +135,5 @@ img[src$="climb.jpg"]{max-height:225mm;object-fit:contain;object-position:left}
 #gap{height:auto}
 table{font-size:9.5pt}.refs p{font-size:9.5pt}
 summary{list-style:none;font-size:14pt;break-after:avoid}
-footer{padding:2mm 17mm 0;max-width:none;font-size:9.5pt}.refs p{font-size:8.8pt;line-height:1.32;margin-top:0;margin-bottom:1.4mm}.oct>.g{max-width:112mm}.stare>.g{max-width:122mm;margin-left:auto;margin-right:auto}
+footer{padding:2mm 17mm 0;max-width:none;font-size:9.5pt}.refs p{font-size:8.8pt;line-height:1.32;margin-top:0;margin-bottom:1.4mm}.oct>.g{max-width:112mm}p{orphans:2;widows:2}.stare>.g{max-width:122mm;margin-left:auto;margin-right:auto}
 }
