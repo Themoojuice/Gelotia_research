@@ -3,7 +3,7 @@
 ::: {.abs}
 *Gelotia* are jumping spiders that eat other spiders. Most of what was known about how they live came from two females of one Sri Lankan species. From July 2024 to December 2026 I followed an unidentified Australian *Gelotia* near Cairns, Queensland, most of it on four neighbouring trees, with about 1,700 photographs and 203 video clips, and kept six animals indoors.
 
-One wild courtship was filmed up to the mounting. The male alternated two postures, palps held up above his eyes and front legs thrown out in a V, five times each, the first V for about 2 seconds, the next three for about 9 each and the last for 17. The female had charged him 48 minutes earlier. Now she faced away. He mounted her from behind and stayed on for about 47 seconds. Three days before, the same male had occupied her nest for 21 minutes.
+One wild courtship was filmed up to the mounting. The male alternated two postures, palps held up above his eyes and front legs thrown out in a V, five times each, the first V for about 2 seconds, the next three for about 9 each and the last for 17. The female had charged him 48 minutes earlier. Now she faced away. He mounted her from behind, made eleven quick pumping movements, and stayed on for about 47 seconds. Three days before, the same male had occupied her nest for 21 minutes.
 
 Females laid flat clutches in hollows of the bark, under a sheet of white silk, and guarded them. Indoors, at about 28 °C, one clutch hatched on day 9 and the first spiderling walked free on day 21. Another took 36 days. Wild females ate *Jacksonoides queenslandicus*, a sharp-eyed jumping spider that the Sri Lankan species rarely caught in the laboratory. Of nine wild clutches whose end is known, one produced spiderlings. The estimated loss was 5.5% of clutches a day (95% interval 2.4–10.7%). Hollows were used again after a loss, once within 26 to 29 days.
 
@@ -49,3 +49,4 @@ I met my first one in July 2024 and took it for an odd *Portia*. By the end of t
 **Meeting the animal.** Adults are flat, mottled and bark-coloured. Tell the sexes by the palps, the pair of short limbs beside the face. A female’s are pale and fluffy, like brushes. A male’s are solid and dark-tipped, like boxing gloves. They walk in a slow, drifting stop–start: a few uneven steps, a pause, a change of mind, a freeze. My note on a spiderling in 2024 says it walked [“like an Egyptian”]{.fn}.
 :::
 
+{{FIG_HABITUS}}

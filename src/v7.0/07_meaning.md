@@ -23,6 +23,8 @@ Female *G. lanka* walk about circling theirs, and at the top of each circle the 
 
 What I have not found anywhere in the subfamily, in words, photograph or film, is palps held up above the eyes, or raised palps as a courting male’s main posture. For that you have to leave the family. Two wolf spiders of the genus *Pardosa* court with both palps standing erect above the head (Töpfer-Hofmann et al. 2000). In two other jumping spiders males raise their palps for a second or so when they fight (Lim & Li 2004; Wee et al. 2017).
 
+{{FIG_ABOVE}}
+
 The captive male’s palps were steady and the wild male’s rocked, so height is what the two share. One of each is not a species. But two males, one in a box and one on a tree, doing the same odd thing is better than one.
 
 ### The long V {#vees}

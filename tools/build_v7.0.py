@@ -162,6 +162,8 @@ def pumps():
 def blocks():
     b = {}
     b["FIG_MAP0"] = fig("Where the names come from. Cairns stands for all my sites, whose exact places are withheld. Coastline from Natural Earth.", [("map", "")], 1, cls="")
+    b["FIG_HABITUS"] = fig("The animal. Above, a male, and all three are Scarface. Below, females: one from October with something in her jaws, a swollen one, and the orange girl. Adults are about 8 mm long. None of these pictures has a scale in it. I have no true side view of a female, so B and E do not match.",
+                         [("hab_m1", "Male, from above"), ("hab_m2", "Male, from the side"), ("hab_m3", "Male, from the front"), ("hab_f1", "Female, from above"), ("hab_f2", "Female, three-quarter view"), ("hab_f3", "Female, from the front")], 3, ratio="1")
     b["CAST"] = cast()
     b["FIG_SITE"] = fig("The whole of Site 1. Left, trees 1, 2 and 3 on 26 November 2026; the thin palm in front of tree 2 is not one of the four. Right, tree 4 on 27 December.",
                         [("site", ""), ("site_t4", "")], 2, ratio="3/2")
@@ -186,7 +188,7 @@ def blocks():
     b["FIG_PREY"] = fig("Dinner. In the middle, the face of a young male *Jacksonoides* while he is being eaten; the female is just out of frame above. Right, a second before a strike and five seconds after it; the prey was being offered with tweezers.",
                         [("prey_hopper", "Leafhopper, January 2025"), ("prey_face", "*Jacksonoides*, 2 December 2026".replace("*", "")), ("prey_strike", "Captive, 14 December 2026")], 3, ratio="4/3") + \
         fig("A wild female with a *Jacksonoides*, 29 November 2026. She holds it with the front of its body in her jaws.", [("prey.mp4", "")], 1, cls="")
-    b["FIG_WEB"] = fig("A female in somebody’s old web, Christmas Day 2026, 5:32 pm. Two crops of one photograph. I take her for a <i>Gelotia</i> at about 90%; the tree was not noted.",
+    b["FIG_WEB"] = fig("A female in somebody’s old web, Christmas Day 2026, 5:32 pm. Two crops of one photograph. I take her for a <i>Gelotia</i> at about 95%; the tree was not noted.",
                        [("web_1", "Eight legs"), ("web_2", "The web around her")], 2, cls="", ratio="1")
     b["FIG_OCT"] = fig("A female at Site 1, 11 October 2026, over something reddish. It may be a large leafhopper. I cannot tell from the pictures, so it is not in Table A3.",
                        [("oct_female", "")], 1, cls="wide oct", ratio="3/2")
@@ -221,6 +223,7 @@ def blocks():
     b["FIG_PUMPS"] = fig("Eleven pumps in 3.6 seconds, then stillness. <span class=\"web\">The film is at quarter speed and starts with his run.</span> Three pairs of frames, at rest and in mid-pump; the blur is speed. Below, each bar is one pump, from 2:11.20 to 2:14.80 in the shot.",
                          [("pumps.mp4", "A quarter of full speed"), ("pump_1", "2:11.13, at rest"), ("pump_2", "2:11.40, a pump"), ("pump_3", "2:12.10, at rest"), ("pump_4", "2:12.20, a pump"), ("pump_5", "2:13.27, at rest"), ("pump_6", "2:13.37, a pump")], 3,
                          ratio="1.06").replace("</div><figcaption", "</div>" + pumps() + "<figcaption")
+    b["FIG_ABOVE"] = fig("Above the eyes. A captive male in profile, probably Harry, with both palps up: the two dark clubs at upper left are higher than anything else on him. A frame of film, date not recorded.", [("above_side", "")], 1, cls="")
     b["FIG_LAST"] = fig("The afternoon of 27 December 2026. Three at home, one bare hollow, and one stranger.",
                         [("d27_low", "Tree 1, low, 1:22 pm"), ("d27_t4a", "Tree 4, first nest, 1:23"), ("d27_t4b", "Tree 4, second nest, 1:24"), ("d27_empty", "Tree 3, the orange girl’s hollow, 1:25"), ("d27_wanderer", "Tree 2, no nest, 1:34")], 5, ratio="1")
     b["FIG_T4"] = fig("The first nest on tree 4, Christmas Day 2026, 5:35 pm. The mother is above, and about nine of her dark young are in the torn silk below. The pale thing among them, at lower right, is probably a cast skin or a spiderling that died in its moult.",

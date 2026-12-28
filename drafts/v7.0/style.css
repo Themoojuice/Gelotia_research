@@ -133,7 +133,7 @@ figcaption{max-width:none}.t{font-size:9.5pt}
 .stills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
 .film:has(+*):not(:has(.stills)){display:none}
 .g:has(.film+*+*+*){grid-template-columns:repeat(3,minmax(0,1fr))}
-img[src$="climb.jpg"]{max-height:225mm;object-fit:contain;object-position:left}
+img[src$="map.jpg"]{max-width:118mm}img[src$="climb.jpg"]{max-height:225mm;object-fit:contain;object-position:left}
 #gap{height:auto}
 table{font-size:9.5pt}th,td{padding-top:5px;padding-bottom:5px}.refs p{font-size:9.5pt}
 summary{list-style:none;font-size:14pt;break-after:avoid}
