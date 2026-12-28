@@ -33,7 +33,7 @@ Earlier drafts said that each V was longer than the last, and a reviewer called 
 
 ::: {.think}
 ### What I think
-I wonder if he was reading some sign from her. Something made the last one different, and he was close enough by then to see or feel things that I could not. She is a blur in most of that shot, because the slice in focus is so thin and it was on him. Next time the focus goes on her.
+I wonder if he was reading some sign from her while he held it. It is a pity the slice in focus was so thin, because we cannot see much of her in the clip.
 
 **The case against me.** One male, one afternoon, five Vs. He was also getting nearer all the time, so the long one may only have been the close one.
 :::
