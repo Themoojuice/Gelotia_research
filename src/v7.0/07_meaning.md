@@ -27,7 +27,7 @@ The captive male’s palps were steady and the wild male’s rocked, so height i
 
 ### The lengthening V {#vees}
 
-Three seconds, nine, eleven, twelve, eighteen. Lined up like that they look like a male finding out how far he can push it: she lets a short one pass, so he tries a longer one, and when eighteen seconds of it have brought no jaws, he goes.
+The V itself is not new. *Cyrba* males hold up their front legs in one, although theirs leans in at the tips and his spread wide (Jackson & Hallas 1986b: 505–507). What caught the eye here was the timing. Three seconds, nine, eleven, twelve, eighteen. Lined up like that they look like a male finding out how far he can push it: she lets a short one pass, so he tries a longer one, and when eighteen seconds of it have brought no jaws, he goes.
 
 ::: {.think}
 ### What I think
