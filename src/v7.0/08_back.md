@@ -28,7 +28,9 @@ The story ends there. The rest is for anyone who wants to check it.
 
 I do not know, and nothing above depends on it. It is a *Gelotia* by its overall form, its palps and its large posterior median eyes, which separate it at a glance from the *Jacksonoides* on the same trunks.
 
-*G. robusta* Wanless, 1984 has the same large eyes and has been collected near Cairns. My males’ palps share its round tegulum and its unforked tibial apophysis, but those are weak characters, and my views are not strictly standard. The undescribed Kuranda species (“*Mintonia* sp.” of Davies & Żabka 1989) also has large middle eyes, and its male has never been described. The published character that separates the two is in the ducts of the female, and I have no female specimen. A DNA barcode could show whether my sites hold one species. It could not supply a name.
+*G. robusta* Wanless, 1984 has the same large eyes. It was described from one male, from Keravat in New Britain, and one male and one female have been collected near Cairns (Wanless 1984; Patoleta & Żabka 2020). My males’ palps share its round tegulum and its unforked tibial apophysis, but those are weak characters, and my views are not strictly standard. The undescribed Kuranda species (“*Mintonia* sp.” of Davies & Żabka 1989) also has large middle eyes, and its male has never been described. The published character that separates the two is in the ducts of the female, and I have no female specimen. A DNA barcode could show whether my sites hold one species. It could not supply a name.
+
+Its place among the other spider-eaters is better known. DNA groups *Gelotia* with *Brettus*, *Neobrettus* and *Meleon*, with *Portia* and *Cyrba* close by, and *Cocalus* the next relative out (Maddison et al. 2014: 79). Those are the spiders I have compared it with.
 
 ## What would make you doubt this {#limits}
 
