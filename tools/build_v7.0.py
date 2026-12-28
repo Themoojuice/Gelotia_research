@@ -150,6 +150,14 @@ def posture():
             '<span><i style="background:#8d6b9c"></i>the run</span></div>')
 
 
+def pumps():
+    """The eleven pumps in the 16:33:35 clip, seconds after 2:10, timed frame by frame at 30 frames a second."""
+    at = [1.20, 1.40, 1.64, 1.90, 2.20, 2.53, 2.93, 3.37, 3.80, 4.30, 4.80]
+    bars = "".join(f'<i style="left:{t * 10:.1f}%"></i>' for t in at)
+    ticks = "".join(f'<span style="left:{s * 10}%">2:{10 + s}</span>' for s in range(0, 11, 2))
+    return f'<div class="pumps" role="img" aria-label="Eleven pumps between 2:11.2 and 2:14.8, closest together at the start, and none after">{bars}</div><div class="ax pax">{ticks}</div>'
+
+
 # ---------------------------------------------------------------- figures
 def blocks():
     b = {}
@@ -210,6 +218,9 @@ def blocks():
     b["FIG_MOUNT"] = fig("4:35:40 pm. He runs past, turns, and is on her. Each picture is a frame from the same unbroken shot.",
                          [("run", "The run"), ("turn", "The turn, 1.3 seconds later"), ("hold", "Nine seconds later"), ("hold2", "Still there")], 4) + \
         fig("The courtship and the mounting, cut to 36 seconds. <span class=\"web\">The clock shows the time in the full shot.</span>", [("courtship.mp4", "")], 1)
+    b["FIG_PUMPS"] = fig("Eleven pumps in 3.6 seconds, then stillness. Three pairs of frames, at rest and in mid-pump; the blur is speed. Below, each bar is one pump, from 2:11.20 to 2:14.80 in the shot.",
+                         [("pump_1", "2:11.13, at rest"), ("pump_2", "2:11.40, a pump"), ("pump_3", "2:12.10, at rest"), ("pump_4", "2:12.20, a pump"), ("pump_5", "2:13.27, at rest"), ("pump_6", "2:13.37, a pump")], 3,
+                         ratio="1.06").replace("</div><figcaption", "</div>" + pumps() + "<figcaption")
     b["FIG_LAST"] = fig("The afternoon of 27 December 2026. Three at home, one bare hollow, and one stranger.",
                         [("d27_low", "Tree 1, low, 1:22 pm"), ("d27_t4a", "Tree 4, first nest, 1:23"), ("d27_t4b", "Tree 4, second nest, 1:24"), ("d27_empty", "Tree 3, the orange girl’s hollow, 1:25"), ("d27_wanderer", "Tree 2, no nest, 1:34")], 5, ratio="1")
     b["FIG_T4"] = fig("The first nest on tree 4, Christmas Day 2026, 5:35 pm. The mother is above, and about nine of her dark young are in the torn silk below. The pale thing among them, at lower right, is probably a cast skin or a spiderling that died in its moult.",
@@ -233,6 +244,7 @@ WRONG = [
     ]),
     ("What the computer got wrong", [
         ("“She was alone in the last clip.”", "The male was in it, walking away down the trunk. The AI’s first log of Boxing Day missed him in several clips."),
+        ("“No pumping seen.”", "There are eleven pumps. The AI had looked only at a stretch that begins 23 seconds after the last of them."),
         ("“Nothing came of that meeting.”", "Its first reading of the 3:47 pm clip. It went through the film too coarsely to catch a charge that lasts a sixth of a second."),
         ("“Her waving is not on film.”", "It is, four times."),
         ("“He was alone on her nest.”", "At 6:41 pm on the 23rd she was in the same shot the whole time, standing on the bark and facing him. Every log missed her until 28 December."),
@@ -349,7 +361,8 @@ Small fly, ignored, then probably eaten overnight|Sally2|9 Nov 2026|Notebook"""
 
 A4 = """Moment|What is timed|By me|By the AI
 Tree 3, 26 December, 4:33 pm|The last run begins; he is on her; they are apart|2:07; 2:08; 2:55, so 47 s|2:07.1; 2:08.5; 2:55.5, so 47 s
-The same clip|Length of each V|2, 9, 9, 9 and 17 s (0:15–0:17, 0:33–0:42, 1:12–1:21, 1:33–1:42, 1:50–2:07)|First pass 3, 9, 11, 12 and 18 s; second pass 3, 9, 10, 10 and 17 s
+The same clip|Pumps while he is on her|Eleven|None on the first pass; eleven when looked at again, knowing my count
+The same clip|Length of each V|2, 9, 9, 9 and 17 s (0:15–0:17, 0:33–0:42, 1:12–1:21, 1:33–1:42, 1:50–2:07)|First pass 3, 9, 11, 12 and 18 s; second and third 3, 9, 10, 10 and 17 s
 Tree 3, 26 December, 3:47 pm|Who moves first, when, and how long until the other goes|To come|Held back
 Tree 3, 23 December, 6:41 pm|How many spiders, how long in view, whether either walks, how far apart|To come|Held back
 Tree 3, 26 December, 3:56 pm|Her palps: strokes in the clip, together or in turn|To come|Held back

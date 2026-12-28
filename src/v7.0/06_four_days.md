@@ -105,10 +105,14 @@ Consider where he now is. He is standing on a seven-legged spider-eater who char
 
 {{FIG_MOUNT}}
 
-This is what I see when I go through it. He swivels over her head to face her tail, then reaches down with both palps, and seems to use them to shift her abdomen so that the left one can get to where it needs to be. Then come eleven clear pumps, each turning her abdomen a little. Then he goes still, both palps tucked under her, and seems to relax. The first pass through the film by computer reported no pumping, so somebody other than me should count.
+This is what I see when I go through it. He swivels over her head to face her tail, then reaches down with both palps, and seems to use them to shift her abdomen so that the left one can get to where it needs to be. Then come eleven clear pumps, each turning her abdomen a little. Then he goes still, both palps tucked under her, and seems to relax.
 
-He is on her for 47 seconds. Then he jerks, and within about half a second they have burst apart and are gone from the picture. Whatever the truce was, it is over. Two and a half minutes later the camera finds them both on the trunk, well apart. He walks away, head down, and shows no display. She stands on the bark above.
+The computer’s first pass through this film reported no pumping at all. Sent back to go through it frame by frame, it also found eleven: all of them inside 3.6 seconds, five a second at the start and two a second at the end. For the next forty seconds there is next to no movement at all.
+
+{{FIG_PUMPS}}
+
+He is on her for 47 seconds. Then he jerks, and in about six tenths of a second they have burst apart and are gone from the picture. Whatever the truce was, it is over. Two and a half minutes later the camera finds them both on the trunk, well apart. He walks away, head down, and shows no display. She stands on the bark above.
 
 ::: {.key}
-**Was it a mating?** Very probably. I count eleven pumps, and I think the left palp was the one in use. But the point of contact is hidden under her, so I cannot show that it was ever inserted. The mounting from behind, the turn and the roll of her abdomen all match mating in *Portia*, where a single palp stays engaged for a median of 42.5 seconds, and all the engagements in one encounter add up to a median of 100.5 (three species pooled; Jackson & Hallas 1986a: 465). So this one may have been complete, or cut short.
+**Was it a mating?** Very probably. There are the eleven pumps, and I think the left palp was the one in use. The film puts that at about 75%. But the point of contact is hidden under her, so I cannot show that it was ever inserted. On his way over, his front legs flick quickly across her abdomen, which may be tapping or may only be footwork. *Portia* males tap and stroke at that stage (Jackson & Hallas 1986a: 459). The mounting from behind, the turn and the roll of her abdomen all match mating in *Portia*, where a single palp stays engaged for a median of 42.5 seconds, and all the engagements in one encounter add up to a median of 100.5 (three species pooled; Jackson & Hallas 1986a: 465). So this one may have been complete, or cut short.
 :::

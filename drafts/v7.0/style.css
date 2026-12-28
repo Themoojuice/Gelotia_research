@@ -91,6 +91,7 @@ svg text{font:15px 'Alegreya Sans',sans-serif;fill:var(--ink)}
 .post{position:relative;height:92px}.post i{position:absolute;bottom:0;border-left:1px solid var(--bark);background:var(--him);font:700 15px/26px 'Alegreya Sans',sans-serif;text-align:center;color:#1d1610;white-space:nowrap}
 .post i.v{background:#f3e6cf}.post i.r{background:#8d6b9c}.post i.mm{background:var(--her)}
 .post+.ax{margin-top:4px}.post+.ax span{transform:translateX(-50%)}.post+.ax span:first-child{transform:none}.post+.ax span:last-child{transform:translateX(-100%)}
+.pumps{position:relative;height:40px;margin-top:18px;border-bottom:1px solid var(--soft)}.pumps i{position:absolute;bottom:0;width:5px;height:34px;background:var(--him)}.pax{margin-top:4px}.pax span{transform:translateX(-50%)}.pax span:first-child{transform:none}.pax span:last-child{transform:translateX(-100%)}
 .gap{font:17px/1.5 'Alegreya Sans',sans-serif;border:2px dashed var(--orange);border-radius:6px;padding:14px 20px;margin-top:22px;margin-bottom:26px}.gap>:last-child{margin-bottom:0}
 .stills{display:none}
 
