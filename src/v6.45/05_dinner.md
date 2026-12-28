@@ -20,7 +20,7 @@ The relationship runs both ways. On 24 November, by my observation, a male *Jack
 
 ## The males {#males}
 
-Females can be found again because they sit still. Males are met by accident. Adult males turn up on 18 of the 101 days with a wild record, in eight months of the year. The three I kept in 2026 were all dead by 8 December.
+Females can be found again because they sit still. Males are met by accident. Adult males turn up on 18 of the 102 days with a wild record, in eight months of the year. The three I kept in 2026 were all dead by 8 December.
 
 **Harry** courted Sally2 in October. In the longest film of the display a captive male raises both palps above the front of his head and holds them there for about 11 seconds without a break. That is probably Harry. The film carries no date, and I kept more than one male, so I cannot prove it. A second captive male, probably not Harry, did the same on another clip with a leg lifted over his back. For a moment a flat brown spider becomes a tall, angular one.
 

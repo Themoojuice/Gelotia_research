@@ -1,6 +1,6 @@
 ## The short version {#short}
 
-*Gelotia* are jumping spiders that eat other spiders. Twelve species are named. Almost everything known about how any of them lives came from two females from Sri Lanka, watched in the forest and then in a laboratory, and a handful of laboratory tests. From July 2024 to December 2026 I followed one Australian species near Cairns, most of it on four neighbouring trees, with a phone, a macro lens, a notebook and about 1,700 photographs and 200 video clips.
+*Gelotia* are jumping spiders that eat other spiders. Twelve species are named. Almost everything known about how any of them lives came from two females from Sri Lanka, watched in the forest and then in a laboratory, and a handful of laboratory tests. From July 2024 to December 2026 I followed one Australian species near Cairns, most of it on four neighbouring trees, with a phone, a macro lens, a notebook and about 1,700 photographs and 203 video clips.
 
 What came out of it, in order of how much I would bet on it:
 

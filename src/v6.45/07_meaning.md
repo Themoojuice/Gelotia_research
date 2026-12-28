@@ -19,6 +19,8 @@ I used to think the raised palps were a long-range signal, made for a female who
 
 Or not obviously. Her back was to him. Her eyes may not have been. Jumping spiders have eyes at the back of the head, and in one species that has been tested the rearmost pair alone covers about 260° and detects movement, although it seldom made the spider turn round (De Agrò et al. 2024). *Gelotia* has never been tested, as far as I know. Her own abdomen may have hidden part of him. And a phone cannot hear what he may have been tapping into the bark.
 
+Her own waving is harder still. It is tempting to read it as an answer to him. But on 28 December another female, with eight legs, stood on bare bark, on tree 4 by the phone’s GPS, and opened and closed her palps in the same way, about three times in eleven seconds, with no other spider in the picture. She may have been signalling to someone out of shot, or to the phone. Or this may be something females do while they look about.
+
 ### Why stand on her nest? {#why-nest}
 
 In *Stegodyphus lineatus* a late male may try to remove a female’s egg sac, so that she lays again and uses his sperm for some of the eggs (Schneider & Lubin 1997). If Scarface also wrecked the nest, as I believe, tree 3 begins to look like that. But no eggs were seen in it, and her young had probably moulted by then.
@@ -47,7 +49,7 @@ These spiders are very hard to see. They fooled me on the trunk, they fooled a c
 
 ## What happens next {#next}
 
-This paper stops in the middle of a season. I went back once more, early in the afternoon of 27 December, and filmed the nests again.
+This paper stops in the middle of a season. I went back early in the afternoon of 27 December, and again on the 28th, and filmed the nests.
 
 {{NEXT}}
 

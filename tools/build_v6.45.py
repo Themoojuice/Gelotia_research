@@ -77,7 +77,7 @@ def cast():
 
 
 # ---------------------------------------------------------------- season chart, days counted from 28 October 2026
-SPAN = 61
+SPAN = 62
 
 
 def day(month, d):
@@ -87,8 +87,8 @@ def day(month, d):
 def season():
     B, H, D, Y = "", "h", "d", "y"
     rows = [
-        ("Low female, tree 1", [(H, day(10, 30.7), day(10, 31.5)), (H, day(11, 26.8), day(11, 29.6)), (B, day(11, 29.6), day(12, 16)), (D, day(12, 23.4), day(12, 27.6))],
-         [("×", day(10, 31.7)), ("×", day(12, 16.8))], "Bitten open within a day. Torn off, 15–17 December. A third sheet by 23 December, eggs not seen. She was on it on the 27th."),
+        ("Low female, tree 1", [(H, day(10, 30.7), day(10, 31.5)), (H, day(11, 26.8), day(11, 29.6)), (B, day(11, 29.6), day(12, 16)), (D, day(12, 23.4), day(12, 28.6))],
+         [("×", day(10, 31.7)), ("×", day(12, 16.8))], "Bitten open within a day. Torn off, 15–17 December. A third sheet by 23 December, eggs not seen. She was on it on the 28th."),
         ("High female, tree 1", [(H, day(11, 18), day(11, 20)), (B, day(11, 20), day(12, 2.6))], [("×", day(12, 2.8))],
          "She was gone from 29 November. Ants opened it on 2 December."),
         ("Tree 2 female", [(B, day(11, 24.7), day(11, 26.7)), (D, day(11, 26.7), day(12, 4))], [("×", day(12, 4.6))],
@@ -96,9 +96,9 @@ def season():
         ("Orange girl, tree 3", [(H, day(11, 26.7), day(11, 30.7)), (B, day(11, 30.7), day(12, 12.6)), (Y, day(12, 12.6), day(12, 19.6)), (D, day(12, 19.6), day(12, 25))],
          [("♂", day(12, 23.7)), ("♂", day(12, 26.6))], "Young seen 12 December, only skins by the 19th. A male on the nest 23 December, scraps by the 25th, mounted on the 26th."),
         ("Knob girl, tree 3", [(B, day(12, 9), day(12, 12))], [("×", day(12, 12.5))], "White silk by 10 December, eggs not seen. The knob fell 11–12 December."),
-        ("Tree 4, first nest", [(H, day(12, 11), day(12, 13)), (B, day(12, 13), day(12, 25.7)), (Y, day(12, 25.7), day(12, 26.7)), (D, day(12, 26.7), day(12, 27.6))], [],
-         "At least 12 dark young on 25 December. Mother still there on the 27th, young not countable."),
-        ("Tree 4, second nest", [(H, day(12, 14.8), day(12, 15.8)), (B, day(12, 15.8), day(12, 27.6))], [], "Laid 14–15 December. Still guarded on the 27th."),
+        ("Tree 4, first nest", [(H, day(12, 11), day(12, 13)), (B, day(12, 13), day(12, 25.7)), (Y, day(12, 25.7), day(12, 26.7)), (D, day(12, 26.7), day(12, 28.6))], [],
+         "At least 12 dark young on 25 December. Mother still there on the 28th, young not seen."),
+        ("Tree 4, second nest", [(H, day(12, 14.8), day(12, 15.8)), (B, day(12, 15.8), day(12, 27.6)), (D, day(12, 27.6), day(12, 28.6))], [], "Laid 14–15 December. Guarded on the 27th. Sheet whole on the 28th, nobody on it."),
         ("Molly, indoors", [(B, day(11, 24), day(12, 3.7)), (Y, day(12, 3.7), day(12, 15.3))], [], "Hatching on day 9. First spiderling free on day 21."),
         ("Sally2, indoors", [(B, day(11, 26.9), day(11, 29.7)), (D, day(11, 29.7), day(12, 22))], [("○", day(11, 11.3))], "Made a small, misshapen sac on 11 November, sat on it until the 19th, and left it. It was empty. Laid the night of 26 November. A ragged, empty-looking sheet by 22 December."),
     ]
@@ -117,7 +117,7 @@ def season():
             '<span><i></i>eggs in the nest</span><span><i style="background:var(--ink)"></i>hatched young in the nest</span>'
             '<span><i style="background:none;border:1.5px dashed var(--her)"></i>contents unknown</span><span><b>×</b> nest lost</span><span><b>○</b> empty sac, no eggs</span>'
             '<span><b style="color:var(--him)">♂</b> male with her or on her nest</span></div>'
-            f"<figcaption><b>Figure {number}.</b> One season on four trees, 28 October to 27 December 2026, with the two captives below. "
+            f"<figcaption><b>Figure {number}.</b> One season on four trees, 28 October to 28 December 2026, with the two captives below. "
             "Vertical lines are a week apart. Every × here is a nest; whether each still held eggs is in the notes.</figcaption></figure>")
 
 
@@ -205,12 +205,15 @@ def blocks():
     b["FIG_MOUNT"] = fig("4:35:40 pm. He runs past, turns, and is on her. Each picture is a frame from the same unbroken shot.",
                          [("run", "The run"), ("turn", "The turn, 1.3 seconds later"), ("hold", "Nine seconds later"), ("hold2", "Still there")], 4) + \
         fig("The courtship and the mounting, cut to 36 seconds. <span class=\"web\">The clock shows the time in the full shot.</span>", [("courtship.mp4", "")], 1)
-    b["FIG_LAST"] = fig("The last visit, 27 December 2026. Three at home, one bare hollow, and one stranger.",
+    b["FIG_LAST"] = fig("The afternoon of 27 December 2026. Three at home, one bare hollow, and one stranger.",
                         [("d27_low", "Tree 1, low, 1:22 pm"), ("d27_t4a", "Tree 4, first nest, 1:23"), ("d27_t4b", "Tree 4, second nest, 1:24"), ("d27_empty", "Tree 3, the orange girl’s hollow, 1:25"), ("d27_wanderer", "Tree 2, no nest, 1:34")], 5, ratio="1")
     b["FIG_T4"] = fig("The first nest on tree 4, Christmas Day 2026, 5:35 pm. The mother is above, and about nine of her dark young are in the torn silk below. The pale thing among them, at lower right, is probably a cast skin or a spiderling that died in its moult.",
                       [("t4_young", "")], 1, cls="")
+    b["FIG_28"] = fig("The last visit, 28 December 2026. The bark in the fourth picture is probably where the young sat three days earlier. The two frames at the bottom right are the same female, two seconds apart, spreading her palps, with no other spider in the picture.",
+                      [("d28_low", "Tree 1, low, 12:35 pm. The small divisions are millimetres"), ("d28_t4b", "Tree 4, second nest, 12:44. Nobody on it"), ("d28_t4a", "Tree 4, first nest, 12:44. The mother"),
+                       ("d28_bark", "The same nest, 12:45. No young"), ("d28_w1", "Tree 4, bare bark, 12:47:15"), ("d28_w2", "12:47:17")], 3, ratio="16/9")
     b["WRONG"] = wrong()
-    b["NEXT"] = md(NEXT).replace("<p>{{FIG_LAST}}</p>", b["FIG_LAST"]).replace("<p>{{FIG_T4}}</p>", b["FIG_T4"])
+    b["NEXT"] = md(NEXT).replace("<p>{{FIG_LAST}}</p>", b["FIG_LAST"]).replace("<p>{{FIG_T4}}</p>", b["FIG_T4"]).replace("<p>{{FIG_28}}</p>", b["FIG_28"])
     b["TABLES"] = tables()
     b["REFS"] = refs()
     return b
@@ -252,21 +255,23 @@ def wrong():
 NEXT = """
 {{FIG_LAST}}
 
-**The orange girl** I did not find. Her old hollow on tree 3 was bare: the planthopper’s wax above it, a few threads, no spider, no eggs, no sac. She is not in anything I filmed that day, and neither is the male. By the 28th I had still not seen either of them since they walked off after the mating. That does not mean she had left. She is bark-coloured, the trunk is large, and these spiders have fooled me on the trunk before.
+**The orange girl** I did not find. Her old hollow on tree 3 was bare: the planthopper’s wax above it, a few threads, no spider, no eggs, no sac. She is not in anything I filmed on either day, and neither is Scarface. I have not seen them since they walked off after the mating. That does not mean she had left. She is bark-coloured, the trunk is large, and these spiders have fooled me on the trunk before.
 
 At 11:12 on the night of the 26th I had written down a bet: she lays where they mated, and has done it by morning. I have conceded it. No egg sac turned up. But nor did she, so what I lost was the bet and not the argument: she may have laid somewhere I did not look. If she turns up with eggs, count from 4:35 pm on 26 December.
 
 **On tree 2, a metre away,** a small, plain, pinkish female was walking about in the open with no nest in sight. I thought I had found her. The film says no: this one has eight legs. The orange girl has seven, and a leg does not grow back overnight. So this is somebody else, and perhaps the very start of the story: small abdomen, no silk, no address yet. She may be the very young female I saw on the same tree on 17 December.
 
-**The first nest on tree 4** still had its mother. It was laid, by my best estimate, between 11 and 13 December, and some of its young were on bare bark on the 26th, 13 to 15 days later. By Molly’s clock that is about a week early. Either the clutch was laid sooner than I think, or the tear in the sheet, some time after the evening of the 23rd, let them out before they were ready. On the 27th the camera was too far off to count them. Not counted is not the same as gone.
+**The first nest on tree 4** still had its mother on both days. It was laid, by my best estimate, between 11 and 13 December, and some of its young were on bare bark on the 26th, 13 to 15 days later. By Molly’s clock that is about a week early. Either the clutch was laid sooner than I think, or the tear in the sheet, some time after the evening of the 23rd, let them out before they were ready. On the 27th the camera was too far off to count them. On the 28th it was close enough, and I cannot see one. She was there, beside the same scrap of hanging debris, and where the dark young had been on Christmas Day there was bark and a few threads. Some may be under her or behind the silk. If they have gone, I do not know whether they walked or were taken. I had worked out that they should walk free between 1 and 3 January. Whatever happened here, that sum looks wrong.
 
 {{FIG_T4}}
 
-**The second nest on tree 4**, laid on 14–15 December, was still guarded, 12 to 13 days on.
+**The second nest on tree 4**, laid on 14–15 December, was still guarded on the 27th, 12 to 13 days on. On the 28th the sheet was whole and nobody was on it. That need not mean much, since the orange girl once left hers bare and was back within two minutes. Three minutes later, on the same tree by the phone’s GPS, a female was standing on open bark, spreading and closing her palps. She had eight legs. She may have been the owner, out for a walk, but nothing on her proves it.
 
-**The low hollow on tree 1** still had its third white sheet, and she was on it. She has very probably laid under it. If she has, that is three clutches in one hollow in under two months, and the first two are gone.
+**The low hollow on tree 1** still had its third white sheet, and she was on it both times. She has very probably laid under it. If she has, that is three clutches in one hollow in under two months, and the first two are gone.
 
-So the count, on the last afternoon, was three females exactly where I had left them, one I could not find, and one with no address yet.
+{{FIG_28}}
+
+So the count, on the last afternoon, was two females exactly where I had left them, one sheet with nobody home, and one spider on open bark waving at nothing the camera caught. The orange girl and Scarface were missing. So were a dozen spiderlings.
 """
 
 # ---------------------------------------------------------------- tables
@@ -302,8 +307,8 @@ Tree 2 female|Before 24 Nov 2026|Eaten, date not noted|Photographs; loss from me
 Redlynch female|By 22 Nov 2026|Unknown|Photograph
 Orange girl|26–30 Nov 2026|Young on 12 Dec, skins on 19 Dec; nest in scraps by 25 Dec, bare on 27 Dec|Photographs, film
 Knob girl|By 10 Dec 2026|Lost with the knob, 11–12 Dec|Photographs; eggs not seen
-Tree 4, first nest|About 11–13 Dec 2026|At least 12 young on 25 Dec; mother present 27 Dec, young not counted|Photographs, film; laying inferred
-Tree 4, second nest|14–15 Dec 2026|Guarded on 27 Dec|Photographs, film
+Tree 4, first nest|About 11–13 Dec 2026|At least 12 young on 25 Dec; mother present 28 Dec, young not seen|Photographs, film; laying inferred
+Tree 4, second nest|14–15 Dec 2026|Guarded on 27 Dec; sheet whole, female not on it, 28 Dec|Photographs, film
 Minty (indoors)|19 Nov 2024|Emerged 25 Dec 2024, day 36, about 44 young|Notes, photographs
 Molly (indoors)|24 Nov 2026|Hatching day 9; first free spiderling day 21|Photographs, film, notes
 Sally2 (indoors)|11 Nov 2026|An empty sac, not a clutch; left on 19 Nov, torn open by Ron on 29 Nov|Photographs, film, notes; first days from notes
