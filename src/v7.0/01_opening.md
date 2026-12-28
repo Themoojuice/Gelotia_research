@@ -5,7 +5,7 @@
 
 One wild courtship was filmed up to the mounting. The male alternated two postures, palps held up above his eyes and front legs thrown out in a V, five times each, the first V for about 2 seconds, the next three for about 9 each and the last for 17. The female had charged him 48 minutes earlier. Now she faced away. He mounted her from behind, made eleven quick pumping movements, and stayed on for about 47 seconds. Three days before, the same male had occupied her nest for 21 minutes.
 
-Females laid flat clutches in hollows of the bark, under a sheet of white silk, and guarded them. Indoors, at about 28 °C, one clutch hatched on day 9 and the first spiderling walked free on day 21. Another took 36 days. Wild females ate *Jacksonoides queenslandicus*, a sharp-eyed jumping spider that the Sri Lankan species rarely caught in the laboratory. Of nine wild clutches whose end is known, one produced spiderlings. The estimated loss was 5.5% of clutches a day (95% interval 2.4–10.7%). Hollows were used again after a loss, once within 26 to 29 days.
+Females laid flat clutches in hollows of the bark, under a sheet of white silk, and guarded them. Indoors, at about 28 °C, one clutch hatched on day 9 and the first spiderling walked free on day 21. Another took 36 days. Wild females ate *Jacksonoides*, probably *J. queenslandicus*, a sharp-eyed jumping spider that the Sri Lankan species rarely caught in the laboratory. Of nine wild clutches whose end is known, one produced spiderlings. The estimated loss was 5.5% of clutches a day (95% interval 2.4–10.7%). Hollows were used again after a loss, once within 26 to 29 days.
 
 I marked no animals. That places are used again is shown. That the same female comes back is inferred. The courtship is one pair, filmed once, and most of the timings taken from film have not yet been checked by a person.
 :::
@@ -27,7 +27,7 @@ Nobody had described how any *Gelotia* gets from the one to the other. Nobody ha
 - **A courtship and a mounting, on film, in the wild.** It took him three days and two failures.
 - **Palps held up above the eyes.** A courting male makes this his main pose. Related spiders use their palps too, and *Portia* even has a posture called “raised”, but there the palp is folded back down beside the jaws. I have not found this one described in any of them.
 - **The whole of childhood, through a window.** One female laid her eggs on a clear wall, so I could watch from underneath: hatching, fur, legs beginning to move, and the first one out.
-- **She catches the one that sees her coming.** *Jacksonoides queenslandicus* has eyes built for spotting her, and usually did spot her Sri Lankan cousin. On these trees she eats it.
+- **She catches the one that sees her coming.** *Jacksonoides* has eyes built for spotting her, and usually did spot her Sri Lankan cousin. On these trees she eats it.
 - **Most clutches fail, and she starts again fast.** Eight of nine wild clutches with a known end were lost, one of the eight open to doubt. One female was heavily gravid again six to seven days after laying a clutch that was then taken.
 - **She stays put.** Nearly all of it happens on a few centimetres of bark, which get used, robbed and used again. This is the idea I like best and can prove least, because I marked nobody.
 

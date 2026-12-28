@@ -26,7 +26,7 @@ The story ends there. The rest is for anyone who wants to check it.
 
 ## Which species is this? {#species}
 
-I do not know, and nothing above depends on it. It is a *Gelotia* by its overall form, its palps and its large posterior median eyes, which separate it at a glance from the *Jacksonoides* on the same trunks.
+I do not know, and nothing above depends on it. It is a *Gelotia* by its overall form, its palps and its large posterior median eyes, which separate it at a glance from the *Jacksonoides* on the same trunks. Those I call probably *J. queenslandicus*, the expected species here. *J. nubilis* is known from a single female from Redlynch, and photographs cannot rule it out (Wanless 1988).
 
 *G. robusta* Wanless, 1984 has the same large eyes. It was described from one male, from Keravat in New Britain, and one male and one female have been collected near Cairns (Wanless 1984; Patoleta & Żabka 2020). My males’ palps share its round tegulum and its unforked tibial apophysis, but those are weak characters, and my views are not strictly standard. The undescribed Kuranda species (“*Mintonia* sp.” of Davies & Żabka 1989) also has large middle eyes, and its male has never been described. The published character that separates the two is in the ducts of the female, and I have no female specimen. A DNA barcode could show whether my sites hold one species. It could not supply a name.
 

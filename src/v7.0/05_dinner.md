@@ -1,6 +1,6 @@
 ## Dinner, and the other neighbours {#dinner}
 
-The jumping spider you actually see on these trunks is *Jacksonoides queenslandicus*. In Jackson’s laboratory his Sri Lankan *Gelotia* rarely caught it, because it saw them coming (Jackson 1990a). On my trees it is on the menu. On 29 November 2026 a female was carrying one in her jaws. Three days later I filmed a female eating a young male, his long orange-and-black front legs still attached.
+The jumping spider you actually see on these trunks is a *Jacksonoides*, probably *J. queenslandicus*. In Jackson’s laboratory his Sri Lankan *Gelotia* rarely caught that species, because it saw them coming (Jackson 1990a). On my trees it is on the menu. On 29 November 2026 a female was carrying one in her jaws. Three days later I filmed a female eating a young male, his long orange-and-black front legs still attached.
 
 {{FIG_PREY}}
 

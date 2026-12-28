@@ -337,8 +337,8 @@ Sally2 (indoors)|11 Nov 2026|An empty sac, not a clutch; left on 19 Nov, torn op
 Sally2 (indoors)|26 Nov 2026, at night|Unknown; sheet ragged on day 26|Photographs, film, notes"""
 
 A3 = """Prey|Eaten by|When|Evidence
-*Jacksonoides queenslandicus*|Wild female, tree 2 or 3|29 Nov 2026|Photographs, film
-*J. queenslandicus*, subadult male|Wild female, tree 2 or 3|2 Dec 2026|Film
+*Jacksonoides*, probably *J. queenslandicus*|Wild female, tree 2 or 3|29 Nov 2026|Photographs, film
+*Jacksonoides*, probably *J. queenslandicus*, subadult male|Wild female, tree 2 or 3|2 Dec 2026|Film
 Large leafhopper|Wild female, about 55 m from Site 1 by GPS (see A2)|7 Jan 2025|Photographs
 Large fly with banded wings|Wild female, tree 1|25 Jan 2026|Photographs
 Small dark prey, not identified|Sally|20 Dec 2025|Film
