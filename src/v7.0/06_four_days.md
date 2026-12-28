@@ -14,7 +14,7 @@ At 6:02 pm she is on her sheet, head up, and a male is above her. He makes one q
 
 By 6:14 the nest is empty. At 6:22:33 there is a male on it.
 
-He turns on the silk to face one way and then another. He steps off twice and climbs back twice. From 6:29 he is on the sheet each time the nest is in view, and mostly still, head up in the middle of the silk. It is exactly the place and the posture of a guarding female. If you had walked past just then you would have said: there she is, on her nest. At 6:32 he turns through a full circle in about eight seconds. Twice the camera swings without a cut from him, on her nest, to her, beside it on the bark, and back to him.
+He turns on the silk to face one way and then another. He steps off twice and climbs back twice. From 6:29 he is on the sheet each time the nest is in view, and mostly still, head up in the middle of the silk. It is exactly the place and the posture of a guarding female. If you had walked past just then you would have said: there she is, on her nest. At 6:32 he turns through a full circle in about ten seconds, underneath her strung threads, between them and the sheet. He does not pluck, rub or tear anything that the camera can see. Whether he left a scent there is not something a camera can see. Twice the camera swings without a cut from him, on her nest, to her, beside it on the bark, and back to him.
 
 And once it does not need to swing. At 6:41:49 they are both in the shot. She is standing on the bark to the left of the wax, head down. He is on her silk, head up. They are four or five body lengths apart, not quite four centimetres, and each points at the other to within about ten degrees. The clip runs for 23 seconds and neither of them moves. She was on that same spot a minute and a half earlier, at 6:40:16, and probably still there at 6:43:21. She was not there at 6:36.
 
@@ -65,7 +65,7 @@ I remember her as never once turning to face him. The film says she did, here, a
 
 {{FIG_WAVE}}
 
-By 3:53 she was on bare bark with no male in frame, lifting her pale palps now and then. He had not gone far. I photographed him at 3:54:57 and again at 3:55:44, palps down, the dash just showing. The next picture on the phone, 19 seconds later, is of her. No single frame has them both, but nobody walks far around a tree in 19 seconds while changing spiders. Eight seconds after that portrait the film starts, and she is spreading and closing her palps, over and over, and sweeping her front legs.
+By 3:53 she was on bare bark with no male in frame, lifting her pale palps now and then. He had not gone far. I photographed him at 3:54:57 and again at 3:55:44, palps down, the dash just showing. The next picture on the phone, 19 seconds later, is of her. No single frame has them both, but nobody walks far around a tree in 19 seconds while changing spiders. Eight seconds after that portrait the film starts, and she is circling her palps, over and over, and sweeping her front legs. The two move together like mirror images: closed low in front of her, up, spread wide at the top, and down.
 
 {{FIG_PORTRAITS}}
 

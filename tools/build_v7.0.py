@@ -183,7 +183,7 @@ def blocks():
         fig("Four ways it ends. The bark in the last pair was photographed before and after.",
             [("loss_gecko", "Bitten open, 31 October"), ("loss_ants", "Opened by ants, 2 December"), ("loss_torn", "Torn to scraps, 17 December"),
              ("loss_knob", "The knob, 10 December"), ("loss_knob_after", "No knob, 17 December")], 5, ratio="1")
-    b["FIG_PREY"] = fig("Dinner. In the middle, the face of a young male *Jacksonoides* while he is being eaten; the female is just out of frame above. Right, a second before a strike and five seconds after it.",
+    b["FIG_PREY"] = fig("Dinner. In the middle, the face of a young male *Jacksonoides* while he is being eaten; the female is just out of frame above. Right, a second before a strike and five seconds after it; the prey was being offered with tweezers.",
                         [("prey_hopper", "Leafhopper, January 2025"), ("prey_face", "*Jacksonoides*, 2 December 2026".replace("*", "")), ("prey_strike", "Captive, 14 December 2026")], 3, ratio="4/3") + \
         fig("A wild female with a *Jacksonoides*, 29 November 2026. She holds it with the front of its body in her jaws.", [("prey.mp4", "")], 1, cls="")
     b["FIG_WEB"] = fig("A female in somebody’s old web, Christmas Day 2026, 5:32 pm. Two crops of one photograph. I take her for a <i>Gelotia</i> at about 90%; the tree was not noted.",
@@ -199,13 +199,13 @@ def blocks():
                          [("stare", "The whole scene"), ("stare_her", "Her, enlarged"), ("stare_him", "Him, enlarged")], 2, cls="wide stare", ratio="4/3").replace("<div><img", '<div style="grid-column:1/-1"><img', 1)
     b["FIG_TAKEOVER"] = fig("The evening of 23 December, frame by frame.",
                             [("t1802", "6:02 pm. She is on her nest"), ("t1806", "6:06. He is at its right edge"), ("t1822", "6:22. He is on it"),
-                             ("t1832", "6:32. Turning on her silk"), ("t1844", "6:44. She is back"), ("t1846", "6:46. He is leaving")], 3, ratio="4/3") + \
+                             ("t1832", "6:32. Turning on her silk, under the threads"), ("t1844", "6:44. She is back"), ("t1846", "6:46. He is leaving")], 3, ratio="4/3") + \
         fig("The same evening in 48 seconds, cut from separate clips and not all in order.", [("takeover.mp4", "")], 1)
     b["FIG_WRECK"] = fig("Forty-seven hours apart, turned to the same bark. The circled speck of wax never moved.",
                          [("wreck_before", "23 December, about 6:24 pm"), ("wreck_after", "25 December, about 5:12 pm")], 2, ratio="1.1")
     b["FIG_RUSH"] = fig("3:47:59 pm. She is ringed in blue, he in yellow. <span class=\"web\">The clip runs once at full speed and then again five times slower.</span>",
                         [("she_charges.mp4", ""), ("rush", "")], 1)
-    b["FIG_WAVE"] = fig("3:56 pm. Pale palps like bottle brushes, opening and closing. No male is in frame, though he had been photographed less than half a minute before she began. Nothing shows that it was for him.",
+    b["FIG_WAVE"] = fig("3:56 pm. Pale palps like bottle brushes, going round together. No male is in frame, though he had been photographed less than half a minute before she began. Nothing shows that it was for him.",
                         [("her_waving.mp4", "Ten seconds of it"), ("wave_1", "3:56:13"), ("wave_2", "3:56:21"), ("wave_3", "3:56:39")], 4, ratio="10/11")
     b["FIG_PORTRAITS"] = fig("Boxing Day, a few minutes before four. Him, him again, and her. His palps are down; the red between them is his jaws. Hers are the pale brushes.",
                              [("p_him1", "3:54:57 pm"), ("p_him2", "3:55:44"), ("p_her", "3:56:03, the orange girl")], 3, ratio="1")
@@ -218,8 +218,8 @@ def blocks():
     b["FIG_MOUNT"] = fig("4:35:40 pm. He runs past, turns, and is on her. Each picture is a frame from the same unbroken shot.",
                          [("run", "The run"), ("turn", "The turn, 1.3 seconds later"), ("hold", "Nine seconds later"), ("hold2", "Still there")], 4) + \
         fig("The courtship and the mounting, cut to 36 seconds. <span class=\"web\">The clock shows the time in the full shot.</span>", [("courtship.mp4", "")], 1)
-    b["FIG_PUMPS"] = fig("Eleven pumps in 3.6 seconds, then stillness. Three pairs of frames, at rest and in mid-pump; the blur is speed. Below, each bar is one pump, from 2:11.20 to 2:14.80 in the shot.",
-                         [("pump_1", "2:11.13, at rest"), ("pump_2", "2:11.40, a pump"), ("pump_3", "2:12.10, at rest"), ("pump_4", "2:12.20, a pump"), ("pump_5", "2:13.27, at rest"), ("pump_6", "2:13.37, a pump")], 3,
+    b["FIG_PUMPS"] = fig("Eleven pumps in 3.6 seconds, then stillness. <span class=\"web\">The film is at quarter speed and starts with his run.</span> Three pairs of frames, at rest and in mid-pump; the blur is speed. Below, each bar is one pump, from 2:11.20 to 2:14.80 in the shot.",
+                         [("pumps.mp4", "A quarter of full speed"), ("pump_1", "2:11.13, at rest"), ("pump_2", "2:11.40, a pump"), ("pump_3", "2:12.10, at rest"), ("pump_4", "2:12.20, a pump"), ("pump_5", "2:13.27, at rest"), ("pump_6", "2:13.37, a pump")], 3,
                          ratio="1.06").replace("</div><figcaption", "</div>" + pumps() + "<figcaption")
     b["FIG_LAST"] = fig("The afternoon of 27 December 2026. Three at home, one bare hollow, and one stranger.",
                         [("d27_low", "Tree 1, low, 1:22 pm"), ("d27_t4a", "Tree 4, first nest, 1:23"), ("d27_t4b", "Tree 4, second nest, 1:24"), ("d27_empty", "Tree 3, the orange girl’s hollow, 1:25"), ("d27_wanderer", "Tree 2, no nest, 1:34")], 5, ratio="1")

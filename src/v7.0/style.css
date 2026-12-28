@@ -49,7 +49,7 @@ section details{max-width:900px}
 .think h3{font:800 20px/1.2 Alegreya,serif;margin:0 0 8px}
 section>figure{margin-top:30px;margin-bottom:34px}
 .g{display:grid;gap:8px;grid-template-columns:repeat(var(--n),minmax(0,1fr))}
-.g>div{position:relative}
+.g>div{position:relative}.g:has(.film+*+*+*+*+*)>.film{grid-column:1/-1}
 .g img,.g video{border-radius:3px}
 .fill img{aspect-ratio:var(--r,4/3);object-fit:cover}
 .t{font:700 15px/1.3 'Alegreya Sans',sans-serif;margin:5px 0 0;display:block}
