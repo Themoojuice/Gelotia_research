@@ -379,7 +379,7 @@ def refs():
     out = []
     for r in (SRC / "references.txt").read_text().splitlines():
         r = html.escape(r)
-        for g in ["Brettus cingulatus", "Portia fimbriata", "Portia africana", "P. albimana", "P. fimbriata", "P. labiata", "P. shultzi", "Jacksonoides queenslandica",
+        for g in ["Brettus cingulatus", "Portia fimbriata", "Portia africana", "P. albimana", "P. fimbriata", "P. labiata", "P. shultzi", "Jacksonoides queenslandica", "Neobrettus tibialis", "Neobrettus", "Euryattus", "Cocalus gibbosus", "Cyrba",
                   "Cosmophasis umbratica", "Paraphidippus aurantia", "Clubiona cambridgei", "Pardosa lugubris", "Orsima ichneumon", "Stegodyphus lineatus", "Brettus adonis", "B. cingulatus", "Cyrba algerina", "Phaeacius", "Gelotia", "Parahelpis"]:
             r = r.replace(g, f"<i>{g}</i>", 1)
         r = re.sub(r"doi:(10\.\S+?)(?=\.?$|\s)", r'<a href="https://doi.org/\1">doi:\1</a>', r)

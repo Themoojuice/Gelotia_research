@@ -54,7 +54,7 @@ One evening does stand out. On 23 December, on her nest, with the male a few bod
 
 Two males out of the few I have watched have taken more interest in a nest than in the female who made it. Scarface stood on the orange girl’s for 21 minutes. Ron was offered Sally2 and went for an old empty sac. I can think of three reasons, and they can be told apart.
 
-**He was following his nose.** Male *G. lanka* choose the smell of a female (Nelson et al. 2012), and in *Cyrba* the scent of a female, or of her draglines alone, is enough to set a male displaying (Cerveira & Jackson 2013). A hollow lined with weeks of one female’s silk ought to be the loudest smell on the tree. A male may be searching for the address as much as for the spider. If so, silk with nobody home should hold him.
+**He was following his nose.** Male *G. lanka* choose the smell of a female (Nelson et al. 2012), and in *Cyrba* the scent of a female, or of her draglines alone, is enough to set a male displaying (Cerveira & Jackson 2013). *Cyrba* males also sweep their legs and palps over ground a female has just left (Jackson & Hallas 1986b: 517). A hollow lined with weeks of one female’s silk ought to be the loudest smell on the tree. A male may be searching for the address as much as for the spider. If so, silk with nobody home should hold him.
 
 **He was waiting for her.** *Clubiona cambridgei* males treat females’ nests as places to court, even empty ones (Pollard 1984). *Jacksonoides* males, on these same trunks, wait in a vacant nest and court the female when she comes home (Jackson 1988). If so, he should court when she returns.
 

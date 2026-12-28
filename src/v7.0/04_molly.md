@@ -42,7 +42,7 @@ The rest may be weather. Molly’s clutch averaged 28 °C. Nobody recorded the t
 
 ### The odds {#arithmetic}
 
-Eight out of nine sounds worse than it is, because it leaves out the nests still going when I last looked. Allow for those, and about 5.5% of clutches are lost each day (the working is in the Methods). Molly’s first spiderling needed 21 days to walk free. Five females cannot speak for a species, but on these trunks, at that rate, roughly two clutches in three would never get there.
+Eight out of nine sounds worse than it is, because it leaves out the nests still going when I last looked. Allow for those, and about 5.5% of clutches are lost each day (the working is in the Methods). I have found no other daily rate for a spider of this subfamily to set beside it. Molly’s first spiderling needed 21 days to walk free. Five females cannot speak for a species, but on these trunks, at that rate, roughly two clutches in three would never get there.
 
 ::: {.think}
 ### What I think
