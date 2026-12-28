@@ -1,7 +1,7 @@
 ## Four days in December {#fourdays}
 
 ::: {.lede}
-This is about two spiders who can both be recognised on film. She is the **orange girl** of tree 3, who has three legs on her right side instead of four. The same gap shows in every picture since November in which her legs can be counted. He has a short **black dash** just inside his right rear eye, and none on the left. I call him **Scarface**, although I cannot say that it is a scar.
+This is about two spiders who can both be recognised on film. She is the **orange girl** of tree 3, who has three legs on her right side instead of four. The same gap shows in every picture since November in which her legs can be counted. He has a short **black dash** just inside his right rear eye, and none on the left. I take it for a scar, and I call him **Scarface**.
 :::
 
 {{MARKS}}

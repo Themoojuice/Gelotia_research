@@ -66,7 +66,9 @@ To Monika, who went and looked at the other brood on Christmas Day 2024. To Ange
 ::: {.key}
 **What I have checked myself, and what I have not.** I was there. I took most of the photographs and film, wrote most of the notes, and named the trees and nests aloud on a filmed walk. I watched the evening of 23 December and the courtship on Boxing Day as they happened. I knew the captives, and I put names or places to many of the animals in the pictures. I have been wrong about some of them, and the mistakes I know of are listed under “What fooled me”.
 
-What I have not yet done, as of 28 December 2026, is go back over much of it myself. The film was logged and scored by the AI. No person has independently repeated that work, and it is where the frame counts, distances, angles and durations in this paper come from. The AI’s own second look has already overturned parts of its first. Until somebody has checked the film against the text, treat those numbers as provisional.
+Going back over the pictures, I have confirmed three things. The two spiders on 23 December are the orange girl and Scarface. The mark by his eye is the feature I know him by. And I have watched the full three-minute clip of the approach and the mounting several times.
+
+What I have not done, as of 28 December 2026, is re-time or re-score any of it. The film was logged and scored by the AI. No person has independently repeated that work, and it is where the frame counts, distances, angles and durations in this paper come from. The AI’s own second look has already overturned parts of its first. Until somebody has checked the film against the text, treat those numbers as provisional.
 :::
 
 **Keywords.** Araneae; Salticidae; Spartaeinae; nest-site fidelity; clutch loss; re-nesting; maternal care; development; courtship display; sexual cannibalism; araneophagy; citizen science; Wet Tropics; Queensland.

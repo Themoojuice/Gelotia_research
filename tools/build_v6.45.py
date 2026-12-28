@@ -182,7 +182,7 @@ def blocks():
         fig("The hold. Both palps stay up for about 11 seconds. Probably Harry; the filming date was not recorded.", [("harry.mp4", "")], 1, cls="")
     b["MARKS"] = fig("How to know them. Left, the orange girl on 15 December: yellow dots mark the three legs on her right. Right, Scarface on Boxing Day: the dash is circled, and there is none on the other side.",
                      [("marks_orange", "Three legs on the right"), ("marks_dash", "A dash by the right rear eye")], 2, cls="", ratio="1")
-    b["FIG_STARE"] = fig("6:41:53 pm, 23 December. Both of them, in one frame. She is ringed in blue, beside the planthopper’s wax; he is ringed in yellow, on her nest. That there are two spiders here I would put at 97%, and that she is the orange girl at 90%, from where she was before and after. Her missing leg cannot be counted at this size.",
+    b["FIG_STARE"] = fig("6:41:53 pm, 23 December. Both of them, in one frame. She is ringed in blue, beside the planthopper’s wax; he is ringed in yellow, on her nest. I recognise them both. Judged from the film alone, it is 97% likely that there are two spiders here and 90% that she is the orange girl, from where she was before and after. Her missing leg cannot be counted at this size.",
                          [("stare", "The whole scene"), ("stare_her", "Her, enlarged"), ("stare_him", "Him, enlarged")], 2, cls="wide stare", ratio="4/3").replace("<div><img", '<div style="grid-column:1/-1"><img', 1)
     b["FIG_TAKEOVER"] = fig("The evening of 23 December, frame by frame.",
                             [("t1802", "6:02 pm. She is on her nest"), ("t1806", "6:06. He is at its right edge"), ("t1822", "6:22. He is on it"),
