@@ -1,0 +1,37 @@
+"""Supplement S1: every correction, by who was wrong."""
+WRONG = [
+    ("What I got wrong", [
+        ("“She never once faced him.”", "That is how I remember Boxing Day. She did, at 3:47 pm, and then she charged him."),
+        ("The male who took her leg.", "I thought he had. It was already missing in November."),
+        ("Tree 2.", "Two trees were both called “tree 2” in my notes until I filmed myself walking round them and saying the names aloud."),
+        ("September.", "I believed it was the peak month for males. There are two September records. Neither is a male."),
+    ]),
+    ("What the computer got wrong", [
+        ("“She was alone in the last clip.”", "The male was in it, walking away down the trunk. The AI’s first log of Boxing Day missed him in several clips."),
+        ("“No pumping seen.”", "There are eleven pumps. The AI had looked only at a stretch that begins 23 seconds after the last of them."),
+        ("“Nothing came of that meeting.”", "Its first reading of the 3:47 pm clip. It went through the film too coarsely to catch a charge that lasts a sixth of a second."),
+        ("“Her waving is not on film.”", "It is, four times."),
+        ("“He was alone on her nest.”", "At 6:41 pm on the 23rd she was in the same shot the whole time, standing on the bark and facing him. Every log missed her until 28 December."),
+        ("“No behaviour in this clip.”", "The male’s leap at 4:07 pm is in it. It is over in a few frames, and the first pass stepped over them."),
+    ]),
+    ("What went into earlier drafts", [
+        ("The moth.", "The prey in the jaws of a tree 4 female hung in the same spot from 8 to 19 December. It was a bit of debris."),
+        ("The date of the mating.", "Every draft said 25 October. The camera says 23 October, at 3:58 pm."),
+        ("Harry’s narrow escape.", "Earlier drafts had him dodge her lunge on 26 October and die later that day. The male in that film was probably somebody else."),
+        ("Harry’s fly.", "The shiny red thing in the face of a captive male, probably Harry, was his own jaws."),
+        ("The silk above the nest.", "It was planthopper wax."),
+        ("What made him jump.", "Version 6.3 said it was not known what set off the male’s leap at 4:07 pm. It was my finger, by accident."),
+        ("The orphans that hatched.", "The high female’s abandoned eggs seemed to have hatched without her. The photograph was of the orange girl’s nest."),
+        ("The two-distance dance.", "The males were supposed to wave legs from far off and raise palps up close, and a captive male’s stillness was taken for part of the signal. The wild male raised his palps at both distances, and rocked them."),
+        ("The ever-longer V.", "“Each V is longer than the last”, said every draft up to version 6.45, on the computer’s timing. Mine makes the middle three equal."),
+        ("Her waving.", "Taken for an answer to him. It runs at about the rate at which females swing their palps when nobody is there."),
+        ("The sheet with nobody home.", "Version 7.0 counted the second nest on tree 4 as empty on 28 December. No spider could be seen on it, which is not the same thing. A female, very likely its owner, was a few centimetres off the next evening, and one was on it the evening after, with young."),
+        ("The missing orange girl.", "Version 7.0 ended with her gone. She was back in her old hollow the day after it was finished."),
+        ("The name of the prey.", "Up to version 7.0 the jumping spiders they eat were flatly called <i>Jacksonoides queenslandicus</i>. Photographs are enough for the genus. The species is only probable."),
+        ("The egg nobody had seen.", "Version 7.1 said that nobody had seen one of the orange girl’s new eggs. I had, on the evening of 30 December. The sentence was written from the film alone."),
+        ("The spiderling on the moss.", "Up to version 7.1 the very small spider below the nest on 23 December was probably a young <i>Gelotia</i>. Looked at again, it is too soft to name."),
+        ("The sum I gave up on.", "I had worked out that the young in the first nest on tree 4 should walk free between 1 and 3 January. When they could not be seen from the 28th to the 30th, version 7.1 said the sum looked wrong. It was too soon to say that."),
+        ("January 2025.", "Two clutches, and a male beside Sally on the silk. The dated photographs show one clutch, and never the two of them together."),
+        ("The male of Christmas Eve 2024.", "He was a <i>Jacksonoides</i>."),
+    ]),
+]
