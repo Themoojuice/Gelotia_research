@@ -1,7 +1,7 @@
 ## Abstract {#short}
 
 ::: {.abs}
-*Gelotia* are jumping spiders that eat other spiders. Most of what was known about how they live came from two females of one Sri Lankan species. From July 2024 to New Year’s Day 2027 I followed an unidentified Australian *Gelotia* near Cairns, Queensland, most of it on four neighbouring trees, with about 1,700 photographs and 224 video clips, and kept six animals indoors.
+*Gelotia* are jumping spiders that eat other spiders. Most of what was known about how they live came from two females of one Sri Lankan species. From July 2024 to New Year’s Day 2027 I followed an unidentified Australian *Gelotia* near Cairns, Queensland, most of it on four neighbouring trees, with about 1,700 photographs and 228 video clips, and kept six animals indoors.
 
 One wild courtship was filmed up to the mounting. The male alternated two postures, palps held up above his eyes and front legs thrown out in a V, five times each, the first V for about 2 seconds, the next three for about 9 each and the last for 17. The female had charged him 48 minutes earlier. Now she faced away. He mounted her from behind, made eleven quick pumping movements, and stayed on for about 47 seconds. Three days before, the same male had occupied her nest for 21 minutes.
 
